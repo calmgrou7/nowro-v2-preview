@@ -1,10 +1,15 @@
 'use strict';
+// Cache version bumped with the NOWRO brand/logo update (2026-12-25) so no older CSS or icon copy stays.
+const CACHE_VERSION = 'nowro-v3-brand-20261225';
 // Only optional local photos are intercepted. Never store pages, data or requests.
 self.addEventListener('install', e => e.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', e => e.waitUntil(
-  // Drop caches left by the previous V2 shell worker so no stale copy can resurface.
+  // Drop caches left by the previous V2 shell worker and any older NOWRO cache so no stale copy can resurface.
   // Only this project's legacy caches; other previews on this origin keep theirs.
-  caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('nowro-v2-')).map(k => caches.delete(k))))
+  caches.keys()
+    .then(keys => Promise.all(keys
+      .filter(k => k.startsWith('nowro-v2-') || (k.startsWith('nowro-v3-') && k !== CACHE_VERSION))
+      .map(k => caches.delete(k))))
     .then(() => self.clients.claim())));
 const photos = new Set(['hero-gwangan','drone-night','coastal-walk','rainy-cafe']
   .map(key => new URL('images/'+key+'.webp', self.registration.scope).href));

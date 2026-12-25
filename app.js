@@ -591,7 +591,8 @@ function stay() {
   const s=activeStay();
   if(!s) return area(`${title(t('nav.stay'))}<p>${t(route.startsWith('s/')?'stay.bad':'stay.qr')}</p>
     <a class="btn primary" href="#/s/demo">${t('stay.demo')}${icon('next')}</a>${stayB()}`);
-  return area(`${title(esc(s.name))}${s.demo?banner():''}
+  const qr = route.startsWith('s/') ? `<img class="qr-logo" src="images/logo-nowro-full.png" alt="NOWRO · Your Korea. Right Now." width="280" height="67" decoding="async">` : '';
+  return area(`${qr}${title(esc(s.name))}${s.demo?banner():''}
     <div class="actions">${chip(s)}<small>${t('stay.approved')} ${esc(s.approved_at||s.info_date)}</small></div>
     <p>${content(s.body)}</p>${addressBtn()}
     <dl class="guide house">
@@ -833,7 +834,7 @@ function shell() {
   for(const b of $$('[data-lang]')) b.setAttribute('aria-pressed',b.dataset.lang===lang);
   nav.setAttribute('aria-label',t('nav.main'));
   nav.innerHTML=tabs.map(k=>`<a href="#/${k}" ${section===k?'aria-current="page"':''}>${icon(k)}${t('nav.'+k)}</a>`).join('')+'<i class="nav-ind" aria-hidden="true"></i>';
-  $('#footer').innerHTML=`<small>${t('demo.foot')}</small><a href="#/hosts" ${route==='hosts'?'aria-current="page"':''}>${t('nav.hosts')}${icon('next')}</a>`;
+  $('#footer').innerHTML=`<img class="foot-logo" src="images/logo-nowro.png" alt="NOWRO" width="108" height="24" decoding="async"><small>${t('demo.foot')}</small><a href="#/hosts" ${route==='hosts'?'aria-current="page"':''}>${t('nav.hosts')}${icon('next')}</a>`;
   if(section==='hosts') nav.classList.add('no-active'); else nav.classList.remove('no-active');
 }
 function signature() {
