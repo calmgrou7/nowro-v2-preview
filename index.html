@@ -1,0 +1,178 @@
+<!doctype html>
+<!-- NOWRO 디자인 시스템: 딥그린 #0F3D33 / 라임 #C6F24E(딥그린 위에서만: 확인됨, 탭 인디케이터) / 배경 #F7F6F0 / 잉크 #14201C / 변경 #B45309 / 취소 #C0392B / 미확인 #5F6673 / 선 #E3E1D6. 시스템 서체, 라운드 18px, 포커스 3px. 상태 = 아이콘 + 글자 -->
+<html lang="ko"><head><meta charset="utf-8">
+<title>NOWRO — 오늘 확인한, 바로 이 동네</title>
+
+<meta name="description" content="광안리 숙소 투숙객을 위한 오늘 안내판 (시연용 샘플)">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0F3D33">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NOWRO — 오늘 확인한, 바로 이 동네">
+<meta property="og:description" content="광안리 숙소 투숙객을 위한 오늘 안내판 (시연용 샘플)">
+<meta property="og:image" content="images/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NOWRO — 오늘 확인한, 바로 이 동네">
+<meta name="twitter:image" content="images/og-image.jpg">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/svg+xml" href="images/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="images/icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/icons/apple-touch-icon.png">
+<!-- PWA: manifest, icons, sw (connected by build_integrate.py) -->
+<style>
+:root{--g:#0F3D33;--l:#C6F24E;--bg:#F7F6F0;--ink:#14201C;--am:#B45309;--red:#C0392B;--gr:#5F6673;--card:#fff;--line:#E3E1D6;--r:18px;--sh:0 8px 22px #0f3d331f;--s:16px;color-scheme:light}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:16px/1.6 "Apple SD Gothic Neo","Noto Sans KR","Noto Sans TC","PingFang TC","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);word-break:keep-all;overflow-wrap:anywhere;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+h1,h2{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.25}h3{font-size:clamp(1.1rem,2.5vw,1.3rem);line-height:1.35}
+:focus-visible{outline:3px solid var(--am);outline-offset:3px}header :focus-visible{outline-color:#fff}
+header{position:sticky;top:0;z-index:20;background:var(--g);color:#fff;padding:calc(8px + env(safe-area-inset-top)) var(--s) 8px}
+.w{max-width:1120px;margin:auto}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+small,.m{font-size:.85rem}.m{color:var(--gr)}.demo{border:1px dashed currentColor;border-radius:8px;padding:0 8px;font-size:.75rem;display:inline-block}
+button,.btn{font:inherit;font-weight:700;min-height:44px;min-width:44px;padding:8px 16px;border:1px solid var(--g);border-radius:12px;background:var(--g);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}
+button:active,.btn:active{transform:scale(.97)}.sub{background:#fff;color:var(--g)}header button{border-color:#ffffff66;padding:6px 10px}header [aria-pressed=true]{background:#fff;color:var(--g)}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--g);padding-bottom:env(safe-area-inset-bottom);z-index:25}
+nav div{display:grid;grid-template-columns:repeat(4,1fr);position:relative}nav button{border:0;border-radius:0;min-height:60px;background:none;padding:4px}
+nav i{position:absolute;top:0;left:0;width:25%;height:4px;background:var(--l);transition:transform .28s cubic-bezier(.4,0,.2,1)}
+main{padding:var(--s)}.panel{animation:in .25s ease}@keyframes in{from{opacity:0;transform:translateX(10px)}}
+.grid{display:grid;gap:var(--s);margin-top:var(--s);grid-template-columns:minmax(0,1fr);align-items:start}
+.c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;min-width:0}.c>*+*{margin-top:8px}
+.r{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .3s,box-shadow .3s}.r.in{opacity:1;transform:none}
+.c:active{transform:scale(.985)}@media(hover:hover){.c.in:hover{transform:translateY(-2px);box-shadow:var(--sh)}}
+.wide{grid-column:1/-1}
+.b{display:inline-flex;gap:8px;align-items:center;border-radius:99px;padding:3px 12px;font-weight:700;color:#fff;background:var(--gr)}
+.b.ok{background:var(--g);color:var(--l)}.b.ch{background:var(--am)}.b.no{background:var(--red)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--l);animation:p 2.4s infinite}@keyframes p{0%{box-shadow:0 0 0 0 #c6f24e99}70%,100%{box-shadow:0 0 0 7px #c6f24e00}}
+.img-slot__ph{aspect-ratio:16/9;border:2px dashed var(--gr);border-radius:var(--r);display:grid;place-items:center;color:var(--gr);background:#eceae0}[data-ratio="4:3"] .img-slot__ph{aspect-ratio:4/3}.img-slot img{width:100%;height:auto;border-radius:var(--r)}
+.acc{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .35s,opacity .35s,visibility .35s}.acc>div{overflow:hidden;min-height:0}.acc.open{grid-template-rows:1fr;opacity:1;visibility:visible}
+ul{padding-left:20px}a{color:var(--g)}.seg{display:flex;flex-wrap:wrap;gap:8px}.seg button{flex:1;background:#fff;color:var(--g)}.seg [aria-pressed=true]{background:var(--g);color:#fff}
+.faq{width:100%;justify-content:space-between;text-align:left;background:#fff;color:var(--ink);border-color:var(--line)}.tel{font-size:1.4rem;justify-content:flex-start;gap:12px;width:100%;min-height:64px}
+.ov{position:fixed;inset:0;z-index:40;background:#0008;visibility:hidden;opacity:0;transition:.3s;display:flex;align-items:flex-end;justify-content:flex-end}.ov.open{visibility:visible;opacity:1}
+.sheet{background:var(--bg);width:100%;max-height:100%;overflow:auto;padding:24px 20px calc(24px + env(safe-area-inset-bottom));border-radius:var(--r) var(--r) 0 0;transform:translateY(100%);transition:transform .32s}.sheet>*+*{margin-top:16px}.open .sheet{transform:none}
+#taxi .sheet{height:100%;border-radius:0;padding-top:calc(24px + env(safe-area-inset-top));font-size:1.5rem;text-align:center}#taxi .big{font-size:clamp(2rem,8vw,3.6rem);font-weight:800;line-height:1.3}#taxi.xl .sheet{font-size:2rem}#taxi.xl .big{font-size:clamp(2.6rem,11vw,4.6rem)}
+#toast{position:fixed;z-index:50;left:16px;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));margin:auto;max-width:480px;background:var(--ink);color:#fff;padding:12px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;transform:translateY(8px)}#toast.on{opacity:1;transform:none}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:60;background:#fff;padding:12px}
+[hidden]{display:none!important}
+@media(min-width:900px){body{padding-bottom:0}nav{position:static;margin-top:8px;padding:0}nav div{max-width:1120px;margin:auto}nav button{min-height:52px}nav i{top:auto;bottom:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#drawer{align-items:stretch}#drawer .sheet{width:420px;border-radius:0;transform:translateX(100%)}#drawer.open .sheet{transform:none}#toast{bottom:24px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.r{opacity:1;transform:none}}
+</style></head><body>
+<a class="skip" href="#main" data-en="Skip to content" data-zh="跳到主要內容">본문 바로가기</a>
+<header><div class="w row">
+<div><b style="font-size:1.4rem">NOWRO</b> <span data-en="Gwangan Blue House" data-zh="廣安藍屋">광안 블루하우스</span></div>
+<div class="row" role="group" aria-label="Language"><button data-lang="ko" aria-pressed="true">KO</button><button data-lang="en" aria-pressed="false">EN</button><button data-lang="zh" aria-pressed="false">繁</button><button data-open="drawer" data-en="Host demo" data-zh="房東示範">호스트 데모</button></div>
+</div><div class="w"><small><span data-en="As of Sat, Dec 26, 17:40" data-zh="以12月26日（六）17:40為準">12월 26일 (토) · 17:40 기준</span> — <span data-en="Checked today. Right here." data-zh="今天確認的，就在這個街區。">오늘 확인한, 바로 이 동네.</span></small><br><span class="demo" data-en="Demo sample. Live use shows data checked that day." data-zh="示範樣本。正式營運時以當日確認資料更新。">시연용 샘플 · 실제 운영 시 당일 확인 데이터로 갱신</span></div>
+<nav aria-label="메뉴"><div><i></i><button aria-current="page" data-en="Today" data-zh="今天">오늘</button><button data-en="Stay" data-zh="住宿">숙소</button><button data-en="Go" data-zh="周邊">동네</button><button data-en="Help" data-zh="協助">도움</button></div></nav></header>
+<main id="main" class="w" tabindex="-1">
+
+<section class="panel">
+<!-- IMAGE: hero-gwangan / 16:9 / wide editorial photo of Gwangalli Beach and Gwangan Bridge at dusk, calm sea, city lights beginning, deep green and off-white mood, no text / alt: 해 질 녘 광안리 해변과 광안대교 -->
+<figure class="img-slot" data-slot="hero-gwangan" data-ratio="16:9"><img src="images/hero-gwangan.webp" width="1600" height="900" alt="해 질 녘 광안리 해변과 광안대교" decoding="async" fetchpriority="high"></figure>
+<h1 style="margin-top:16px" data-en="Gwangalli today" data-zh="今天的廣安里">오늘의 광안리</h1>
+<p data-en="Only checked items are marked “Confirmed”. Anything we could not check is “Unconfirmed”." data-zh="只有確認過的才標示「已確認」。未能確認的標示「未確認」。">확인된 것만 ‘확인됨’으로 표시합니다. 확인하지 못한 것은 ‘미확인’입니다.</p>
+<div class="grid">
+<article class="c r wide" aria-live="polite"><span id="badge" class="b ok"></span><p class="m" id="when"></p><h2 data-en="Gwangalli M Drone Light Show" data-zh="廣安里M無人機燈光秀">광안리 M 드론 라이트쇼</h2>
+<p><b id="sched"></b></p><p id="desc"></p><p class="m" data-en="Gwangalli Beach, 5 min walk" data-zh="廣安里海邊，步行5分鐘">광안리 해변 · 도보 5분</p>
+<a class="btn sub" href="https://www.gwangallimdrone.co.kr/notice" target="_blank" rel="noopener" data-en="Official notice ↗" data-zh="官方公告 ↗">공식 공지 ↗</a>
+<!-- IMAGE: drone-night / 4:3 / drone light show over a night sea beside a lit suspension bridge, calm, no text / alt: 밤바다 위 드론쇼 -->
+<figure class="img-slot" data-slot="drone-night" data-ratio="4:3" style="max-width:420px"><img src="images/drone-night.webp" width="1080" height="810" alt="밤바다 위 드론쇼" decoding="async" loading="lazy"></figure></article>
+<div class="acc wide" id="planb"><div>
+<h2 data-en="Plan B" data-zh="備案 (Plan B)">대안 (Plan B)</h2><p data-en="Indoor options you can go to now." data-zh="現在就能去的室內備案。">지금 바로 갈 수 있는 실내 대안입니다.</p>
+<div class="grid"><article class="c"><h3 data-en="Gwangalli beach café street" data-zh="廣安里海邊咖啡街">광안리 해변 카페 거리</h3><p data-en="See the sea from a window seat, even on rainy days." data-zh="雨天也能在窗邊看海。">광안리 해변 카페 거리. 비 오는 날에도 창가에서 바다를 봅니다.</p><p class="m" data-en="6 min walk. Hours as checked 12/20: until 23:00. Cards OK." data-zh="步行6分鐘。營業時間以12/20確認為準：至23:00。可刷卡。">도보 6분 · 영업시간 12/20 확인 기준 · 23:00까지 · 카드 OK</p><a class="btn" data-map="광안리 해변 카페거리" data-en="Open map" data-zh="開啟地圖">지도 열기</a>
+<!-- IMAGE: rainy-cafe / 4:3 / Gwangalli cafe window on a rainy day, sea outside, warm interior, no text / alt: 비 오는 날 광안리 카페 -->
+<figure class="img-slot" data-slot="rainy-cafe" data-ratio="4:3"><img src="images/rainy-cafe.webp" width="1080" height="810" alt="비 오는 날 광안리 카페" decoding="async" loading="lazy"></figure></article>
+<article class="c"><h3 data-en="Busan Cinema Center (indoor)" data-zh="釜山電影殿堂（室內）">부산 영화의 전당 (실내)</h3><p data-en="Architecture lights and indoor space on a rainy day. 10 min by car." data-zh="雨天可看建築夜景與室內空間。車程10分鐘。">비 오면 건축 야경과 실내 공간을 봅니다. 차로 10분.</p><p class="m" data-en="10 min by car, indoor. Check screenings on the official site." data-zh="車程10分鐘，室內。放映時間請查官網。">차 10분 · 실내 · 상영 일정은 공식 사이트 확인</p><a class="btn" data-map="부산 영화의전당" data-en="Open map" data-zh="開啟地圖">지도 열기</a></article></div></div></div>
+<article class="c r"><span class="b ok"><span class="dot"></span>✓ <span data-en="Confirmed" data-zh="已確認">확인됨</span></span><p class="m" data-en="Checked 17:40, on site by NOWRO" data-zh="17:40確認，NOWRO現場確認">확인 17:40 · NOWRO 현장 확인</p><h3 data-en="Gwangan Bridge" data-zh="廣安大橋">광안대교</h3><p data-en="Lit from dusk into the night. Visible from anywhere on the beach." data-zh="黃昏到夜間點燈，海邊各處可見。">해 질 녘부터 야간까지 조명 · 해변 어디서나 보임</p><p class="m" data-en="Gwangalli Beach, 5 min walk" data-zh="廣安里海邊，步行5分鐘">광안리 해변 · 도보 5분</p></article>
+<article class="c r"><span class="b">? <span data-en="Unconfirmed" data-zh="未確認">미확인</span></span><p class="m" data-en="Could not check, as of 12/24" data-zh="未能確認，以12/24為準">확인하지 못함 · 12/24 기준</p><h3 data-en="Millak waterside night market" data-zh="民樂水邊夜市">민락 수변 야시장</h3><p data-en="Today’s opening is not checked. Call first." data-zh="今天是否營運尚未確認，請先電話詢問。">오늘 운영 여부 확인 전 · 전화로 먼저 확인하세요</p><p class="m" data-en="Millak Waterside Park, 5 min walk" data-zh="民樂水邊公園，步行5分鐘">민락수변공원 · 도보 5분</p></article>
+<article class="c r wide"><h2 data-en="Today’s walks" data-zh="今天的散步路線">오늘의 걷기 코스</h2><div class="seg" role="group" aria-label="코스"><button data-course="0" aria-pressed="true" data-en="Rainy day" data-zh="雨天">비 오는 날</button><button data-course="1" aria-pressed="false" data-en="1 hour" data-zh="1小時">1시간</button><button data-course="2" aria-pressed="false" data-en="Night" data-zh="夜間">야간</button></div>
+<div data-en-html="&lt;ol class=&quot;course&quot;&gt;&lt;li&gt;&lt;b&gt;Gwangalli Beach café row&lt;/b&gt;&lt;br&gt;Indoor café · 6 min walk / Watch the sea in the rain from a window seat&lt;/li&gt;&lt;li&gt;&lt;b&gt;Millak Raw-fish Center&lt;/b&gt;&lt;br&gt;Indoor meal · 5 min walk / A plate of sashimi while the rain passes&lt;/li&gt;&lt;li&gt;&lt;b&gt;Busan Cinema Center&lt;/b&gt;&lt;br&gt;Indoor halls &amp; night view · 10 min by car / Architecture and lights&lt;/li&gt;&lt;/ol&gt;&lt;ol class=&quot;course&quot; hidden&gt;&lt;li&gt;&lt;b&gt;Gwangalli Beach promenade&lt;/b&gt;&lt;br&gt;Walk · 2 min / A 20-minute walk along the beach&lt;/li&gt;&lt;li&gt;&lt;b&gt;Gwangan Bridge viewpoint&lt;/b&gt;&lt;br&gt;Photo stop · 8 min walk / Where the bridge fills the frame&lt;/li&gt;&lt;li&gt;&lt;b&gt;Millak Waterfront Park&lt;/b&gt;&lt;br&gt;To finish · 5 min walk / Rest on the waterfront deck&lt;/li&gt;&lt;/ol&gt;&lt;ol class=&quot;course&quot; hidden&gt;&lt;li&gt;&lt;b&gt;Gwangan Bridge night viewpoint&lt;/b&gt;&lt;br&gt;Night view · 8 min walk / See the whole span&lt;/li&gt;&lt;li&gt;&lt;b&gt;Drone show spot (beach center)&lt;/b&gt;&lt;br&gt;19:00 · 21:00 · 5 min walk / Check the show status first&lt;/li&gt;&lt;li&gt;&lt;b&gt;Millak Waterfront Park at night&lt;/b&gt;&lt;br&gt;Walk · 10 min / The lit bridge and waterfront park&lt;/li&gt;&lt;/ol&gt;" data-zh-html="&lt;ol class=&quot;course&quot;&gt;&lt;li&gt;&lt;b&gt;廣安里海邊咖啡街&lt;/b&gt;&lt;br&gt;室內咖啡廳 · 步行6分鐘 / 在窗邊看雨中的大海&lt;/li&gt;&lt;li&gt;&lt;b&gt;民樂生魚片中心&lt;/b&gt;&lt;br&gt;室內用餐 · 步行5分鐘 / 來一盤生魚片躲雨&lt;/li&gt;&lt;li&gt;&lt;b&gt;釜山電影殿堂&lt;/b&gt;&lt;br&gt;室內展覽・夜景 · 車程10分鐘 / 欣賞建築與燈光&lt;/li&gt;&lt;/ol&gt;&lt;ol class=&quot;course&quot; hidden&gt;&lt;li&gt;&lt;b&gt;廣安里海灘步道&lt;/b&gt;&lt;br&gt;散步 · 步行2分鐘 / 沿著海邊走20分鐘&lt;/li&gt;&lt;li&gt;&lt;b&gt;廣安大橋觀景點&lt;/b&gt;&lt;br&gt;拍照 · 步行8分鐘 / 正對大橋取景的位置&lt;/li&gt;&lt;li&gt;&lt;b&gt;民樂水邊公園&lt;/b&gt;&lt;br&gt;收尾散步 · 步行5分鐘 / 在水邊平台歇腳&lt;/li&gt;&lt;/ol&gt;&lt;ol class=&quot;course&quot; hidden&gt;&lt;li&gt;&lt;b&gt;廣安大橋夜景點&lt;/b&gt;&lt;br&gt;夜景 · 步行8分鐘 / 可看到整座橋的位置&lt;/li&gt;&lt;li&gt;&lt;b&gt;無人機秀最佳位置（海灘中央）&lt;/b&gt;&lt;br&gt;19:00 · 21:00 · 步行5分鐘 / 先確認演出狀態&lt;/li&gt;&lt;li&gt;&lt;b&gt;民樂水邊公園夜景&lt;/b&gt;&lt;br&gt;散步 · 步行10分鐘 / 點燈的大橋與水邊公園&lt;/li&gt;&lt;/ol&gt;"><ol class="course"><li><b>광안리 해변 카페 거리</b><br>실내 카페 · 도보 6분 / 창가에서 빗속 바다 보기</li><li><b>민락 회센터</b><br>실내 식사 · 도보 5분 / 회 한 접시로 비 피하기</li><li><b>부산 영화의 전당</b><br>실내 전시·야경 · 차 10분 / 건축과 조명 구경</li></ol>
+<ol class="course" hidden><li><b>광안리 해변 산책로</b><br>산책 · 도보 2분 / 해변을 따라 20분 걷기</li><li><b>광안대교 전망 포인트</b><br>사진 · 도보 8분 / 다리를 정면으로 담는 자리</li><li><b>민락수변공원</b><br>마무리 산책 · 도보 5분 / 수변 데크에서 쉬어 가기</li></ol>
+<ol class="course" hidden><li><b>광안대교 야경 포인트</b><br>야경 · 도보 8분 / 다리 전체가 보이는 자리</li><li><b>드론쇼 명당 (해변 중앙)</b><br>19:00 · 21:00 · 도보 5분 / 공연 상태 먼저 확인</li><li><b>민락수변공원 야경</b><br>산책 · 도보 10분 / 조명 켜진 다리와 수변 공원</li></ol></div>
+<!-- IMAGE: coastal-walk / 4:3 / quiet seaside promenade in the morning, Busan, no text / alt: 아침 해안 산책로 -->
+<figure class="img-slot" data-slot="coastal-walk" data-ratio="4:3" style="max-width:420px"><img src="images/coastal-walk.webp" width="1080" height="810" alt="아침 해안 산책로" decoding="async" loading="lazy"></figure></article>
+</div></section>
+
+<section class="panel" hidden><h1 data-en="Your stay" data-zh="住宿指南">숙소 안내</h1><div class="grid">
+<article class="c r"><h3 data-en="Gwangan Blue House" data-zh="廣安藍屋">광안 블루하우스</h3><p class="m" data-en="Demo property, 3 min walk to the beach" data-zh="示範住宿，步行3分鐘到海邊">시연용 샘플 숙소 · 광안리 해변 도보 3분</p><p data-en="Check-in 15:00, check-out 11:00" data-zh="入住15:00，退房11:00"><b>체크인 15:00 · 체크아웃 11:00</b></p></article>
+<article class="c r"><h3>Wi-Fi</h3><p>SSID <b>NOWRO_BlueHouse_5G</b></p><p><span data-en="Password" data-zh="密碼">비밀번호</span> <b id="pw">gwangan-0626</b></p><button id="copy" data-en="Copy password" data-zh="複製密碼">비밀번호 복사</button><p class="m" data-en="Copy, then paste on your device. The password is shown only on this screen." data-zh="複製後貼到裝置上。密碼僅在此畫面查看。">복사 후 기기에 붙여넣으세요. 비밀번호는 이 화면에서만 확인합니다.</p></article>
+<article class="c r" data-en-html="&lt;article class=&quot;c r&quot;&gt;&lt;h3&gt;House rules&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Recycling: bins by the front door. General, recycling, food waste.&lt;/li&gt;&lt;li&gt;Quiet hours 22:00–08:00&lt;/li&gt;&lt;li&gt;No smoking indoors (balcony included)&lt;/li&gt;&lt;li&gt;The door code is not shown on this screen. Ask your host.&lt;/li&gt;&lt;li&gt;Luggage after check-out: ask your host (sample)&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;" data-zh-html="&lt;article class=&quot;c r&quot;&gt;&lt;h3&gt;住宿規定&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;垃圾分類：玄關前的回收桶。一般・回收・廚餘。&lt;/li&gt;&lt;li&gt;安靜時段 22:00–08:00&lt;/li&gt;&lt;li&gt;室內禁菸（含陽台）&lt;/li&gt;&lt;li&gt;門鎖密碼不會顯示在此畫面，請詢問房東。&lt;/li&gt;&lt;li&gt;退房後寄放行李：請詢問房東（樣本）&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;"><h3>숙소 규칙</h3><ul><li>분리수거: 현관 앞 분리수거함. 일반·재활용·음식물</li><li>조용한 시간 22:00–08:00</li><li>실내 금연 (베란다 포함)</li><li>현관 비밀번호는 이 화면에 넣지 않습니다. 호스트에게 문의하세요.</li><li>체크아웃 후 짐 보관: 호스트에게 문의 (샘플)</li></ul></article>
+<article class="c r" data-en-html="&lt;article class=&quot;c r&quot;&gt;&lt;h3&gt;Nearby&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Convenience store: 2 min walk · 24 h&lt;/li&gt;&lt;li&gt;Coin laundry: 3 min walk · until 23:00&lt;/li&gt;&lt;li&gt;Pharmacy: 5 min walk · until 22:00&lt;/li&gt;&lt;li&gt;Taxi pickup: 1 min walk · in front of Millak Waterfront Park&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;" data-zh-html="&lt;article class=&quot;c r&quot;&gt;&lt;h3&gt;周邊便利&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;便利商店：步行2分鐘 · 24小時&lt;/li&gt;&lt;li&gt;自助洗衣店：步行3分鐘 · 至23:00&lt;/li&gt;&lt;li&gt;藥局：步行5分鐘 · 至22:00&lt;/li&gt;&lt;li&gt;計程車上車點：步行1分鐘 · 民樂水邊公園前&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;"><h3>주변 편의</h3><ul><li>편의점: 도보 2분 · 24시간</li><li>셀프 빨래방: 도보 3분 · 23:00까지</li><li>약국: 도보 5분 · 22:00까지</li><li>택시 승차 지점: 도보 1분 · 민락수변공원 앞</li></ul></article>
+<article class="c r wide"><h3 data-en="Show this to your taxi driver" data-zh="請出示給計程車司機">택시 기사님께 보여주세요</h3><p data-en="Opens a full-screen Korean address card." data-zh="以全螢幕開啟大字韓文地址卡。">큰 글씨 한국어 주소 카드를 전체 화면으로 엽니다.</p><button data-open="taxi" data-en="Open Korean address card" data-zh="開啟韓文地址卡">한국어 주소 카드 열기</button></article></div></section>
+
+<section class="panel" hidden><h1 data-en="Around Gwangalli" data-zh="廣安里周邊">광안리 동네 안내</h1><p data-en="Key places on foot and daily tips. Visit times are samples." data-zh="步行可到的重點地點與生活資訊。造訪時間為樣本。">걸어서 가는 핵심 장소와 생활 정보입니다. 방문 시간은 샘플 기준입니다.</p><div class="grid" id="places"></div>
+<div class="grid"><article class="c r" data-en-html="&lt;article class=&quot;c r&quot;&gt;&lt;h3&gt;Practical basics&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Transit card: buy and top up T-money at convenience stores&lt;/li&gt;&lt;li&gt;Taxi: Kakao T or Uber · Korean address card in the Stay tab&lt;/li&gt;&lt;li&gt;Cash · ATM: convenience-store ATMs, check the foreign-card sign&lt;/li&gt;&lt;li&gt;Money exchange: banks and booths near Gwang-an Stn, check hours first&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;" data-zh-html="&lt;article class=&quot;c r&quot;&gt;&lt;h3&gt;生活資訊&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;交通卡：在便利商店購買、加值 T-money&lt;/li&gt;&lt;li&gt;計程車：Kakao T 或 Uber · 「住宿」分頁的韓文地址卡&lt;/li&gt;&lt;li&gt;現金・ATM：便利商店 ATM，確認標示可用海外卡&lt;/li&gt;&lt;li&gt;兌換：廣安站附近銀行・兌換所，請先確認營業時間&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;"><h3>생활 정보</h3><ul><li>교통카드: 편의점에서 T-money 구매·충전</li><li>택시: 카카오 T 또는 Uber · 숙소 탭 한국어 주소 카드</li><li>현금 · ATM: 편의점 ATM, 해외 카드 가능 표시 확인</li><li>환전: 광안역 인근 은행·환전소, 영업시간 먼저 확인</li></ul></article><p class="c r" data-en="Map buttons open an external map app. This page never asks for your location." data-zh="地圖按鈕會開啟外部地圖應用程式。本頁面不會要求位置資訊。">지도 버튼은 외부 지도 앱으로 연결됩니다. 이 페이지는 위치정보를 요청하지 않습니다.</p></div></section>
+
+<section class="panel" hidden><h1 data-en="Help" data-zh="協助">도움</h1><div class="grid">
+<div class="c r"><a class="btn tel" href="tel:112">112 <small data-en="Police, 24h" data-zh="警察，24小時">경찰 (24시간)</small></a><a class="btn tel" href="tel:119">119 <small data-en="Fire and ambulance, 24h" data-zh="消防・急救，24小時">소방·구급 (24시간)</small></a><a class="btn tel" href="tel:1330">1330 <small data-en="Travel helpline, 24h: Korean, English, Chinese" data-zh="旅遊諮詢，24小時：韓、英、中">관광통역안내 (24시간 · 한국어 · 영어 · 중국어)</small></a></div>
+<div class="c r" id="faq"></div>
+<article class="c r wide"><h3 data-en="Contacting your host (sample)" data-zh="聯絡房東（樣本）">호스트 연락 안내 (샘플)</h3><p>NOWRO for Hosts · Sample</p><p data-en="In live use, the host’s contact and hours appear here." data-zh="正式營運時，此處顯示住宿聯絡方式與可聯絡時間。">실제 운영 시 이 자리에 숙소 연락처와 연락 가능 시간이 표시됩니다.</p></article></div></section>
+</main>
+<footer class="w c" style="margin-top:24px"><b>NOWRO · nowrokorea.com</b><p data-en="What we could not check is marked “Unconfirmed”." data-zh="未能確認的項目標示「未確認」。">확인하지 못한 것은 ‘미확인’으로 표시합니다.</p><p><span class="demo" data-en="Demo sample" data-zh="示範樣本">시연용 샘플 · 실제 운영 시 당일 확인 데이터로 갱신</span></p><p class="m" data-en="Demo screen. No booking or payment." data-zh="示範畫面，沒有預約或付款功能。">시연용 화면이며 예약·결제 기능이 없습니다.</p></footer>
+
+<div class="ov" id="taxi" role="dialog" aria-modal="true" aria-label="택시 주소 카드"><div class="sheet">
+<p data-en="Show this screen to your taxi driver" data-zh="請把此畫面給計程車司機看">택시 기사님께 이 화면을 보여주세요</p>
+<div lang="ko"><p class="big">여기로 가 주세요.</p><p class="big">부산광역시 수영구 민락수변로 00</p><p>지번: 부산광역시 수영구 민락동 00-00</p><p>주변 랜드마크: 민락수변공원 바로 앞 · 광안리 해변 도보 3분</p></div>
+<button class="sub" id="xl" aria-pressed="false" data-en="Larger text" data-zh="放大字體">글씨 더 크게</button> <button data-close data-en="Close" data-zh="關閉">닫기</button>
+<p class="m" data-en="Sample address. In live use, the property’s address appears." data-zh="示範地址。正式營運時顯示住宿地址。">시연용 샘플 주소입니다. 실제 운영 시 숙소 주소로 표시됩니다.</p></div></div>
+<div class="ov" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dt"><div class="sheet">
+<h2 id="dt" data-en="Change status in 1 minute" data-zh="1分鐘切換狀態">1분 상태 전환</h2><p data-en="The guest screen changes at once. The time you press is recorded as the check time." data-zh="房客畫面立即更新，按下的時間記為確認時間。">운영자가 누르면 투숙객 화면이 바로 바뀝니다. 누른 시각이 ‘확인 시각’으로 기록됩니다.</p>
+<h3 data-en="Today’s drone light show" data-zh="今天的無人機燈光秀">오늘의 드론 라이트쇼</h3><div class="seg"><button data-st="0" aria-pressed="true">✓ 확인됨</button><button data-st="1" aria-pressed="false">! 변경</button><button data-st="2" aria-pressed="false">✕ 취소 · 우천</button></div>
+<p class="m" data-en="Demo buttons. In live use, press only after checking the official notice." data-zh="示範按鈕。正式營運時須確認官方公告後再按。">시연 버튼입니다. 실제 운영에서는 공식 공지를 확인한 뒤 누릅니다.</p><button data-close data-en="Close" data-zh="關閉">닫기</button></div></div>
+<div id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let L=0,st=0,time='17:40',tt,last;
+const S=[
+ {c:'ok',i:'✓',n:['확인됨','Confirmed','已確認'],s:['오늘 19:00 · 21:00 (2회)','Today 19:00 and 21:00 (2 shows)','今天 19:00、21:00（2場）'],d:['해변 어디서나 보입니다. 19시는 해 질 녘, 21시는 야경과 함께.','Visible from anywhere on the beach. 19:00 at dusk, 21:00 with the night view.','海邊各處都看得到。19點黃昏場，21點搭配夜景。']},
+ {c:'ch',i:'!',n:['변경','Changed','變更'],s:['오늘 21:00 (1회)','Today 21:00 (1 show)','今天 21:00（1場）'],d:['강풍 예보로 오늘 21:00 1회만 운영 · 19:00 회차 취소','Strong wind forecast: only the 21:00 show runs. 19:00 is cancelled.','因強風預報，今天僅演出21:00場，19:00場取消。']},
+ {c:'no',i:'✕',n:['취소','Cancelled','取消'],s:['','',''],d:['강풍으로 오늘 드론쇼가 취소되었습니다.','Today’s drone show is cancelled due to strong wind.','因強風，今天的無人機秀取消。']}];
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),3000)};
+const press=(sel,i)=>$$(sel).forEach((b,j)=>b.setAttribute('aria-pressed',i==j));
+function drone(){const x=S[st];$('#badge').className='b '+x.c;$('#badge').innerHTML=(st?'':'<span class="dot"></span>')+x.i+' '+x.n[L];
+$('#when').textContent=[`확인 ${time} · NOWRO 현장 확인`,`Checked ${time}, on site by NOWRO`,`${time}確認，NOWRO現場確認`][L];
+$('#sched').textContent=x.s[L];$('#desc').textContent=x.d[L];$('#planb').classList.toggle('open',st==2);
+$$('[data-st]').forEach((b,i)=>b.textContent=S[i].i+' '+(i<2?S[i].n[L]:['취소 · 우천','Cancelled / rain','取消・雨天'][L]));press('[data-st]',st)}
+$$('[data-st]').forEach((b,i)=>b.onclick=()=>{st=i;time=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'});drone();
+toast([`오늘 화면이 ‘${S[i].n[0]}’으로 바뀌었습니다 · 확인 시각 ${time} 기록`,`Today is now “${S[i].n[1]}”. Check time ${time} recorded.`,`今天畫面已改為「${S[i].n[2]}」，記錄確認時間 ${time}`][L])});
+function applyLang(i){L=i;document.documentElement.lang=['ko','en','zh-Hant'][i];
+$$('[data-en]').forEach(e=>{e.dataset.ko??=e.textContent;e.textContent=e.dataset[['ko','en','zh'][i]]});
+$$('[data-en-html]').forEach(e=>{e.dataset.koHtml??=e.innerHTML;e.innerHTML=e.dataset[['koHtml','enHtml','zhHtml'][i]]});
+press('[data-lang]',i);renderPlaces(true);renderFaq();drone()}
+$$('[data-lang]').forEach((b,i)=>b.onclick=()=>applyLang(i));
+const tabs=$$('nav button');tabs.forEach((b,i)=>b.onclick=()=>{$('nav i').style.transform=`translateX(${i*100}%)`;tabs.forEach(t=>t.removeAttribute('aria-current'));b.setAttribute('aria-current','page');$$('.panel').forEach((p,j)=>p.hidden=i!=j);scrollTo(0,0)});
+$$('[data-course]').forEach((b,i)=>b.onclick=()=>{press('[data-course]',i);$$('.course').forEach((c,j)=>c.hidden=i!=j)});
+const PLACES=[
+ {n:['광안리 해수욕장','Gwangalli Beach','廣安里海水浴場'],t:['일몰 30분 전 · 야간','30 min before sunset · night','日落前30分鐘 · 夜間'],w:['도보 3분','3 min walk','步行3分鐘'],d:['해변 산책과 야경. 드론쇼는 여기서 봅니다.','Beach walks and night views. Watch the drone show here.','海灘散步與夜景。無人機秀在這裡看。'],q:'광안리 해수욕장'},
+ {n:['광안대교','Gwangan Bridge','廣安大橋'],t:['해 질 녘 · 야간','Dusk · night','黃昏 · 夜間'],w:['도보 8분 (전망)','8 min walk (view)','步行8分鐘（觀景）'],d:['민락수변공원 쪽에서 다리가 가장 잘 보입니다.','Best seen from the Millak Waterfront Park side.','從民樂水邊公園一側看最美。'],q:'광안대교'},
+ {n:['민락수변공원','Millak Waterfront Park','民樂水邊公園'],t:['저녁 산책','Evening walk','傍晚散步'],w:['도보 5분','5 min walk','步行5分鐘'],d:['수변 데크와 회센터 거리. 밤 산책에 좋습니다.','Waterfront deck and seafood street. Good for a night walk.','水邊平台與生魚片街。適合夜晚散步。'],q:'민락수변공원'},
+ {n:['민락 회센터 (먹자골목)','Millak Raw-fish Center (food street)','民樂生魚片中心（美食街）'],t:['저녁','Dinner','晚餐'],w:['도보 5분','5 min walk','步行5分鐘'],d:['회 · 조개구이. 카드 가능 여부는 매장에서 확인하세요.','Sashimi and grilled shellfish. Check card acceptance at the shop.','生魚片・烤貝類。是否可刷卡請向店家確認。'],q:'민락 회센터'},
+ {n:['광안역 · 금련산역 (2호선)','Gwang-an · Geumnyeonsan Stn (Line 2)','廣安站 · 金蓮山站（2號線）'],t:['이동할 때','Getting around','移動時'],w:['도보 7분','7 min walk','步行7分鐘'],d:['2호선으로 해운대·서면 방향 이동.','Line 2 to Haeundae or Seomyeon.','搭2號線前往海雲台・西面方向。'],q:'광안역'},
+ {n:['부산 영화의 전당','Busan Cinema Center','釜山電影殿堂'],t:['비 오는 날','Rainy day','雨天'],w:['차 10분','10 min by car','車程10分鐘'],d:['실내 공간과 건축 야경. 드론쇼가 취소된 날 대안.','Indoor halls and architecture at night. A Plan B when the drone show is cancelled.','室內空間與建築夜景。無人機秀取消時的備案。'],q:'부산 영화의전당'}
+];
+const FAQS=[
+ [['드론쇼가 취소되면 어떻게 하나요?','What if the drone show is cancelled?','無人機秀取消了怎麼辦？'],['오늘 탭에서 상태를 먼저 확인하세요. 취소·우천이면 같은 화면 아래에 대안(Plan B)이 펼쳐집니다.','Check the status on the Today tab first. When it is cancelled or rainy, Plan B opens below the same card.','請先在「今天」分頁確認狀態。取消或雨天時，同一畫面下方會展開備案（Plan B）。']],
+ [['택시를 부르려면 어떻게 하나요?','How do I get a taxi?','怎麼叫計程車？'],['카카오 T 또는 Uber를 쓰고, 기사님께는 숙소 탭의 한국어 주소 카드를 전체 화면으로 보여주세요.','Use Kakao T or Uber, and show the driver the full-screen Korean address card in the Stay tab.','使用 Kakao T 或 Uber，並把「住宿」分頁的韓文地址卡全螢幕給司機看。']],
+ [['체크아웃 후 짐을 맡길 수 있나요?','Can I leave my luggage after check-out?','退房後可以寄放行李嗎？'],['호스트에게 문의하세요. 보관 가능 여부와 시간은 숙소마다 다릅니다.','Ask your host. Storage and hours differ by property.','請詢問房東。可否寄放與時間因住宿而異。']],
+ [['이 안내는 언제 기준인가요?','How fresh is this information?','這些資訊是什麼時候確認的？'],['항목마다 확인 시각이 붙어 있습니다. 확인하지 못한 항목은 ‘미확인’으로 표시합니다. 확인 시각 이후 바뀌었을 수 있으니 방문 전에 공식 공지를 확인하세요.','Each item shows its check time. Items we could not check are marked “Unconfirmed”. Things may change after the check time, so check the official notice before you go.','每個項目都附有確認時間。未能確認的項目標示「未確認」。確認時間之後可能有所變動，前往前請查看官方公告。']]
+];
+function bindMaps(){$$('[data-map]').forEach(a=>{a.href='https://map.naver.com/p/search/'+encodeURIComponent(a.dataset.map);a.target='_blank';a.rel='noopener'})}
+function renderPlaces(fresh){$('#places').innerHTML=PLACES.map(x=>`<article class="c r${fresh?' in':''}"><h3>${x.n[L]}</h3><p class="m">${x.t[L]} / ${x.w[L]}</p><p>${x.d[L]}</p><a class="btn sub" data-map="${x.q}">${['지도','Map','地圖'][L]}</a></article>`).join('');bindMaps()}
+function renderFaq(){$('#faq').innerHTML=FAQS.map((f,i)=>`<button class="faq" aria-expanded="false" aria-controls="a${i}">${f[0][L]}<span>＋</span></button><div class="acc" id="a${i}"><div><p>${f[1][L]}</p></div></div>`).join('');
+$$('.faq').forEach(b=>b.onclick=()=>{const o=b.nextElementSibling.classList.toggle('open');b.setAttribute('aria-expanded',o);b.lastChild.textContent=o?'－':'＋'})}
+renderPlaces(false);renderFaq();
+const bg=$$('header,main,footer'),close=()=>{if(!$('.ov.open'))return;$('.ov.open').classList.remove('open');bg.forEach(e=>e.inert=false);document.body.style.overflow='';last.focus()};
+$$('[data-open]').forEach(b=>b.onclick=()=>{last=b;const o=$('#'+b.dataset.open);o.classList.add('open');bg.forEach(e=>e.inert=true);document.body.style.overflow='hidden';setTimeout(()=>o.querySelector('button').focus(),60)});
+$$('[data-close]').forEach(b=>b.onclick=close);$$('.ov').forEach(o=>o.onclick=e=>{if(e.target==o)close()});addEventListener('keydown',e=>{if(e.key=='Escape')close()});
+$('#xl').onclick=e=>e.currentTarget.setAttribute('aria-pressed',$('#taxi').classList.toggle('xl'));
+$('#copy').onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText('gwangan-0626')}catch{getSelection().selectAllChildren($('#pw'));ok=document.execCommand('copy')}
+toast(ok?['와이파이 비밀번호를 복사했습니다.','Wi-Fi password copied.','已複製Wi-Fi密碼。'][L]:['복사하지 못했습니다. 비밀번호를 길게 눌러 복사하세요.','Could not copy. Press and hold the password.','無法複製，請長按密碼。'][L])};
+const io=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach((e,i)=>{e.target.style.transitionDelay=i*70+'ms';e.target.classList.add('in');io.unobserve(e.target);setTimeout(()=>e.target.style.transitionDelay='',800)}));
+$$('.r').forEach(e=>io.observe(e));drone();
+</script><script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('./sw.js').catch(function(){})})}</script>
+</body></html>
+<!--
+| 슬러그 | 비율 | 섹션 | 영문 장면 설명 | 한국어 alt |
+|---|---|---|---|---|
+| hero-gwangan | 16:9 | Today 상단 | Gwangalli Beach and Gwangan Bridge at dusk, calm sea, first city lights, no text | 해 질 녘 광안리 해변과 광안대교 |
+| drone-night | 4:3 | 드론쇼 카드 | Drone light show over the night sea beside a lit bridge, no text | 밤바다 위 드론쇼 |
+| rainy-cafe | 4:3 | Plan B 카페 | Gwangalli cafe window on a rainy day, sea outside, warm interior | 비 오는 날 광안리 카페 |
+| coastal-walk | 4:3 | 걷기 코스 | Quiet seaside promenade in the morning, no text | 아침 해안 산책로 |
+-->
