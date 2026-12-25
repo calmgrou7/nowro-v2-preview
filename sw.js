@@ -1,42 +1,23 @@
-/* NOWRO for Hosts V2 — 오프라인 앱 셸 서비스 워커 (시연용 정적 사이트) */
-const CACHE = 'nowro-v2-shell-v1';
-const SHELL = ["./", "index.html", "manifest.json", "images/hero-gwangan.webp", "images/drone-night.webp", "images/rainy-cafe.webp", "images/coastal-walk.webp", "images/og-image.jpg", "images/icons/icon-192.png", "images/icons/icon-512.png", "images/icons/icon-maskable-512.png", "images/icons/apple-touch-icon.png", "images/icons/favicon-32.png", "images/icons/favicon.svg"];
-
-self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
-});
-
-self.addEventListener('activate', (e) => {
-  e.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
-});
-
-self.addEventListener('fetch', (e) => {
-  const req = e.request;
-  if (req.method !== 'GET') return;
-  const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
-
-  if (req.mode === 'navigate') {
-    e.respondWith(
-      fetch(req).then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put('index.html', copy));
-        return res;
-      }).catch(() => caches.match(req).then((r) => r || caches.match('index.html')).then((r) => r || caches.match('./')))
-    );
-    return;
-  }
-
-  e.respondWith(
-    caches.match(req).then((hit) => hit || fetch(req).then((res) => {
-      if (res && res.ok) {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(req, copy));
-      }
-      return res;
-    }))
-  );
+'use strict';
+// Only optional local photos are intercepted. Never store pages, data or requests.
+self.addEventListener('install', e => e.waitUntil(self.skipWaiting()));
+self.addEventListener('activate', e => e.waitUntil(
+  // Drop caches left by the previous V2 shell worker so no stale copy can resurface.
+  // Only this project's legacy caches; other previews on this origin keep theirs.
+  caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('nowro-v2-')).map(k => caches.delete(k))))
+    .then(() => self.clients.claim())));
+const photos = new Set(['hero-gwangan','drone-night','coastal-walk','rainy-cafe']
+  .map(key => new URL('images/'+key+'.webp', self.registration.scope).href));
+self.addEventListener('fetch', event => {
+  if (!photos.has(event.request.url) || event.request.method !== 'GET') return;
+  event.respondWith((async () => {
+    try {
+      const result = await fetch(event.request);
+      const type = result.headers.get('Content-Type') || '';
+      if (result.ok && (type.startsWith('image/') || /x-webp|octet-stream/i.test(type))) return result;
+    } catch {}
+    // Signal an empty slot to the renderer without a broken image or a cached 404.
+    return new Response('<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"/>',
+      { headers:{'Content-Type':'image/svg+xml','Cache-Control':'no-store'} });
+  })());
 });

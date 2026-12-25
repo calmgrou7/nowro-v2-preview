@@ -1,0 +1,2810 @@
+{
+  "meta": {
+    "schema": "3.0",
+    "demo_notice": true,
+    "timezone": "Asia/Seoul",
+    "info_date": "2026-12-25",
+    "languages": [
+      "ko",
+      "en",
+      "zh-Hant"
+    ],
+    "images_ready": true
+  },
+  "events": [
+    {
+      "id": "ev-light",
+      "type": "event",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "제13회 해운대 빛축제",
+        "en": "13th Haeundae Lighting Festival",
+        "zh-Hant": "第13屆海雲臺燈光節"
+      },
+      "body": {
+        "ko": "visitbusan.app 기준 2026.11.29 – 2027.01.18. 부산관광포털은 11/28 – 1/10로 안내해요.",
+        "en": "visitbusan.app lists 29 Nov 2026 – 18 Jan 2027. The city tourism portal lists 28 Nov – 10 Jan.",
+        "zh-Hant": "visitbusan.app 列為 2026.11.29 – 2027.01.18。釜山觀光入口網站則列為 11/28 – 1/10。"
+      },
+      "status": "checked",
+      "checked_at": "2026-12-25T15:00:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://visitbusan.app/en/events"
+      },
+      "expires_at": "2026-12-26T09:00:00+09:00",
+      "info_date": "2026-12-25",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "weekday": null,
+      "sessions": [],
+      "sessions_override": {},
+      "place_id": null,
+      "official_url": "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6503",
+      "planb_ids": [
+        "pb-cancel"
+      ],
+      "change_note": null,
+      "start_date": "2026-11-29",
+      "end_date": "2027-01-18"
+    },
+    {
+      "id": "ev-drone",
+      "type": "event",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "광안리 M 드론라이트쇼",
+        "en": "Gwangalli M Drone Light Show",
+        "zh-Hant": "廣安里 M 無人機燈光秀"
+      },
+      "body": {
+        "ko": "동절기 토요일 19:00·21:00 예정. 12/26(토) 공연과 12/31 23:50 카운트다운은 공식 공지를 확인하세요.",
+        "en": "Winter Saturdays at 19:00 and 21:00. Check notices for the 26 Dec shows and the 31 Dec countdown at 23:50.",
+        "zh-Hant": "冬季週六預定於 19:00、21:00 演出。12/26（六）的場次和 12/31 23:50 的跨年倒數請以官方公告為準。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "weekday": 6,
+      "sessions": [
+        "19:00",
+        "21:00"
+      ],
+      "sessions_override": {
+        "2026-12-31": [
+          "23:50"
+        ]
+      },
+      "place_id": null,
+      "official_url": "https://www.gwangallimdrone.co.kr/notice",
+      "planb_ids": [
+        "pb-cancel",
+        "pb-rain"
+      ],
+      "change_note": null,
+      "next_date": "2026-12-26",
+      "image": "drone-night"
+    },
+    {
+      "id": "ev-market",
+      "type": "event",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "해변 공예 장터",
+        "en": "Beach craft market",
+        "zh-Hant": "海邊手作市集"
+      },
+      "body": {
+        "ko": "부산 풍경을 담은 엽서와 소품을 둘러보세요.",
+        "en": "Browse postcards and crafts inspired by Busan.",
+        "zh-Hant": "逛逛以釜山風景為主題的明信片和手作小物。"
+      },
+      "status": "changed",
+      "checked_at": "2026-12-25T15:00:00+09:00",
+      "checked_by": "demo",
+      "evidence": {
+        "kind": "demo",
+        "url": "",
+        "note": "demo"
+      },
+      "expires_at": "2026-12-26T09:00:00+09:00",
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "weekday": null,
+      "sessions": [],
+      "sessions_override": {},
+      "place_id": "pl-market",
+      "official_url": null,
+      "planb_ids": [
+        "pb-rain",
+        "pb-cancel"
+      ],
+      "change_note": {
+        "ko": "비 소식으로 해변에서 실내 공방으로 옮겼어요.",
+        "en": "Rain is forecast, so the market has moved indoors to a studio.",
+        "zh-Hant": "因預報有雨，市集改在室內工作室舉行。"
+      }
+    },
+    {
+      "id": "ev-music",
+      "type": "event",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "파도 소리 작은 음악회",
+        "en": "Seaside acoustic concert",
+        "zh-Hant": "海邊不插電音樂會"
+      },
+      "body": {
+        "ko": "바다를 바라보며 듣는 어쿠스틱 기타 공연입니다.",
+        "en": "An acoustic guitar set by the water.",
+        "zh-Hant": "在海邊聆聽木吉他演奏。"
+      },
+      "status": "cancelled",
+      "checked_at": "2026-12-25T15:00:00+09:00",
+      "checked_by": "demo",
+      "evidence": {
+        "kind": "demo",
+        "url": "",
+        "note": "demo"
+      },
+      "expires_at": "2026-12-26T09:00:00+09:00",
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "weekday": null,
+      "sessions": [],
+      "sessions_override": {},
+      "place_id": "pl-stage",
+      "official_url": null,
+      "planb_ids": [
+        "pb-cancel"
+      ],
+      "change_note": {
+        "ko": "강풍으로 야외 공연이 취소됐어요.",
+        "en": "Strong winds cancelled the outdoor show.",
+        "zh-Hant": "因強風取消戶外演出。"
+      }
+    },
+    {
+      "id": "ev-walk",
+      "type": "event",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "해변 사진 산책",
+        "en": "Beach photo walk",
+        "zh-Hant": "海邊攝影散步"
+      },
+      "body": {
+        "ko": "해변을 따라 걸으며 다리와 수평선을 한 장에 담아 보세요.",
+        "en": "Frame the bridge and horizon together on a walk along the shore.",
+        "zh-Hant": "沿著海岸散步，把大橋與海平面一起拍進相片。"
+      },
+      "status": "unconfirmed",
+      "checked_at": "2026-12-24T15:00:00+09:00",
+      "checked_by": "demo",
+      "evidence": {
+        "kind": "demo",
+        "url": "",
+        "note": "demo"
+      },
+      "expires_at": "2026-12-25T09:00:00+09:00",
+      "info_date": "2026-12-24",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "weekday": null,
+      "sessions": [],
+      "sessions_override": {},
+      "place_id": "pl-beach",
+      "official_url": null,
+      "planb_ids": [
+        "pb-rain"
+      ],
+      "change_note": null
+    },
+    {
+      "id": "ev-print",
+      "type": "event",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "광안리 판화 체험",
+        "en": "Gwangalli printmaking",
+        "zh-Hant": "廣安里版畫體驗"
+      },
+      "body": {
+        "ko": "파도 무늬로 나만의 엽서를 찍어 보세요.",
+        "en": "Print a wave pattern on your own postcard.",
+        "zh-Hant": "用海浪圖案印製專屬明信片。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "weekday": null,
+      "sessions": [],
+      "sessions_override": {},
+      "place_id": "pl-studio",
+      "official_url": null,
+      "planb_ids": [
+        "pb-cancel"
+      ],
+      "change_note": null
+    }
+  ],
+  "places": [
+    {
+      "id": "pl-sample-a",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 창가 카페",
+        "en": "Sample Window Café",
+        "zh-Hant": "範例窗邊咖啡館"
+      },
+      "body": {
+        "ko": "창가에 앉아 빗소리를 들으며 잠깐 쉬어요.",
+        "en": "Take a window seat and listen to the rain.",
+        "zh-Hant": "坐在窗邊，聽著雨聲休息一下。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "cafe",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 바다뷰 카페",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      }
+    },
+    {
+      "id": "pl-sample-b",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 독립서점",
+        "en": "Sample Bookshop",
+        "zh-Hant": "範例獨立書店"
+      },
+      "body": {
+        "ko": "동네 사진집에서 다음 산책길을 찾아보세요.",
+        "en": "Look through local photo books for your next walk.",
+        "zh-Hant": "翻翻在地攝影集，找下次散步的靈感。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "bookshop",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 독립서점",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      }
+    },
+    {
+      "id": "pl-studio",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 판화 공방",
+        "en": "Sample Print Studio",
+        "zh-Hant": "範例版畫工作室"
+      },
+      "body": {
+        "ko": "종이와 잉크로 만든 소품을 구경해 보세요.",
+        "en": "Browse small paper and ink prints.",
+        "zh-Hant": "欣賞紙張與油墨製成的版畫小品。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "art",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 판화 공방",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      }
+    },
+    {
+      "id": "pl-gallery",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 골목 전시실",
+        "en": "Sample Alley Gallery",
+        "zh-Hant": "範例巷弄藝廊"
+      },
+      "body": {
+        "ko": "골목 안에서 작은 전시를 찾아보세요.",
+        "en": "Explore a small exhibition off the main street.",
+        "zh-Hant": "走進小巷，找一場小型展覽。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "gallery",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 전시관",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      }
+    },
+    {
+      "id": "pl-beach",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "해변 산책로 입구",
+        "en": "Beach promenade entrance",
+        "zh-Hant": "海濱步道入口"
+      },
+      "body": {
+        "ko": "바다가 보이는 산책로에서 출발해요.",
+        "en": "Start on the promenade facing the sea.",
+        "zh-Hant": "從面海的步道出發。"
+      },
+      "status": "checked",
+      "checked_at": "2026-12-24T15:00:00+09:00",
+      "checked_by": "demo",
+      "evidence": {
+        "kind": "demo",
+        "url": "",
+        "note": "demo"
+      },
+      "expires_at": "2026-12-25T09:00:00+09:00",
+      "info_date": "2026-12-24",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "shore",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 해수욕장",
+      "walk_min": null,
+      "indoor": false,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      }
+    },
+    {
+      "id": "pl-bridge",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "다리 전망 쉼터",
+        "en": "Bridge lookout",
+        "zh-Hant": "大橋觀景休息區"
+      },
+      "body": {
+        "ko": "다리 전체가 보이는 곳에서 잠시 쉬어요.",
+        "en": "Pause where you can see the whole bridge.",
+        "zh-Hant": "在能看見大橋全景的地方停下來休息。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "lookout",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 광안대교 전망",
+      "walk_min": null,
+      "indoor": false,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      }
+    },
+    {
+      "id": "pl-bay",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "바닷가 공원",
+        "en": "Waterfront park",
+        "zh-Hant": "海濱公園"
+      },
+      "body": {
+        "ko": "공원에 도착하면 돌아갈 길을 정해요.",
+        "en": "Choose your route back when you reach the park.",
+        "zh-Hant": "抵達公園後，規劃回程路線。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "park",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 수변공원",
+      "walk_min": null,
+      "indoor": false,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      }
+    },
+    {
+      "id": "pl-market",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 공예 장터",
+        "en": "Sample Craft Market",
+        "zh-Hant": "範例手作市集"
+      },
+      "body": {
+        "ko": "공예품과 수공예 엽서를 구경해요.",
+        "en": "Browse handmade crafts and postcards.",
+        "zh-Hant": "逛逛手工藝品和明信片。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "market",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 공예",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      }
+    },
+    {
+      "id": "pl-stage",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 해변 무대",
+        "en": "Sample Beach Stage",
+        "zh-Hant": "範例海灘舞台"
+      },
+      "body": {
+        "ko": "공연 전에 현장 안내를 살펴보세요.",
+        "en": "Check the notices at the stage before the show.",
+        "zh-Hant": "演出前請先查看舞台旁的公告。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "stage",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 야외무대",
+      "walk_min": null,
+      "indoor": false,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      }
+    }
+  ],
+  "planb": [
+    {
+      "id": "pb-rain",
+      "type": "planb",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "비 오는 날 실내에서",
+        "en": "Indoors on a rainy day",
+        "zh-Hant": "雨天室內行程"
+      },
+      "body": {
+        "ko": "비를 피해 잠시 머물 곳을 골라보세요.",
+        "en": "Pick a place to wait out the rain.",
+        "zh-Hant": "選個地方避雨，休息一下。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "trigger": "rain",
+      "option_place_ids": [
+        "pl-sample-a",
+        "pl-sample-b"
+      ],
+      "reason": {
+        "ko": "비를 피해 잠시 머물 곳을 골라보세요.",
+        "en": "Pick a place to wait out the rain.",
+        "zh-Hant": "選個地方避雨，休息一下。"
+      }
+    },
+    {
+      "id": "pb-cancel",
+      "type": "planb",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "공연 대신 골목으로",
+        "en": "Explore the side streets",
+        "zh-Hant": "改逛巷弄"
+      },
+      "body": {
+        "ko": "행사가 취소되면 동네 공방이나 전시실을 찾아보세요.",
+        "en": "If the event is off, try a local studio or gallery.",
+        "zh-Hant": "活動取消時，可以到附近的工作室或藝廊走走。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "trigger": "cancel",
+      "option_place_ids": [
+        "pl-studio",
+        "pl-gallery"
+      ],
+      "reason": {
+        "ko": "행사가 취소되면 동네 공방이나 전시실을 찾아보세요.",
+        "en": "If the event is off, try a local studio or gallery.",
+        "zh-Hant": "活動取消時，可以到附近的工作室或藝廊走走。"
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-rain",
+      "type": "course",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "빗소리와 책 한 권",
+        "en": "Coffee and a book",
+        "zh-Hant": "雨聲與一本書"
+      },
+      "body": {
+        "ko": "카페와 서점 사이를 짧게 걸어요.",
+        "en": "A short walk from a café to a bookshop.",
+        "zh-Hant": "從咖啡館走一小段路到書店。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "mode": "rain",
+      "image": "rainy-cafe",
+      "stops": [
+        {
+          "place_id": "pl-sample-a",
+          "minutes": 5
+        },
+        {
+          "place_id": "pl-sample-b",
+          "minutes": 8
+        }
+      ],
+      "total_min": 13,
+      "planb_ids": [
+        "pb-rain",
+        "pb-cancel"
+      ]
+    },
+    {
+      "id": "course-hour",
+      "type": "course",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "바다를 따라 한 시간",
+        "en": "An hour by the sea",
+        "zh-Hant": "沿海散步一小時"
+      },
+      "body": {
+        "ko": "해변에서 다리를 지나 공원까지 천천히 걸어요.",
+        "en": "Follow the shore past the bridge to the park.",
+        "zh-Hant": "沿著海岸欣賞大橋，慢慢走到公園。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "mode": "hour",
+      "image": "coastal-walk",
+      "stops": [
+        {
+          "place_id": "pl-beach",
+          "minutes": 10
+        },
+        {
+          "place_id": "pl-bridge",
+          "minutes": 20
+        },
+        {
+          "place_id": "pl-bay",
+          "minutes": 30
+        }
+      ],
+      "total_min": 60,
+      "planb_ids": [
+        "pb-rain",
+        "pb-cancel"
+      ]
+    },
+    {
+      "id": "course-night",
+      "type": "course",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "불빛을 따라 걷는 밤",
+        "en": "A walk under the lights",
+        "zh-Hant": "沿著燈光夜遊"
+      },
+      "body": {
+        "ko": "해변에서 다리 야경을 감상하세요. 드론쇼 일정은 공지를 확인하세요.",
+        "en": "Enjoy the bridge lights from the beach. Check the drone show notice before you go.",
+        "zh-Hant": "在海灘欣賞大橋夜景。出發前請查看無人機表演公告。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "mode": "night",
+      "image": "drone-night",
+      "stops": [
+        {
+          "place_id": "pl-beach",
+          "minutes": 10
+        },
+        {
+          "place_id": "pl-bridge",
+          "minutes": 15
+        }
+      ],
+      "total_min": 25,
+      "planb_ids": [
+        "pb-rain",
+        "pb-cancel"
+      ]
+    }
+  ],
+  "food": [
+    {
+      "id": "food-a",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 국밥집 A",
+        "en": "Sample Pork Soup A",
+        "zh-Hant": "範例豬肉湯飯店 A"
+      },
+      "body": {
+        "ko": "돼지국밥과 밥",
+        "en": "Pork soup with rice",
+        "zh-Hant": "豬肉湯飯"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 국밥",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": true,
+      "foreign_pay": true,
+      "solo": true,
+      "vegetarian": false,
+      "allergen_note": {
+        "ko": "양념에 새우젓이 들어가는지 물어보세요.",
+        "en": "Ask whether the seasoning contains salted shrimp.",
+        "zh-Hant": "請詢問調味料是否含有蝦醬。"
+      },
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": false,
+      "order_phrase": {
+        "ko": "돼지국밥 한 그릇에 밥은 따로 주세요.",
+        "en": "One pork soup with rice on the side, please.",
+        "zh-Hant": "請給我一份豬肉湯飯，白飯分開放。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-b",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 비빔밥집 B",
+        "en": "Sample Bibimbap B",
+        "zh-Hant": "範例拌飯店 B"
+      },
+      "body": {
+        "ko": "제철 나물 비빔밥",
+        "en": "Bibimbap with seasonal greens",
+        "zh-Hant": "時令野菜拌飯"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 비빔밥",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 2,
+      "card": true,
+      "foreign_pay": true,
+      "solo": true,
+      "vegetarian": "option",
+      "allergen_note": {
+        "ko": "양념장에 대두나 밀이 들어가는지 물어보세요.",
+        "en": "Ask whether the sauce contains soy or wheat.",
+        "zh-Hant": "請詢問醬料是否含有大豆或小麥。"
+      },
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": true,
+      "order_phrase": {
+        "ko": "고기와 달걀을 빼고 만들 수 있나요?",
+        "en": "Could you make this without meat or egg?",
+        "zh-Hant": "可以不放肉和雞蛋嗎？"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-c",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 밀면집 C",
+        "en": "Sample Milmyeon C",
+        "zh-Hant": "範例小麥冷麵店 C"
+      },
+      "body": {
+        "ko": "물밀면과 비빔밀면",
+        "en": "Chilled wheat noodles in broth or spicy sauce",
+        "zh-Hant": "湯冷麵與辣拌冷麵"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 밀면",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": false,
+      "foreign_pay": false,
+      "solo": true,
+      "vegetarian": false,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": false,
+      "order_phrase": {
+        "ko": "물밀면 한 그릇에 양념은 따로 주세요.",
+        "en": "One cold noodle soup with the spicy sauce on the side, please.",
+        "zh-Hant": "請給我一碗湯冷麵，辣醬另外放。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-d",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 채식 식당 D",
+        "en": "Sample Vegan Kitchen D",
+        "zh-Hant": "範例純素餐廳 D"
+      },
+      "body": {
+        "ko": "구운 채소와 두부 정식",
+        "en": "Roasted vegetables and tofu set",
+        "zh-Hant": "烤蔬菜與豆腐套餐"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 채식 식당",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 3,
+      "card": true,
+      "foreign_pay": true,
+      "solo": true,
+      "vegetarian": "vegan",
+      "allergen_note": {
+        "ko": "두부와 소스의 콩 성분을 확인하세요.",
+        "en": "Ask about soy in the tofu and sauce.",
+        "zh-Hant": "請確認豆腐和醬汁中的大豆成分。"
+      },
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": true,
+      "order_phrase": {
+        "ko": "오늘 채식 정식에는 어떤 반찬이 나오나요?",
+        "en": "What side dishes come with the vegan set today?",
+        "zh-Hant": "今天的純素套餐有哪些小菜？"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-e",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 횟집 E",
+        "en": "Sample Sashimi E",
+        "zh-Hant": "範例生魚片店 E"
+      },
+      "body": {
+        "ko": "모둠회와 매운탕",
+        "en": "Assorted sashimi and spicy fish stew",
+        "zh-Hant": "綜合生魚片與辣魚湯"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 횟집",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 3,
+      "card": true,
+      "foreign_pay": true,
+      "solo": false,
+      "vegetarian": false,
+      "allergen_note": {
+        "ko": "곁들이는 해산물의 종류를 확인하세요.",
+        "en": "Ask which seafood comes with the platter.",
+        "zh-Hant": "請確認附餐包含哪些海鮮。"
+      },
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": true,
+      "order_phrase": {
+        "ko": "모둠회는 몇 명부터 주문할 수 있나요?",
+        "en": "What is the minimum party size for the sashimi platter?",
+        "zh-Hant": "綜合生魚片最少要幾個人才能點？"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-f",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 김밥집 F",
+        "en": "Sample Gimbap F",
+        "zh-Hant": "範例紫菜飯捲店 F"
+      },
+      "body": {
+        "ko": "채소 김밥",
+        "en": "Vegetable rice rolls",
+        "zh-Hant": "蔬菜紫菜飯捲"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 김밥",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": true,
+      "foreign_pay": false,
+      "solo": true,
+      "vegetarian": "option",
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": false,
+      "order_phrase": {
+        "ko": "채소 김밥 한 줄 포장해 주세요.",
+        "en": "One vegetable rice roll to go, please.",
+        "zh-Hant": "請給我一條蔬菜紫菜飯捲，外帶。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-g",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 파전집 G",
+        "en": "Sample Pancake House G",
+        "zh-Hant": "範例韓式煎餅店 G"
+      },
+      "body": {
+        "ko": "파전과 감자전",
+        "en": "Scallion and potato pancakes",
+        "zh-Hant": "蔥煎餅與馬鈴薯煎餅"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 파전",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 2,
+      "card": false,
+      "foreign_pay": false,
+      "solo": false,
+      "vegetarian": "option",
+      "allergen_note": {
+        "ko": "반죽에 달걀이나 밀이 들어가는지 물어보세요.",
+        "en": "Ask about egg and wheat in the batter.",
+        "zh-Hant": "請詢問麵糊裡是否含有雞蛋或小麥。"
+      },
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": false,
+      "order_phrase": {
+        "ko": "해물 없이 파전만 주문할 수 있나요?",
+        "en": "Can I order the scallion pancake without seafood?",
+        "zh-Hant": "蔥煎餅可以不加海鮮嗎？"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-h",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 생선구이집 H",
+        "en": "Sample Grilled Fish H",
+        "zh-Hant": "範例烤魚店 H"
+      },
+      "body": {
+        "ko": "고등어구이 정식",
+        "en": "Grilled mackerel set",
+        "zh-Hant": "烤鯖魚套餐"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 생선구이",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 2,
+      "card": true,
+      "foreign_pay": true,
+      "solo": null,
+      "vegetarian": false,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "고등어구이 정식은 혼자서도 주문할 수 있나요?",
+        "en": "Can I order the grilled mackerel set for one?",
+        "zh-Hant": "一個人可以點烤鯖魚套餐嗎？"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-i",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 빵집 I",
+        "en": "Sample Bakery I",
+        "zh-Hant": "範例麵包店 I"
+      },
+      "body": {
+        "ko": "쌀빵과 통밀빵",
+        "en": "Rice bread and whole wheat bread",
+        "zh-Hant": "米麵包與全麥麵包"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 빵집",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": null,
+      "foreign_pay": null,
+      "solo": true,
+      "vegetarian": "option",
+      "allergen_note": {
+        "ko": "쌀빵에도 밀가루를 섞는지 확인하세요.",
+        "en": "Ask if the rice bread also contains wheat flour.",
+        "zh-Hant": "請確認米麵包是否也加了小麥粉。"
+      },
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": false,
+      "order_phrase": {
+        "ko": "이 빵에 우유가 들어가나요?",
+        "en": "Does this bread contain milk?",
+        "zh-Hant": "這款麵包有加牛奶嗎？"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-j",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 두부집 J",
+        "en": "Sample Tofu House J",
+        "zh-Hant": "範例豆腐店 J"
+      },
+      "body": {
+        "ko": "순두부찌개",
+        "en": "Soft tofu stew",
+        "zh-Hant": "嫩豆腐鍋"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 두부",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 2,
+      "card": true,
+      "foreign_pay": null,
+      "solo": true,
+      "vegetarian": null,
+      "allergen_note": {
+        "ko": "찌개에 조개류가 들어가는지 물어보세요.",
+        "en": "Ask whether the stew contains shellfish.",
+        "zh-Hant": "請詢問鍋裡是否有貝類。"
+      },
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": false,
+      "order_phrase": {
+        "ko": "순두부찌개에 어떤 육수를 쓰시나요?",
+        "en": "What broth do you use for the soft tofu stew?",
+        "zh-Hant": "嫩豆腐鍋用的是哪一種高湯？"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-k",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 구이집 K",
+        "en": "Sample Barbecue K",
+        "zh-Hant": "範例烤肉店 K"
+      },
+      "body": {
+        "ko": "숯불 돼지갈비",
+        "en": "Charcoal-grilled pork ribs",
+        "zh-Hant": "炭烤豬排骨"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 고깃집",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 3,
+      "card": true,
+      "foreign_pay": false,
+      "solo": false,
+      "vegetarian": false,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": false,
+      "order_phrase": {
+        "ko": "양념하지 않은 고기도 있나요?",
+        "en": "Do you also have unmarinated meat?",
+        "zh-Hant": "有沒有未醃製的肉？"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-l",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 샐러드집 L",
+        "en": "Sample Salad Bar L",
+        "zh-Hant": "範例沙拉店 L"
+      },
+      "body": {
+        "ko": "곡물과 버섯 샐러드",
+        "en": "Grain and mushroom salad",
+        "zh-Hant": "穀物蘑菇沙拉"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 샐러드",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 2,
+      "card": false,
+      "foreign_pay": false,
+      "solo": true,
+      "vegetarian": "vegan",
+      "allergen_note": {
+        "ko": "드레싱과 토핑에 견과류가 있는지 물어보세요.",
+        "en": "Ask about nuts in the dressing and toppings.",
+        "zh-Hant": "請詢問沙拉醬和配料是否含有堅果。"
+      },
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": true,
+      "order_phrase": {
+        "ko": "드레싱은 따로 담아 주세요.",
+        "en": "Please serve the dressing on the side.",
+        "zh-Hant": "沙拉醬請另外裝。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-m",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 분식집 M",
+        "en": "Sample Snack Bar M",
+        "zh-Hant": "範例韓式小吃店 M"
+      },
+      "body": {
+        "ko": "떡볶이와 어묵",
+        "en": "Spicy rice cakes and fish cakes",
+        "zh-Hant": "辣炒年糕與魚板"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 분식",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": true,
+      "foreign_pay": true,
+      "solo": true,
+      "vegetarian": false,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": false,
+      "order_phrase": {
+        "ko": "떡볶이 덜 맵게 해 주실 수 있나요?",
+        "en": "Could you make the rice cakes less spicy?",
+        "zh-Hant": "辣炒年糕可以做小辣嗎？"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-n",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 만둣집 N",
+        "en": "Sample Dumplings N",
+        "zh-Hant": "範例餃子店 N"
+      },
+      "body": {
+        "ko": "채소 만두와 고기만두",
+        "en": "Vegetable and meat dumplings",
+        "zh-Hant": "蔬菜餃與肉餃"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 만두",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": true,
+      "foreign_pay": true,
+      "solo": true,
+      "vegetarian": "option",
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "채소 만두에 고기나 해산물이 들어가나요?",
+        "en": "Do the vegetable dumplings contain meat or seafood?",
+        "zh-Hant": "蔬菜餃裡有肉或海鮮嗎？"
+      },
+      "wallet_pay": null
+    },
+    {
+      "id": "food-o",
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 찻집 O",
+        "en": "Sample Tea House O",
+        "zh-Hant": "範例茶館 O"
+      },
+      "body": {
+        "ko": "전통차와 떡",
+        "en": "Traditional tea and rice cakes",
+        "zh-Hant": "傳統茶與韓式年糕"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "food",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 찻집",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 2,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": {
+        "ko": "떡고물에 땅콩이나 콩가루를 쓰는지 확인하세요.",
+        "en": "Ask whether the rice cake coating contains peanuts or soy flour.",
+        "zh-Hant": "請確認年糕表面的粉是否含有花生或黃豆粉。"
+      },
+      "hours_text": {
+        "ko": "영업시간은 현장에서 확인하세요.",
+        "en": "Check hours on site.",
+        "zh-Hant": "請到現場確認營業時間。"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "단맛을 더하지 않은 차가 있나요?",
+        "en": "Do you have tea with no added sweetener?",
+        "zh-Hant": "有沒有不加糖的茶？"
+      },
+      "wallet_pay": null
+    }
+  ],
+  "convenience": [
+    {
+      "id": "svc-luggage-a",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 역 보관함 A",
+        "en": "Sample Station Lockers A",
+        "zh-Hant": "範例車站置物櫃 A"
+      },
+      "body": {
+        "ko": "큰 캐리어가 들어가는지 확인하세요.",
+        "en": "Check whether a large suitcase fits.",
+        "zh-Hant": "請確認能否放入大型行李箱。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "luggage",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 역 물품보관함",
+      "fee_text": {
+        "ko": "크기별 요금 문의",
+        "en": "Check fees by size",
+        "zh-Hant": "請洽詢各尺寸費用"
+      },
+      "hours_text": {
+        "ko": "마지막 수령 시각 확인",
+        "en": "Ask about the last pickup time",
+        "zh-Hant": "請確認最晚取件時間"
+      }
+    },
+    {
+      "id": "svc-luggage-b",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 짐 보관소 B",
+        "en": "Sample Luggage Storage B",
+        "zh-Hant": "範例行李寄存處 B"
+      },
+      "body": {
+        "ko": "보관증이 필요한지 물어보세요.",
+        "en": "Ask if you need a claim ticket.",
+        "zh-Hant": "請詢問是否需要取件憑證。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "luggage",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 짐 보관",
+      "fee_text": {
+        "ko": "크기별 요금 문의",
+        "en": "Check fees by size",
+        "zh-Hant": "請洽詢各尺寸費用"
+      },
+      "hours_text": {
+        "ko": "마지막 수령 시각 확인",
+        "en": "Ask about the last pickup time",
+        "zh-Hant": "請確認最晚取件時間"
+      }
+    },
+    {
+      "id": "svc-luggage-c",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 무인 보관함 C",
+        "en": "Sample Self-service Lockers C",
+        "zh-Hant": "範例自助置物櫃 C"
+      },
+      "body": {
+        "ko": "결제 전에 잠금 해제 방법을 확인하세요.",
+        "en": "Check how to open the locker before paying.",
+        "zh-Hant": "付款前請確認開鎖方式。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "luggage",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 무인보관함",
+      "fee_text": {
+        "ko": "크기별 요금 문의",
+        "en": "Check fees by size",
+        "zh-Hant": "請洽詢各尺寸費用"
+      },
+      "hours_text": {
+        "ko": "마지막 수령 시각 확인",
+        "en": "Ask about the last pickup time",
+        "zh-Hant": "請確認最晚取件時間"
+      }
+    },
+    {
+      "id": "svc-luggage-d",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 캐리어 보관소 D",
+        "en": "Sample Suitcase Storage D",
+        "zh-Hant": "範例行李箱寄存處 D"
+      },
+      "body": {
+        "ko": "이튿날 찾아갈 수 있는지 물어보세요.",
+        "en": "Ask if you can collect bags the next day.",
+        "zh-Hant": "請詢問隔天能否取件。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "luggage",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 캐리어 보관",
+      "fee_text": {
+        "ko": "크기별 요금 문의",
+        "en": "Check fees by size",
+        "zh-Hant": "請洽詢各尺寸費用"
+      },
+      "hours_text": {
+        "ko": "마지막 수령 시각 확인",
+        "en": "Ask about the last pickup time",
+        "zh-Hant": "請確認最晚取件時間"
+      }
+    },
+    {
+      "id": "svc-laundry-a",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 셀프 빨래방 A",
+        "en": "Sample Laundromat A",
+        "zh-Hant": "範例自助洗衣店 A"
+      },
+      "body": {
+        "ko": "세제가 포함되는지 확인하세요.",
+        "en": "Ask whether detergent is included.",
+        "zh-Hant": "請確認是否提供洗衣精。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "laundry",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 셀프 빨래방",
+      "fee_text": {
+        "ko": "세탁·건조 요금 확인",
+        "en": "Check wash and dry prices",
+        "zh-Hant": "請確認洗衣與烘衣費用"
+      },
+      "hours_text": {
+        "ko": "마지막 세탁 시작 시각 확인",
+        "en": "Check the last wash time",
+        "zh-Hant": "請確認最晚開始洗衣的時間"
+      }
+    },
+    {
+      "id": "svc-laundry-b",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 세탁소 B",
+        "en": "Sample Laundry Service B",
+        "zh-Hant": "範例洗衣店 B"
+      },
+      "body": {
+        "ko": "출국 전 받을 수 있는지 물어보세요.",
+        "en": "Check if your laundry will be ready before departure.",
+        "zh-Hant": "請詢問能否在離境前取件。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "laundry",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 세탁소",
+      "fee_text": {
+        "ko": "세탁·건조 요금 확인",
+        "en": "Check wash and dry prices",
+        "zh-Hant": "請確認洗衣與烘衣費用"
+      },
+      "hours_text": {
+        "ko": "마지막 세탁 시작 시각 확인",
+        "en": "Check the last wash time",
+        "zh-Hant": "請確認最晚開始洗衣的時間"
+      }
+    },
+    {
+      "id": "svc-laundry-c",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 코인 세탁실 C",
+        "en": "Sample Coin Laundry C",
+        "zh-Hant": "範例投幣洗衣店 C"
+      },
+      "body": {
+        "ko": "동전 교환기가 있는지 확인하세요.",
+        "en": "Check for a change machine.",
+        "zh-Hant": "請確認是否有兌幣機。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "laundry",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 코인세탁",
+      "fee_text": {
+        "ko": "세탁·건조 요금 확인",
+        "en": "Check wash and dry prices",
+        "zh-Hant": "請確認洗衣與烘衣費用"
+      },
+      "hours_text": {
+        "ko": "마지막 세탁 시작 시각 확인",
+        "en": "Check the last wash time",
+        "zh-Hant": "請確認最晚開始洗衣的時間"
+      }
+    },
+    {
+      "id": "svc-laundry-d",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 대형 빨래방 D",
+        "en": "Sample Large-load Laundry D",
+        "zh-Hant": "範例大型自助洗衣店 D"
+      },
+      "body": {
+        "ko": "침구를 세탁할 수 있는지 물어보세요.",
+        "en": "Ask whether bedding is accepted.",
+        "zh-Hant": "請詢問能否洗滌寢具。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "laundry",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 대형 빨래방",
+      "fee_text": {
+        "ko": "세탁·건조 요금 확인",
+        "en": "Check wash and dry prices",
+        "zh-Hant": "請確認洗衣與烘衣費用"
+      },
+      "hours_text": {
+        "ko": "마지막 세탁 시작 시각 확인",
+        "en": "Check the last wash time",
+        "zh-Hant": "請確認最晚開始洗衣的時間"
+      }
+    },
+    {
+      "id": "svc-exchange-a",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 환전소 A",
+        "en": "Sample Currency Exchange A",
+        "zh-Hant": "範例換匯處 A"
+      },
+      "body": {
+        "ko": "바꿀 수 있는 통화를 확인하세요.",
+        "en": "Check which currencies are accepted.",
+        "zh-Hant": "請確認可兌換的幣別。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "exchange",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 환전소",
+      "fee_text": {
+        "ko": "환율·수수료 확인",
+        "en": "Check rates and fees",
+        "zh-Hant": "請確認匯率與手續費"
+      },
+      "hours_text": {
+        "ko": "이용 가능 시간 확인",
+        "en": "Check service hours",
+        "zh-Hant": "請確認服務時間"
+      }
+    },
+    {
+      "id": "svc-exchange-b",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 해외카드 ATM B",
+        "en": "Sample International ATM B",
+        "zh-Hant": "範例海外卡提款機 B"
+      },
+      "body": {
+        "ko": "카드의 결제망 표시를 기기와 대조하세요.",
+        "en": "Match your card network logo with the ATM.",
+        "zh-Hant": "請對照卡片與提款機的支付網路標誌。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "exchange",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 글로벌 ATM",
+      "fee_text": {
+        "ko": "환율·수수료 확인",
+        "en": "Check rates and fees",
+        "zh-Hant": "請確認匯率與手續費"
+      },
+      "hours_text": {
+        "ko": "이용 가능 시간 확인",
+        "en": "Check service hours",
+        "zh-Hant": "請確認服務時間"
+      }
+    },
+    {
+      "id": "svc-exchange-c",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 은행 환전 창구 C",
+        "en": "Sample Bank Exchange Desk C",
+        "zh-Hant": "範例銀行換匯櫃檯 C"
+      },
+      "body": {
+        "ko": "필요한 신분증을 먼저 물어보세요.",
+        "en": "Ask what identification you need.",
+        "zh-Hant": "請先詢問需要哪種身分證件。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "exchange",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 은행 환전",
+      "fee_text": {
+        "ko": "환율·수수료 확인",
+        "en": "Check rates and fees",
+        "zh-Hant": "請確認匯率與手續費"
+      },
+      "hours_text": {
+        "ko": "이용 가능 시간 확인",
+        "en": "Check service hours",
+        "zh-Hant": "請確認服務時間"
+      }
+    },
+    {
+      "id": "svc-exchange-d",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 편의점 ATM D",
+        "en": "Sample Convenience Store ATM D",
+        "zh-Hant": "範例便利商店提款機 D"
+      },
+      "body": {
+        "ko": "인출 전에 수수료 화면을 확인하세요.",
+        "en": "Review fees before withdrawing cash.",
+        "zh-Hant": "提款前請核對螢幕上的手續費。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "exchange",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 편의점 ATM",
+      "fee_text": {
+        "ko": "환율·수수료 확인",
+        "en": "Check rates and fees",
+        "zh-Hant": "請確認匯率與手續費"
+      },
+      "hours_text": {
+        "ko": "이용 가능 시간 확인",
+        "en": "Check service hours",
+        "zh-Hant": "請確認服務時間"
+      }
+    },
+    {
+      "id": "svc-taxrefund-a",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 환급 창구 A",
+        "en": "Sample Refund Desk A",
+        "zh-Hant": "範例退稅櫃檯 A"
+      },
+      "body": {
+        "ko": "영수증을 보여주고 환급 절차를 물어보세요.",
+        "en": "Show your receipt and ask how to claim a refund.",
+        "zh-Hant": "請出示收據並詢問退稅流程。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "taxrefund",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 택스리펀드",
+      "fee_text": {
+        "ko": "환급액·수수료 문의",
+        "en": "Ask about refunds and fees",
+        "zh-Hant": "請洽詢退稅金額與手續費"
+      },
+      "hours_text": {
+        "ko": "접수 마감 시각 확인",
+        "en": "Check the service cutoff time",
+        "zh-Hant": "請確認受理截止時間"
+      }
+    },
+    {
+      "id": "svc-taxrefund-b",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 환급 기기 B",
+        "en": "Sample Refund Kiosk B",
+        "zh-Hant": "範例自助退稅機 B"
+      },
+      "body": {
+        "ko": "기기에서 처리할 수 있는 영수증인지 확인하세요.",
+        "en": "Check that the kiosk accepts your receipt.",
+        "zh-Hant": "請確認機器能否受理您的收據。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "taxrefund",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 택스리펀드 키오스크",
+      "fee_text": {
+        "ko": "환급액·수수료 문의",
+        "en": "Ask about refunds and fees",
+        "zh-Hant": "請洽詢退稅金額與手續費"
+      },
+      "hours_text": {
+        "ko": "접수 마감 시각 확인",
+        "en": "Check the service cutoff time",
+        "zh-Hant": "請確認受理截止時間"
+      }
+    },
+    {
+      "id": "svc-taxrefund-c",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 즉시 환급 매장 C",
+        "en": "Sample Instant Refund Shop C",
+        "zh-Hant": "範例現場退稅商店 C"
+      },
+      "body": {
+        "ko": "결제 전에 즉시 환급이 되는지 물어보세요.",
+        "en": "Ask about an instant refund before paying.",
+        "zh-Hant": "付款前請詢問能否現場退稅。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "taxrefund",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 즉시환급",
+      "fee_text": {
+        "ko": "환급액·수수료 문의",
+        "en": "Ask about refunds and fees",
+        "zh-Hant": "請洽詢退稅金額與手續費"
+      },
+      "hours_text": {
+        "ko": "접수 마감 시각 확인",
+        "en": "Check the service cutoff time",
+        "zh-Hant": "請確認受理截止時間"
+      }
+    },
+    {
+      "id": "svc-taxrefund-d",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 환급 안내소 D",
+        "en": "Sample Refund Information D",
+        "zh-Hant": "範例退稅服務台 D"
+      },
+      "body": {
+        "ko": "출국 때 필요한 서류를 문의하세요.",
+        "en": "Ask which documents to bring to the airport.",
+        "zh-Hant": "請詢問離境時需要哪些文件。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "taxrefund",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 세금 환급",
+      "fee_text": {
+        "ko": "환급액·수수료 문의",
+        "en": "Ask about refunds and fees",
+        "zh-Hant": "請洽詢退稅金額與手續費"
+      },
+      "hours_text": {
+        "ko": "접수 마감 시각 확인",
+        "en": "Check the service cutoff time",
+        "zh-Hant": "請確認受理截止時間"
+      }
+    },
+    {
+      "id": "svc-transit-a",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 역 충전기 A",
+        "en": "Sample Station Top-up Machine A",
+        "zh-Hant": "範例車站加值機 A"
+      },
+      "body": {
+        "ko": "사용하는 카드가 지원되는지 확인하세요.",
+        "en": "Check that the machine accepts your card.",
+        "zh-Hant": "請確認機器是否支援您的卡片。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "transit",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 지하철 교통카드 충전",
+      "fee_text": {
+        "ko": "충전 단위·결제 방법 확인",
+        "en": "Check top-up amounts and payment methods",
+        "zh-Hant": "請確認加值金額與付款方式"
+      },
+      "hours_text": {
+        "ko": "충전 가능 시간 확인",
+        "en": "Check top-up hours",
+        "zh-Hant": "請確認可加值的時段"
+      }
+    },
+    {
+      "id": "svc-transit-b",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 편의점 충전소 B",
+        "en": "Sample Convenience Store Top-up B",
+        "zh-Hant": "範例便利商店加值處 B"
+      },
+      "body": {
+        "ko": "충전할 금액을 직원에게 보여 주세요.",
+        "en": "Show the cashier how much you want to add.",
+        "zh-Hant": "請向店員出示想加值的金額。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "transit",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 편의점 교통카드 충전",
+      "fee_text": {
+        "ko": "충전 단위·결제 방법 확인",
+        "en": "Check top-up amounts and payment methods",
+        "zh-Hant": "請確認加值金額與付款方式"
+      },
+      "hours_text": {
+        "ko": "충전 가능 시간 확인",
+        "en": "Check top-up hours",
+        "zh-Hant": "請確認可加值的時段"
+      }
+    },
+    {
+      "id": "svc-transit-c",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 무인 충전기 C",
+        "en": "Sample Top-up Kiosk C",
+        "zh-Hant": "範例自助加值機 C"
+      },
+      "body": {
+        "ko": "충전 전후 잔액을 비교하세요.",
+        "en": "Compare your balance before and after the top-up.",
+        "zh-Hant": "請核對加值前後的餘額。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "transit",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 교통카드 무인 충전",
+      "fee_text": {
+        "ko": "충전 단위·결제 방법 확인",
+        "en": "Check top-up amounts and payment methods",
+        "zh-Hant": "請確認加值金額與付款方式"
+      },
+      "hours_text": {
+        "ko": "충전 가능 시간 확인",
+        "en": "Check top-up hours",
+        "zh-Hant": "請確認可加值的時段"
+      }
+    },
+    {
+      "id": "svc-transit-d",
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "샘플 교통카드 판매점 D",
+        "en": "Sample Transit Card Shop D",
+        "zh-Hant": "範例交通卡販售處 D"
+      },
+      "body": {
+        "ko": "구매와 충전을 함께 할 수 있는지 물어보세요.",
+        "en": "Ask whether you can buy and top up a card together.",
+        "zh-Hant": "請詢問能否同時購卡及加值。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "category": "transit",
+      "address_ko": "[필요: 실제 주소]",
+      "map_query": "광안리 교통카드 판매",
+      "fee_text": {
+        "ko": "충전 단위·결제 방법 확인",
+        "en": "Check top-up amounts and payment methods",
+        "zh-Hant": "請確認加值金額與付款方式"
+      },
+      "hours_text": {
+        "ko": "충전 가능 시간 확인",
+        "en": "Check top-up hours",
+        "zh-Hant": "請確認可加值的時段"
+      }
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-demo",
+      "type": "stay",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "NOWRO Stay Demo House",
+        "en": "NOWRO Stay Demo House",
+        "zh-Hant": "NOWRO Stay Demo House"
+      },
+      "body": {
+        "ko": "시연용 숙소입니다. 실제 숙소의 안내는 예약 메시지에서 확인하세요.",
+        "en": "This is a demo. See your booking messages for your actual accommodation details.",
+        "zh-Hant": "此為示範住宿。實際住宿資訊請查看訂房訊息。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "name": "NOWRO Stay Demo House",
+      "code": "demo",
+      "address_ko": "[필요: 실제 주소]",
+      "checkin": {
+        "ko": "도착 전에 호스트에게 입실 시각을 물어보세요.",
+        "en": "Confirm your check-in time with the host before arrival.",
+        "zh-Hant": "抵達前請向房東確認入住時間。"
+      },
+      "checkout": {
+        "ko": "퇴실 시각과 열쇠 반납 방법을 확인하세요.",
+        "en": "Check when to leave and how to return the key.",
+        "zh-Hant": "請確認退房時間和還鑰匙的方式。"
+      },
+      "wifi_name": "NOWRO_DEMO_WIFI",
+      "rules": {
+        "ko": "쓰레기는 숙소의 분리배출 안내를 따라 주세요.",
+        "en": "Follow the recycling instructions at your stay.",
+        "zh-Hant": "請依照住宿處的指示分類垃圾。"
+      },
+      "quiet_hours": {
+        "ko": "밤에는 이웃을 위해 소리를 낮춰 주세요.",
+        "en": "Please keep noise down at night.",
+        "zh-Hant": "夜間請降低音量，以免打擾鄰居。"
+      },
+      "luggage": {
+        "ko": "입실 전이나 퇴실 후 짐 보관은 미리 문의하세요.",
+        "en": "Ask in advance about storage before check-in or after checkout.",
+        "zh-Hant": "如需在入住前或退房後寄放行李，請先詢問。"
+      },
+      "host_contact": {
+        "ko": "예약한 곳의 메시지로 연락하세요.",
+        "en": "Message the host through your booking service.",
+        "zh-Hant": "請透過訂房平台聯絡房東。"
+      },
+      "host_contact_url": null,
+      "approved_at": null
+    }
+  ],
+  "stayb": [
+    {
+      "id": "stayb-d-7",
+      "type": "stayb",
+      "site": [
+        "nowro",
+        "stayb"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "도착 준비",
+        "en": "Before arrival",
+        "zh-Hant": "抵達前準備"
+      },
+      "body": {
+        "ko": "학교 등록 일정과 숙소 입실 방법을 확인하세요.",
+        "en": "Check school enrollment dates and how to enter your accommodation.",
+        "zh-Hant": "請確認學校註冊日期與住宿報到方式。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "phase": "D-7",
+      "official_url": "https://www.busan.go.kr/eng/study-busan-hub",
+      "external_url": null
+    },
+    {
+      "id": "stayb-d-plus-1",
+      "type": "stayb",
+      "site": [
+        "nowro",
+        "stayb"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "통신과 교통",
+        "en": "Phone and transport",
+        "zh-Hant": "通訊與交通"
+      },
+      "body": {
+        "ko": "휴대전화 개통 방법과 통학 경로를 알아보세요.",
+        "en": "Look up phone plans and your route to campus.",
+        "zh-Hant": "查詢手機門號申辦方式與通學路線。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "phase": "D+1",
+      "official_url": "https://www.busan.go.kr/eng/study-busan-hub",
+      "external_url": null
+    },
+    {
+      "id": "stayb-d-plus-30",
+      "type": "stayb",
+      "site": [
+        "nowro",
+        "stayb"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "계좌와 주거",
+        "en": "Banking and housing",
+        "zh-Hant": "銀行帳戶與居住"
+      },
+      "body": {
+        "ko": "계좌 개설 준비물과 주거비 납부일을 확인하세요.",
+        "en": "Check bank account requirements and when housing payments are due.",
+        "zh-Hant": "請確認開戶所需文件與住宿費繳費期限。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "phase": "D+30",
+      "official_url": "https://www.busan.go.kr/eng/study-busan-hub",
+      "external_url": null
+    }
+  ],
+  "emergency": [
+    {
+      "id": "help-119",
+      "type": "emergency",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "응급·구급",
+        "en": "Ambulance & fire",
+        "zh-Hant": "救護與消防"
+      },
+      "body": {
+        "ko": "119를 불러 주세요.",
+        "en": "Please call 119.",
+        "zh-Hant": "請幫我撥打 119。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": false,
+      "ad": false,
+      "medical": true,
+      "category": "emergency",
+      "phone": "119",
+      "hours_text": {
+        "ko": "24시간",
+        "en": "24 hours",
+        "zh-Hant": "24 小時"
+      },
+      "source_name": "VISITKOREA",
+      "official_url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=376&vcontsId=140042"
+    },
+    {
+      "id": "help-112",
+      "type": "emergency",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "경찰",
+        "en": "Police",
+        "zh-Hant": "警察"
+      },
+      "body": {
+        "ko": "경찰을 불러 주세요.",
+        "en": "Please call the police.",
+        "zh-Hant": "請幫我報警。"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "category": "police",
+      "phone": "112",
+      "hours_text": {
+        "ko": "24시간",
+        "en": "24 hours",
+        "zh-Hant": "24 小時"
+      },
+      "source_name": "VISITKOREA",
+      "official_url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=376&vcontsId=140042"
+    },
+    {
+      "id": "help-1330",
+      "type": "emergency",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "관광 통역·안내",
+        "en": "Travel help & interpretation",
+        "zh-Hant": "旅遊諮詢與口譯"
+      },
+      "body": {
+        "ko": "여행 안내나 통역이 필요할 때",
+        "en": "For travel questions and interpretation",
+        "zh-Hant": "旅遊諮詢與口譯服務"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "category": "tourism",
+      "phone": "1330",
+      "hours_text": {
+        "ko": "8개 언어 · 안내처에 따라 24시간 또는 07:00–24:00로 표기돼요. 언어별 상담 시간을 확인하세요.",
+        "en": "8 languages. Sources list either 24 hours or 07:00–24:00 KST. Check the hours for your language.",
+        "zh-Hant": "提供 8 種語言。各來源分別標示為 24 小時或韓國時間 07:00–24:00。請確認所需語言的服務時段。"
+      },
+      "source_name": "VISITKOREA",
+      "official_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=454&vcontsId=140632",
+      "source_hours_24_url": "https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_3_1.jsp",
+      "source_hours_17_url": "https://www.kdca.go.kr/kdca/2777/subview.do"
+    },
+    {
+      "id": "help-120",
+      "type": "emergency",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "부산시 콜센터",
+        "en": "Busan city helpline",
+        "zh-Hant": "釜山市民服務專線"
+      },
+      "body": {
+        "ko": "부산 생활과 시정 문의",
+        "en": "For daily life and city services",
+        "zh-Hant": "釜山生活與市政諮詢"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "category": "city",
+      "phone": "051-120",
+      "hours_text": {
+        "ko": "월~금 08:30–18:30 · 영어·중국어 09:00–18:00 · 공휴일 제외",
+        "en": "Mon–Fri 08:30–18:30 · English and Chinese 09:00–18:00 · Closed on public holidays",
+        "zh-Hant": "週一至週五 08:30–18:30 · 英語及中文 09:00–18:00 · 國定假日除外"
+      },
+      "source_name": "Busan Metropolitan City",
+      "official_url": "https://www.busan.go.kr/minwon/callguide01",
+      "language_url": "https://www.busan.go.kr/minwon/callguide04"
+    },
+    {
+      "id": "help-egen",
+      "type": "emergency",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "title": {
+        "ko": "중앙응급의료센터 E-Gen",
+        "en": "National Emergency Medical Center · E-Gen",
+        "zh-Hant": "中央急救醫療中心 E-Gen"
+      },
+      "body": {
+        "ko": "병원·약국 공식 검색",
+        "en": "Official hospital and pharmacy search",
+        "zh-Hant": "醫院與藥局官方查詢"
+      },
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-25",
+      "demo": false,
+      "ad": false,
+      "medical": true,
+      "category": "search",
+      "phone": null,
+      "hours_text": {
+        "ko": "방문 전 직접 확인하세요.",
+        "en": "Contact the facility before visiting.",
+        "zh-Hant": "出發前請自行向院所確認。"
+      },
+      "source_name": "E-Gen",
+      "official_url": "https://www.e-gen.or.kr"
+    }
+  ]
+}
