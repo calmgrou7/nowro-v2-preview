@@ -3,82 +3,105 @@
     "schema": "3.0",
     "demo_notice": true,
     "timezone": "Asia/Seoul",
-    "info_date": "2026-12-25",
+    "info_date": "2026-12-26",
     "languages": [
       "ko",
       "en",
       "zh-Hant"
     ],
-    "images_ready": true
+    "images_ready": true,
+    "checked_at": "2026-12-26T07:50:00+09:00",
+    "feature_flags": {
+      "show_stayb": false
+    },
+    "data_sources_note": "2026-12-26 KST 공개 공식 페이지·공공데이터로 확인. 자세한 출처는 downloads/nowro-v3-tourist-service/07-cookie-real-data-verified.md",
+    "counts": {
+      "events": 8,
+      "places": 16,
+      "planb": 3,
+      "courses": 3,
+      "food": 15,
+      "convenience": 20,
+      "stays": 1,
+      "stayb": 3,
+      "emergency": 9
+    }
   },
   "events": [
     {
-      "id": "ev-light",
       "type": "event",
       "site": [
         "nowro"
       ],
       "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.haeundae.go.kr/index.do?menuCd=DOM_000000309006001000",
+        "note": "해운대구청 문화관광 빛축제 소개(최종수정 2026-11-09)"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "ev-light",
       "title": {
         "ko": "제13회 해운대 빛축제",
         "en": "13th Haeundae Lighting Festival",
         "zh-Hant": "第13屆海雲臺燈光節"
       },
       "body": {
-        "ko": "visitbusan.app 기준 2026.11.29 – 2027.01.18. 부산관광포털은 11/28 – 1/10로 안내해요.",
-        "en": "visitbusan.app lists 29 Nov 2026 – 18 Jan 2027. The city tourism portal lists 28 Nov – 10 Jan.",
-        "zh-Hant": "visitbusan.app 列為 2026.11.29 – 2027.01.18。釜山觀光入口網站則列為 11/28 – 1/10。"
+        "ko": "2026.11.28(토)~2027.1.10(일) 44일간 · 해운대스퀘어(구남로)·해운대해수욕장 일원 · 점등 18:00~23:00 · 무료. 주제 'DEEP DIVE HAEUNDAE'. 체험프로그램 18:00~21:00(주말). 문의 해운대구 051-749-4062.",
+        "en": "28 Nov 2026 – 10 Jan 2027 (44 days) · Haeundae Square (Gunam-ro) and Haeundae Beach · lights 18:00–23:00 · free. Theme: DEEP DIVE HAEUNDAE. Hands-on programs 18:00–21:00 (weekends). Tel 051-749-4062.",
+        "zh-Hant": "2026.11.28（六）～2027.1.10（日）共44天 · 海雲臺廣場（龜南路）與海雲臺海水浴場一帶 · 點燈 18:00～23:00 · 免費。主題「DEEP DIVE HAEUNDAE」。體驗活動 18:00～21:00（週末）。洽詢 051-749-4062。"
       },
-      "status": "checked",
-      "checked_at": "2026-12-25T15:00:00+09:00",
-      "checked_by": "쿠키(공식 페이지 확인)",
-      "evidence": {
-        "kind": "official",
-        "url": "https://visitbusan.app/en/events"
-      },
-      "expires_at": "2026-12-26T09:00:00+09:00",
-      "info_date": "2026-12-25",
-      "demo": false,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://www.haeundae.go.kr/index.do?menuCd=DOM_000000309006001000",
       "weekday": null,
       "sessions": [],
       "sessions_override": {},
-      "place_id": null,
-      "official_url": "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6503",
+      "place_id": "pl-haeundae-beach",
       "planb_ids": [
-        "pb-cancel"
+        "pb-wind",
+        "pb-rain"
       ],
       "change_note": null,
-      "start_date": "2026-11-29",
-      "end_date": "2027-01-18"
+      "start_date": "2026-11-28",
+      "end_date": "2027-01-10"
     },
     {
-      "id": "ev-drone",
       "type": "event",
       "site": [
         "nowro"
       ],
       "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.gwangallimdrone.co.kr/notice",
+        "note": "12월 공연 프로그램 안내(2026-11-26) · 최신 공지 2026-12-22, 07:40 기준 취소 공지 없음"
+      },
+      "expires_at": "2026-12-26T12:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "ev-drone",
       "title": {
         "ko": "광안리 M 드론라이트쇼",
         "en": "Gwangalli M Drone Light Show",
         "zh-Hant": "廣安里 M 無人機燈光秀"
       },
       "body": {
-        "ko": "동절기 토요일 19:00·21:00 예정. 12/26(토) 공연과 12/31 23:50 카운트다운은 공식 공지를 확인하세요.",
-        "en": "Winter Saturdays at 19:00 and 21:00. Check notices for the 26 Dec shows and the 31 Dec countdown at 23:50.",
-        "zh-Hant": "冬季週六預定於 19:00、21:00 演出。12/26（六）的場次和 12/31 23:50 的跨年倒數請以官方公告為準。"
+        "ko": "동절기 매주 토요일 19:00·21:00 (오늘 12/26 주제 '산타와 친구들, 미션 클리어!'). 기상청 강풍주의보 04:00 발효(해제 예고 15~18시). 07:40 기준 공식 누리집에 취소 공지 없음 — 당일 지연·취소될 수 있어요. 12/31(목) 23:50 카운트다운 특별공연(드론 3,000대·레이저, 30분). 문의 수영구청 관광스포츠과 051-610-6518.",
+        "en": "Winter Saturdays at 19:00 and 21:00 (26 Dec theme: 'Santa and Friends, Mission Clear!'). A strong-wind advisory took effect at 04:00 and is due to lift 15:00–18:00. No cancellation notice on the official site as of 07:40 — the show may be delayed or cancelled today. 31 Dec 23:50 countdown special show (3,000 drones + laser, 30 min). Tel 051-610-6518.",
+        "zh-Hant": "冬季每週六 19:00、21:00（12/26 主題「聖誕老人與朋友們，任務完成！」）。強風注意報於 04:00 生效（預計 15~18 時解除）。截至 07:40 官方網站尚無取消公告——當天可能延遲或取消。12/31（四）23:50 跨年特演（3,000 架無人機＋雷射，30 分鐘）。洽詢 051-610-6518。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": false,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://www.gwangallimdrone.co.kr/notice",
       "weekday": 6,
       "sessions": [
         "19:00",
@@ -89,10 +112,9 @@
           "23:50"
         ]
       },
-      "place_id": null,
-      "official_url": "https://www.gwangallimdrone.co.kr/notice",
+      "place_id": "pl-gwangalli",
       "planb_ids": [
-        "pb-cancel",
+        "pb-wind",
         "pb-rain"
       ],
       "change_note": null,
@@ -100,377 +122,285 @@
       "image": "drone-night"
     },
     {
-      "id": "ev-market",
       "type": "event",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "해변 공예 장터",
-        "en": "Beach craft market",
-        "zh-Hant": "海邊手作市集"
-      },
-      "body": {
-        "ko": "부산 풍경을 담은 엽서와 소품을 둘러보세요.",
-        "en": "Browse postcards and crafts inspired by Busan.",
-        "zh-Hant": "逛逛以釜山風景為主題的明信片和手作小物。"
-      },
-      "status": "changed",
-      "checked_at": "2026-12-25T15:00:00+09:00",
-      "checked_by": "demo",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
-        "kind": "demo",
-        "url": "",
-        "note": "demo"
+        "kind": "official",
+        "url": "https://www.gwangallimdrone.co.kr/notice/gwanganri-m-deuronxreijeosyo-12weol-31il-mog-saehae-kaunteudaun-teugbyeol-gongyeon-annae",
+        "note": "「광안리 M 드론×레이저쇼」 12월 31일(목) 새해 카운트다운 특별 공연 안내(2026-12-17) · 도시철도 연장 안내(2026-12-22) · 수영구 보도자료(2026-12-21)"
       },
-      "expires_at": "2026-12-26T09:00:00+09:00",
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "ev-countdown",
+      "title": {
+        "ko": "2027 광안리 카운트다운",
+        "en": "2027 Gwangalli Countdown",
+        "zh-Hant": "2027 廣安里跨年倒數"
+      },
+      "body": {
+        "ko": "12.31(목) 23:50 광안리 해변 · 드론 3,000대·레이저·광안대교 경관조명 30분. 23:00~01:00 광안해변로 일부 차량 통제(광안리 SUP존 앞 삼거리~민락회타운). 21:00~01:00 해변 공공·무료 Wi-Fi 중단. 부산 도시철도 전 구간 1시간 30분 연장 — 2호선 광안역 기준 양산중앙행 01:10·장산행 01:47:30. 안내방송 6개 외국어.",
+        "en": "31 Dec 23:50 at Gwangalli Beach · 3,000 drones, lasers and Gwangan Bridge lights for 30 min. Road closures 23:00–01:00 on Gwanganhaebyeon-ro (SUP zone junction to Millak Raw Fish Town). Public and free Wi-Fi off 21:00–01:00 around the beach. All metro lines run 90 min longer — from Gwangalli Station: to Yangsan Jungang 01:10, to Jangsan 01:47:30. Announcements in 6 foreign languages.",
+        "zh-Hant": "12/31（四）23:50 廣安里海灘 · 3,000 架無人機、雷射與廣安大橋景觀照明共 30 分鐘。23:00～01:00 廣安海邊路部分路段交通管制（廣安里 SUP 區前三角路口～民樂生魚片城）。21:00～01:00 海灘周邊公共與免費 Wi-Fi 暫停。釜山地鐵全線延長 90 分鐘——2 號線廣安站往梁山中央 01:10、往萇山 01:47:30。提供 6 種外語廣播。"
+      },
+      "official_url": "https://www.gwangallimdrone.co.kr/notice/gwanganri-m-deuronxreijeosyo-12weol-31il-mog-saehae-kaunteudaun-teugbyeol-gongyeon-annae",
       "weekday": null,
       "sessions": [],
       "sessions_override": {},
-      "place_id": "pl-market",
-      "official_url": null,
+      "place_id": "pl-gwangalli",
       "planb_ids": [
-        "pb-rain",
-        "pb-cancel"
+        "pb-wind",
+        "pb-rain"
       ],
-      "change_note": {
-        "ko": "비 소식으로 해변에서 실내 공방으로 옮겼어요.",
-        "en": "Rain is forecast, so the market has moved indoors to a studio.",
-        "zh-Hant": "因預報有雨，市集改在室內工作室舉行。"
-      }
+      "change_note": null,
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31"
     },
     {
-      "id": "ev-music",
       "type": "event",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "파도 소리 작은 음악회",
-        "en": "Seaside acoustic concert",
-        "zh-Hant": "海邊不插電音樂會"
-      },
-      "body": {
-        "ko": "바다를 바라보며 듣는 어쿠스틱 기타 공연입니다.",
-        "en": "An acoustic guitar set by the water.",
-        "zh-Hant": "在海邊聆聽木吉他演奏。"
-      },
-      "status": "cancelled",
-      "checked_at": "2026-12-25T15:00:00+09:00",
-      "checked_by": "demo",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
-        "kind": "demo",
-        "url": "",
-        "note": "demo"
+        "kind": "official",
+        "url": "http://art.busan.go.kr/tblTsite07Display/viewFutureClient.nm?id=20261218094441632",
+        "note": "부산시립미술관 예정전시 안내(재개관 프로젝트 — 유토피안 스테이션)"
       },
-      "expires_at": "2026-12-26T09:00:00+09:00",
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "ev-busan-moa",
+      "title": {
+        "ko": "부산시립미술관 재개관 — 유토피안 스테이션",
+        "en": "Busan Museum of Art reopening — Utopian Station",
+        "zh-Hant": "釜山市立美術館重新開館—烏托邦車站"
+      },
+      "body": {
+        "ko": "재개관 전시 5개 무료 관람(한시). 《유토피안 스테이션》 2026.12.20~2028.1.1(야외조각정원·1층 로비), 《그러나 우리는 아직도 이 바다 높은 물결 위에 있다》 ~2027.2.14, 《퓨쳐뮤지올로지》·《이 모든 어제의 미술관에게》 ~2027.3.14, 《안전기지》 ~2027.5.30. 화~일 10:00~18:00(본관 입장 마감 17:00, 이우환공간 17:30) · 월요일·1/1 휴관. 해운대구 APEC로 58, 벡스코(시립미술관)역 5번 출구 도보 약 100m. 문의 051-740-4278.",
+        "en": "Five reopening exhibitions, free (temporarily). 'Utopian Station' 20 Dec 2026 – 1 Jan 2028 (outdoor sculpture garden & 1F lobby); 'Still We are Borne on These Waves: 1945–1953' until 14 Feb 2027; 'Future Museology' and 'Dear All The Yesterdays' until 14 Mar 2027; 'Safe Base' until 30 May 2027. Tue–Sun 10:00–18:00 (main building last entry 17:00, Lee Ufan Space 17:30) · closed Mondays and 1 Jan. 58 APEC-ro, Haeundae-gu; about 100 m from BEXCO (City Museum of Art) Station Exit 5. Tel 051-740-4278.",
+        "zh-Hant": "重新開館展覽 5 檔免費參觀（限時）。《烏托邦車站》2026.12.20～2028.1.1（戶外雕塑庭園・1樓大廳），《然而我們仍在這片高浪之上》～2027.2.14，《Future Museology》《獻給所有昨日的美術館》～2027.3.14，《安全基地》～2027.5.30。週二～日 10:00～18:00（本館最後入場 17:00，李禹煥空間 17:30）・週一與 1/1 休館。海雲臺區 APEC 路 58，BEXCO（市立美術館）站 5 號出口步行約 100 公尺。洽詢 051-740-4278。"
+      },
+      "official_url": "http://art.busan.go.kr/tblTsite07Display/viewFutureClient.nm?id=20261218094441632",
       "weekday": null,
       "sessions": [],
       "sessions_override": {},
-      "place_id": "pl-stage",
-      "official_url": null,
-      "planb_ids": [
-        "pb-cancel"
-      ],
-      "change_note": {
-        "ko": "강풍으로 야외 공연이 취소됐어요.",
-        "en": "Strong winds cancelled the outdoor show.",
-        "zh-Hant": "因強風取消戶外演出。"
-      }
+      "place_id": "pl-busan-moa",
+      "planb_ids": [],
+      "change_note": null,
+      "start_date": "2026-12-20",
+      "end_date": "2028-01-01"
     },
     {
-      "id": "ev-walk",
       "type": "event",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "해변 사진 산책",
-        "en": "Beach photo walk",
-        "zh-Hant": "海邊攝影散步"
-      },
-      "body": {
-        "ko": "해변을 따라 걸으며 다리와 수평선을 한 장에 담아 보세요.",
-        "en": "Frame the bridge and horizon together on a walk along the shore.",
-        "zh-Hant": "沿著海岸散步，把大橋與海平面一起拍進相片。"
-      },
-      "status": "unconfirmed",
-      "checked_at": "2026-12-24T15:00:00+09:00",
-      "checked_by": "demo",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
-        "kind": "demo",
-        "url": "",
-        "note": "demo"
+        "kind": "official",
+        "url": "https://busandabom.net/play/view.nm?lang=ko&menuCd=8&res_no=2026120001&url=play",
+        "note": "부산문화포털 다봄 전시 안내"
       },
-      "expires_at": "2026-12-25T09:00:00+09:00",
-      "info_date": "2026-12-24",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "ev-moca-busan",
+      "title": {
+        "ko": "부산현대미술관 겨울 전시 — 세상은 어떻게 읽히는가",
+        "en": "Museum of Contemporary Art Busan — The Labor of Reading the World",
+        "zh-Hant": "釜山現代美術館冬季展—世界如何被閱讀"
+      },
+      "body": {
+        "ko": "《세상은 어떻게 읽히는가》 2026.12.11~2027.3.28(작가 61팀, 약 250점) · 《2026 부산현대미술관 플랫폼_공생 직조》 2026.12.11~2027.3.7. 화~일 10:00~18:00(입장 마감 17:30) · 월요일·1/1 휴관(월요일이 공휴일이면 다음 날 휴관) · 무료. 사하구 낙동남로 1191. 문의 051-220-7341.",
+        "en": "'The Labor of Reading the World' 11 Dec 2026 – 28 Mar 2027 (61 artists/teams, about 250 works) · 'Busan MoCA Platform: Symbiotic Weaving' 11 Dec 2026 – 7 Mar 2027. Tue–Sun 10:00–18:00 (last entry 17:30) · closed Mondays and 1 Jan (if Monday is a holiday, closed the next day) · free. 1191 Nakdongnam-ro, Saha-gu. Tel 051-220-7341.",
+        "zh-Hant": "《世界如何被閱讀》2026.12.11～2027.3.28（61 組藝術家、約 250 件作品）・《2026 釜山現代美術館平台：共生織造》2026.12.11～2027.3.7。週二～日 10:00～18:00（最後入場 17:30）・週一與 1/1 休館（週一遇例假日則次日休館）・免費。沙下區洛東南路 1191。洽詢 051-220-7341。"
+      },
+      "official_url": "https://busandabom.net/play/view.nm?lang=ko&menuCd=8&res_no=2026120001&url=play",
       "weekday": null,
       "sessions": [],
       "sessions_override": {},
-      "place_id": "pl-beach",
-      "official_url": null,
+      "place_id": "pl-moca-busan",
+      "planb_ids": [],
+      "change_note": null,
+      "start_date": "2026-12-11",
+      "end_date": "2027-03-28"
+    },
+    {
+      "type": "event",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.f1963.org/ko/?c=art&gbn=viewok&gp=1&ix=496&s=1&syear=2026",
+        "note": "F1963 공식 전시 안내"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "ev-f1963",
+      "title": {
+        "ko": "F1963 《장-미셸 오토니엘: 사랑 안의 미로》",
+        "en": "F1963 — Jean-Michel Othoniel: In the Labyrinth of Love",
+        "zh-Hant": "F1963《尚-米榭爾・歐托尼耶：愛之迷宮》"
+      },
+      "body": {
+        "ko": "2026.8.28~12.31 · F1963 석천홀·달빛가든 · 10:00~18:00(입장 마감 17:30) · 월요일 휴관. 성인 10,000원·청소년 8,000원·어린이 6,000원(현장 구매 가능). 부산 첫 개인전, 약 100여 점. 수영구 구락로 123번길 20. 문의 051-756-1963.",
+        "en": "28 Aug – 31 Dec 2026 · F1963 Seokcheon Hall & Moonlight Garden · 10:00–18:00 (last entry 17:30) · closed Mondays. Adults ₩10,000, teens ₩8,000, children ₩6,000 (tickets at the door). First Busan solo show, about 100 works. 20 Gurak-ro 123beon-gil, Suyeong-gu. Tel 051-756-1963.",
+        "zh-Hant": "2026.8.28～12.31 · F1963 石泉廳・月光庭園 · 10:00～18:00（最後入場 17:30）・週一休館。成人 10,000 韓元、青少年 8,000 韓元、兒童 6,000 韓元（可現場購票）。釜山首場個展，約 100 件作品。水營區九樂路 123 街 20。洽詢 051-756-1963。"
+      },
+      "official_url": "https://www.f1963.org/ko/?c=art&gbn=viewok&gp=1&ix=496&s=1&syear=2026",
+      "weekday": null,
+      "sessions": [],
+      "sessions_override": {},
+      "place_id": "pl-f1963",
+      "planb_ids": [],
+      "change_note": null,
+      "start_date": "2026-08-28",
+      "end_date": "2026-12-31"
+    },
+    {
+      "type": "event",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://dureraum.org/bcc/ccontents/view.do?contentsCode=20261111002&rbsIdx=39",
+        "note": "영화의전당 공연·전시 일정"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "ev-chagall",
+      "title": {
+        "ko": "영화의전당 《마르크 샤갈 특별전: 꿈과 환상을 색채로 그리다》",
+        "en": "Busan Cinema Center — Marc Chagall Special Exhibition",
+        "zh-Hant": "電影殿堂《馬克・夏卡爾特展：以色彩描繪夢與幻想》"
+      },
+      "body": {
+        "ko": "2026.11.27~2027.4.8 · 영화의전당 비프힐 1층 전시실 · 10:00~19:00(입장 마감 18:00) · 성인 20,000원·청소년 16,000원·어린이 14,000원. 휴관 2027.2.7(설날 당일). 해운대구 수영강변대로 120. 문의 1661-1079.",
+        "en": "27 Nov 2026 – 8 Apr 2027 · Busan Cinema Center, BIFF Hill 1F gallery · 10:00–19:00 (last entry 18:00) · adults ₩20,000, teens ₩16,000, children ₩14,000. Closed 7 Feb 2027 (Lunar New Year's Day). 120 Suyeonggangbyeon-daero, Haeundae-gu. Tel 1661-1079.",
+        "zh-Hant": "2026.11.27～2027.4.8 · 電影殿堂 BIFF Hill 1 樓展廳 · 10:00～19:00（最後入場 18:00）· 成人 20,000 韓元、青少年 16,000 韓元、兒童 14,000 韓元。2027.2.7（春節當天）休館。海雲臺區水營江邊大路 120。洽詢 1661-1079。"
+      },
+      "official_url": "https://dureraum.org/bcc/ccontents/view.do?contentsCode=20261111002&rbsIdx=39",
+      "weekday": null,
+      "sessions": [],
+      "sessions_override": {},
+      "place_id": null,
+      "planb_ids": [],
+      "change_note": null,
+      "start_date": "2026-11-27",
+      "end_date": "2027-04-08"
+    },
+    {
+      "type": "event",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204012000000",
+        "note": "Visit Busan 축제·행사 안내"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "ev-gwangbok",
+      "title": {
+        "ko": "2026 광복로 겨울빛 트리축제",
+        "en": "2026 Gwangbok-ro Winter Light Tree Festival",
+        "zh-Hant": "2026 光復路冬季光之樹慶典"
+      },
+      "body": {
+        "ko": "2026.12.4~2027.1.31 · 17:30~22:30 · 광복로·광복중앙로 일원(부산 중구 광복로 72-1) · 무료. 대형 미디어 트리·빛 조형물·버스킹. 문의 중구청 051-600-4085.",
+        "en": "4 Dec 2026 – 31 Jan 2027 · 17:30–22:30 · Gwangbok-ro and Gwangbok Jungang-ro (72-1 Gwangbok-ro, Jung-gu) · free. Giant media tree, light installations and busking. Tel Jung-gu Office 051-600-4085.",
+        "zh-Hant": "2026.12.4～2027.1.31 · 17:30～22:30 · 光復路與光復中央路一帶（中區光復路 72-1）· 免費。大型媒體樹、燈光造景與街頭表演。洽詢中區廳 051-600-4085。"
+      },
+      "official_url": "https://litt.ly/gwangbok_treefestival",
+      "weekday": null,
+      "sessions": [],
+      "sessions_override": {},
+      "place_id": "pl-gwangbok-ro",
       "planb_ids": [
         "pb-rain"
       ],
-      "change_note": null
-    },
-    {
-      "id": "ev-print",
-      "type": "event",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "광안리 판화 체험",
-        "en": "Gwangalli printmaking",
-        "zh-Hant": "廣安里版畫體驗"
-      },
-      "body": {
-        "ko": "파도 무늬로 나만의 엽서를 찍어 보세요.",
-        "en": "Print a wave pattern on your own postcard.",
-        "zh-Hant": "用海浪圖案印製專屬明信片。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "weekday": null,
-      "sessions": [],
-      "sessions_override": {},
-      "place_id": "pl-studio",
-      "official_url": null,
-      "planb_ids": [
-        "pb-cancel"
-      ],
-      "change_note": null
+      "change_note": null,
+      "start_date": "2026-12-04",
+      "end_date": "2027-01-31"
     }
   ],
   "places": [
     {
-      "id": "pl-sample-a",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 창가 카페",
-        "en": "Sample Window Café",
-        "zh-Hant": "範例窗邊咖啡館"
-      },
-      "body": {
-        "ko": "창가에 앉아 빗소리를 들으며 잠깐 쉬어요.",
-        "en": "Take a window seat and listen to the rain.",
-        "zh-Hant": "坐在窗邊，聽著雨聲休息一下。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "cafe",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 바다뷰 카페",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": null,
-      "card": null,
-      "foreign_pay": null,
-      "solo": null,
-      "vegetarian": null,
-      "allergen_note": null,
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      }
-    },
-    {
-      "id": "pl-sample-b",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 독립서점",
-        "en": "Sample Bookshop",
-        "zh-Hant": "範例獨立書店"
-      },
-      "body": {
-        "ko": "동네 사진집에서 다음 산책길을 찾아보세요.",
-        "en": "Look through local photo books for your next walk.",
-        "zh-Hant": "翻翻在地攝影集，找下次散步的靈感。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "bookshop",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 독립서점",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": null,
-      "card": null,
-      "foreign_pay": null,
-      "solo": null,
-      "vegetarian": null,
-      "allergen_note": null,
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      }
-    },
-    {
-      "id": "pl-studio",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 판화 공방",
-        "en": "Sample Print Studio",
-        "zh-Hant": "範例版畫工作室"
-      },
-      "body": {
-        "ko": "종이와 잉크로 만든 소품을 구경해 보세요.",
-        "en": "Browse small paper and ink prints.",
-        "zh-Hant": "欣賞紙張與油墨製成的版畫小品。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "art",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 판화 공방",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": null,
-      "card": null,
-      "foreign_pay": null,
-      "solo": null,
-      "vegetarian": null,
-      "allergen_note": null,
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      }
-    },
-    {
-      "id": "pl-gallery",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 골목 전시실",
-        "en": "Sample Alley Gallery",
-        "zh-Hant": "範例巷弄藝廊"
-      },
-      "body": {
-        "ko": "골목 안에서 작은 전시를 찾아보세요.",
-        "en": "Explore a small exhibition off the main street.",
-        "zh-Hant": "走進小巷，找一場小型展覽。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "gallery",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 전시관",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": null,
-      "card": null,
-      "foreign_pay": null,
-      "solo": null,
-      "vegetarian": null,
-      "allergen_note": null,
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      }
-    },
-    {
-      "id": "pl-beach",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "해변 산책로 입구",
-        "en": "Beach promenade entrance",
-        "zh-Hant": "海濱步道入口"
-      },
-      "body": {
-        "ko": "바다가 보이는 산책로에서 출발해요.",
-        "en": "Start on the promenade facing the sea.",
-        "zh-Hant": "從面海的步道出發。"
-      },
       "status": "checked",
-      "checked_at": "2026-12-24T15:00:00+09:00",
-      "checked_by": "demo",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
-        "kind": "demo",
-        "url": "",
-        "note": "demo"
+        "kind": "official",
+        "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000"
       },
-      "expires_at": "2026-12-25T09:00:00+09:00",
-      "info_date": "2026-12-24",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "pl-gwangalli",
+      "title": {
+        "ko": "광안리해수욕장",
+        "en": "Gwangalli Beach",
+        "zh-Hant": "廣安里海水浴場"
+      },
+      "body": {
+        "ko": "백사장 어디서나 광안대교가 정면으로 보이는 해변. 2호선 광안역 3·5번 출구에서 도보 약 10분. 산책로·카페거리와 이어집니다.",
+        "en": "Beach with a head-on view of Gwangan Bridge from anywhere on the sand. About 10 min on foot from Gwangalli Station (Line 2) Exits 3 and 5. Connects to the promenade and café street.",
+        "zh-Hant": "從沙灘任何位置都能正面看到廣安大橋。2 號線廣安站 3、5 號出口步行約 10 分鐘。與步道、咖啡街相連。"
+      },
+      "official_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000",
       "category": "shore",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 해수욕장",
+      "address_ko": "부산광역시 수영구 광안해변로 219",
+      "map_query": "광안리해수욕장",
       "walk_min": null,
       "indoor": false,
       "price_band": null,
@@ -480,83 +410,44 @@
       "vegetarian": null,
       "allergen_note": null,
       "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+        "ko": "상시 개방 · 무료",
+        "en": "Open at all times · free",
+        "zh-Hant": "全天開放・免費"
       }
     },
     {
-      "id": "pl-bridge",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "다리 전망 쉼터",
-        "en": "Bridge lookout",
-        "zh-Hant": "大橋觀景休息區"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=285"
       },
-      "body": {
-        "ko": "다리 전체가 보이는 곳에서 잠시 쉬어요.",
-        "en": "Pause where you can see the whole bridge.",
-        "zh-Hant": "在能看見大橋全景的地方停下來休息。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
-      "category": "lookout",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 광안대교 전망",
-      "walk_min": null,
-      "indoor": false,
-      "price_band": null,
-      "card": null,
-      "foreign_pay": null,
-      "solo": null,
-      "vegetarian": null,
-      "allergen_note": null,
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      }
-    },
-    {
-      "id": "pl-bay",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
+      "id": "pl-minrak-park",
       "title": {
-        "ko": "바닷가 공원",
-        "en": "Waterfront park",
-        "zh-Hant": "海濱公園"
+        "ko": "민락수변공원",
+        "en": "Millak Waterfront Park",
+        "zh-Hant": "民樂水邊公園"
       },
       "body": {
-        "ko": "공원에 도착하면 돌아갈 길을 정해요.",
-        "en": "Choose your route back when you reach the park.",
-        "zh-Hant": "抵達公園後，規劃回程路線。"
+        "ko": "광안대교를 옆에서 가까이 보는 해변 공원. 상시 개방·무료. 2023.7.1부터 전역 금주구역. 2호선 광안역 3번 출구 도보 약 20분.",
+        "en": "Waterfront park with a close side view of Gwangan Bridge. Open at all times, free. Alcohol-free zone since 1 Jul 2023. About 20 min on foot from Gwangalli Station Exit 3.",
+        "zh-Hant": "從側面近距離欣賞廣安大橋的海濱公園。全天開放・免費。2023.7.1 起全區禁酒。2 號線廣安站 3 號出口步行約 20 分鐘。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=285",
       "category": "park",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 수변공원",
+      "address_ko": "부산광역시 수영구 민락수변로 121 (민락동 110-19)",
+      "map_query": "민락수변공원",
       "walk_min": null,
       "indoor": false,
       "price_band": null,
@@ -566,40 +457,138 @@
       "vegetarian": null,
       "allergen_note": null,
       "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+        "ko": "상시 개방 · 무료 · 금주구역",
+        "en": "Open at all times · free · no alcohol",
+        "zh-Hant": "全天開放・免費・禁酒區"
       }
     },
     {
-      "id": "pl-market",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 공예 장터",
-        "en": "Sample Craft Market",
-        "zh-Hant": "範例手作市集"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official_blog",
+        "url": "https://m.blog.naver.com/busanto1115/224383491303"
       },
-      "body": {
-        "ko": "공예품과 수공예 엽서를 구경해요.",
-        "en": "Browse handmade crafts and postcards.",
-        "zh-Hant": "逛逛手工藝品和明信片。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
-      "category": "market",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 공예",
+      "id": "pl-igidae",
+      "title": {
+        "ko": "이기대 해안산책로·동생말 전망대",
+        "en": "Igidae Coastal Walk · Dongsaengmal Lookout",
+        "zh-Hant": "二妓臺海岸步道・東生末觀景臺"
+      },
+      "body": {
+        "ko": "광안대교와 해운대 스카이라인을 마주 보는 해안 산책로. 동생말 전망대 주차장 무료, 상시 개방. 남구 용호동 산1.",
+        "en": "Coastal trail facing Gwangan Bridge and the Haeundae skyline. Dongsaengmal lookout car park is free; open at all times. San 1, Yongho-dong, Nam-gu.",
+        "zh-Hant": "正對廣安大橋與海雲臺天際線的海岸步道。東生末觀景臺停車場免費，全天開放。南區龍湖洞山 1。"
+      },
+      "official_url": "https://m.blog.naver.com/busanto1115/224383491303",
+      "category": "lookout",
+      "address_ko": "부산광역시 남구 용호동 산1 (이기대공원)",
+      "map_query": "이기대 동생말 전망대",
+      "walk_min": null,
+      "indoor": false,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "상시 개방 · 무료 (해안 계단·경사 주의)",
+        "en": "Open at all times · free (mind the coastal steps)",
+        "zh-Hant": "全天開放・免費（注意海岸階梯與坡度）"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.haeundae.go.kr/index.do?menuCd=DOM_000000309006001000"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-haeundae-beach",
+      "title": {
+        "ko": "해운대해수욕장",
+        "en": "Haeundae Beach",
+        "zh-Hant": "海雲臺海水浴場"
+      },
+      "body": {
+        "ko": "해운대역 3번 출구 도보 약 5분. 겨울 빛축제장(구남로·백사장)과 해운대시장이 가까워요. 상시 개방·무료.",
+        "en": "About 5 min on foot from Haeundae Station Exit 3. Close to the lighting festival (Gunam-ro and the sand) and Haeundae Market. Open at all times, free.",
+        "zh-Hant": "海雲臺站 3 號出口步行約 5 分鐘。靠近冬季燈節會場（龜南路・沙灘）與海雲臺市場。全天開放・免費。"
+      },
+      "official_url": "https://www.haeundae.go.kr/index.do?menuCd=DOM_000000309006001000",
+      "category": "shore",
+      "address_ko": "부산광역시 해운대구 해운대해변로 264",
+      "map_query": "해운대해수욕장",
+      "walk_min": null,
+      "indoor": false,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "상시 개방 · 무료",
+        "en": "Open at all times · free",
+        "zh-Hant": "全天開放・免費"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "http://art.busan.go.kr/tblTsite07Display/viewFutureClient.nm?id=20261218094441632"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-busan-moa",
+      "title": {
+        "ko": "부산시립미술관",
+        "en": "Busan Museum of Art",
+        "zh-Hant": "釜山市立美術館"
+      },
+      "body": {
+        "ko": "해운대 APEC로 58. 2026.12.20 재개관, 전시 5개 한시 무료. 화~일 10:00~18:00(본관 입장 마감 17:00), 월요일·1/1 휴관. 벡스코역 5번 출구 도보 약 100m.",
+        "en": "58 APEC-ro, Haeundae. Reopened 20 Dec 2026, five exhibitions free for now. Tue–Sun 10:00–18:00 (main building last entry 17:00), closed Mondays and 1 Jan. About 100 m from BEXCO Station Exit 5.",
+        "zh-Hant": "海雲臺 APEC 路 58。2026.12.20 重新開館，5 檔展覽限時免費。週二～日 10:00～18:00（本館最後入場 17:00），週一與 1/1 休館。BEXCO 站 5 號出口步行約 100 公尺。"
+      },
+      "official_url": "http://art.busan.go.kr/tblTsite07Display/viewFutureClient.nm?id=20261218094441632",
+      "category": "art",
+      "address_ko": "부산광역시 해운대구 APEC로 58",
+      "map_query": "부산시립미술관",
       "walk_min": null,
       "indoor": true,
       "price_band": null,
@@ -609,40 +598,279 @@
       "vegetarian": null,
       "allergen_note": null,
       "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+        "ko": "화~일 10:00~18:00 (입장 마감 17:00) · 월·1/1 휴관 · 한시 무료",
+        "en": "Tue–Sun 10:00–18:00 (last entry 17:00) · closed Mon & 1 Jan · free for now",
+        "zh-Hant": "週二～日 10:00～18:00（最後入場 17:00）・週一與 1/1 休館・限時免費"
       }
     },
     {
-      "id": "pl-stage",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 해변 무대",
-        "en": "Sample Beach Stage",
-        "zh-Hant": "範例海灘舞台"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://busandabom.net/play/view.nm?lang=ko&menuCd=8&res_no=2026120001&url=play"
       },
-      "body": {
-        "ko": "공연 전에 현장 안내를 살펴보세요.",
-        "en": "Check the notices at the stage before the show.",
-        "zh-Hant": "演出前請先查看舞台旁的公告。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
-      "category": "stage",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 야외무대",
+      "id": "pl-moca-busan",
+      "title": {
+        "ko": "부산현대미술관",
+        "en": "Museum of Contemporary Art Busan",
+        "zh-Hant": "釜山現代美術館"
+      },
+      "body": {
+        "ko": "사하구 낙동남로 1191. 화~일 10:00~18:00(입장 마감 17:30), 월·1/1 휴관, 무료. 을숙도 안쪽, 대중교통은 하단역에서 버스 환승.",
+        "en": "1191 Nakdongnam-ro, Saha-gu. Tue–Sun 10:00–18:00 (last entry 17:30), closed Mon & 1 Jan, free. On Eulsukdo island; from Hadan Station take a bus.",
+        "zh-Hant": "沙下區洛東南路 1191。週二～日 10:00～18:00（最後入場 17:30），週一與 1/1 休館，免費。位於乙淑島，大眾運輸請於下端站轉乘公車。"
+      },
+      "official_url": "https://busandabom.net/play/view.nm?lang=ko&menuCd=8&res_no=2026120001&url=play",
+      "category": "art",
+      "address_ko": "부산광역시 사하구 낙동남로 1191",
+      "map_query": "부산현대미술관",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "화~일 10:00~18:00 (입장 마감 17:30) · 월·1/1 휴관 · 무료",
+        "en": "Tue–Sun 10:00–18:00 (last entry 17:30) · closed Mon & 1 Jan · free",
+        "zh-Hant": "週二～日 10:00～18:00（最後入場 17:30）・週一與 1/1 休館・免費"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.f1963.org/ko/"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-f1963",
+      "title": {
+        "ko": "F1963",
+        "en": "F1963",
+        "zh-Hant": "F1963"
+      },
+      "body": {
+        "ko": "수영구 구락로 123번길 20. 옛 고려제강 공장을 고친 복합문화공간. 10:00~18:00(입장 마감 17:30), 월요일 휴관. 현재 《장-미셸 오토니엘: 사랑 안의 미로》(~12/31, 유료).",
+        "en": "20 Gurak-ro 123beon-gil, Suyeong-gu. A former Kiswire factory turned culture centre. 10:00–18:00 (last entry 17:30), closed Mondays. Current show: Othoniel 'In the Labyrinth of Love' (until 31 Dec, paid).",
+        "zh-Hant": "水營區九樂路 123 街 20。由舊高麗製鋼廠改建的複合文化空間。10:00～18:00（最後入場 17:30），週一休館。現正展出《尚-米榭爾・歐托尼耶：愛之迷宮》（～12/31，收費）。"
+      },
+      "official_url": "https://www.f1963.org/ko/",
+      "category": "art",
+      "address_ko": "부산광역시 수영구 구락로 123번길 20",
+      "map_query": "F1963 부산",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "10:00~18:00 (입장 마감 17:30) · 월요일 휴관",
+        "en": "10:00–18:00 (last entry 17:30) · closed Mondays",
+        "zh-Hant": "10:00～18:00（最後入場 17:30）・週一休館"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://chinese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=93798"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-spaland",
+      "title": {
+        "ko": "스파랜드 센텀시티",
+        "en": "Spa Land Centum City",
+        "zh-Hant": "Spa Land 新世界 Centum City"
+      },
+      "body": {
+        "ko": "신세계 센텀시티 안 천연 온천·찜질방(온천탕 18개·테마 찜질방 13개). 09:00~22:00(입장 마감 21:00), 연중무휴. 성인 25,000~26,000원대. 문의 1668-2850.",
+        "en": "Natural hot-spring spa and jjimjilbang inside Shinsegae Centum City (18 baths, 13 themed saunas). 09:00–22:00 (last entry 21:00), open daily. Adults around ₩25,000–26,000. Tel 1668-2850.",
+        "zh-Hant": "新世界 Centum City 內的天然溫泉・汗蒸幕（18 座湯池、13 間主題汗蒸房）。09:00～22:00（最後入場 21:00），全年無休。成人約 25,000～26,000 韓元。洽詢 1668-2850。"
+      },
+      "official_url": "https://chinese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=93798",
+      "category": "spa",
+      "address_ko": "부산광역시 해운대구 센텀남대로 35 (신세계 센텀시티)",
+      "map_query": "스파랜드 센텀시티",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "09:00~22:00 (입장 마감 21:00) · 연중무휴",
+        "en": "09:00–22:00 (last entry 21:00) · open daily",
+        "zh-Hant": "09:00～22:00（最後入場 21:00）・全年無休"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://busan.net/spot/"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-museum-one",
+      "title": {
+        "ko": "뮤지엄원",
+        "en": "Museum One",
+        "zh-Hant": "Museum One 沉浸式媒體藝術館"
+      },
+      "body": {
+        "ko": "해운대구 센텀서로 20. 대형 LED 몰입형 미디어아트 미술관. 평일 10:00~19:00(입장 마감 18:00), 주말·공휴일 10:00~20:00(입장 마감 19:00). 성인 18,000원. 문의 051-731-3302.",
+        "en": "20 Centum-seo-ro, Haeundae-gu. Immersive media-art museum with huge LED walls. Weekdays 10:00–19:00 (last entry 18:00), weekends and holidays 10:00–20:00 (last entry 19:00). Adults ₩18,000. Tel 051-731-3302.",
+        "zh-Hant": "海雲臺區 Centum 西路 20。大型 LED 沉浸式媒體藝術館。平日 10:00～19:00（最後入場 18:00），週末與例假日 10:00～20:00（最後入場 19:00）。成人 18,000 韓元。洽詢 051-731-3302。"
+      },
+      "official_url": "https://busan.net/spot/",
+      "category": "art",
+      "address_ko": "부산광역시 해운대구 센텀서로 20",
+      "map_query": "뮤지엄원 부산",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "평일 10:00~19:00 · 주말·공휴일 10:00~20:00 (입장 마감 1시간 전)",
+        "en": "Weekdays 10:00–19:00 · weekends/holidays 10:00–20:00 (last entry 1 h before close)",
+        "zh-Hant": "平日 10:00～19:00・週末與例假日 10:00～20:00（打烊前 1 小時停止入場）"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://busan.net/spot/"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-aquarium",
+      "title": {
+        "ko": "SEA LIFE 부산아쿠아리움",
+        "en": "SEA LIFE Busan Aquarium",
+        "zh-Hant": "SEA LIFE 釜山水族館"
+      },
+      "body": {
+        "ko": "해운대해수욕장 바로 앞(해운대해변로 266). 지하 1~3층 8개 전시관, 해저터널. 평일 10:00~19:00(입장 마감 18:00), 주말 10:00~20:00(입장 마감 19:00). 대인 30,000원. 문의 051-740-1700.",
+        "en": "Right on Haeundae Beach (266 Haeundaehaebyeon-ro). Eight galleries over B1–B3 with an underwater tunnel. Weekdays 10:00–19:00 (last entry 18:00), weekends 10:00–20:00 (last entry 19:00). Adults ₩30,000. Tel 051-740-1700.",
+        "zh-Hant": "就在海雲臺海水浴場前（海雲臺海邊路 266）。地下 1～3 樓共 8 個展館與海底隧道。平日 10:00～19:00（最後入場 18:00），週末 10:00～20:00（最後入場 19:00）。成人 30,000 韓元。洽詢 051-740-1700。"
+      },
+      "official_url": "https://busan.net/spot/",
+      "category": "aquarium",
+      "address_ko": "부산광역시 해운대구 해운대해변로 266",
+      "map_query": "SEA LIFE 부산아쿠아리움",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "평일 10:00~19:00 · 주말 10:00~20:00 (입장 마감 1시간 전)",
+        "en": "Weekdays 10:00–19:00 · weekends 10:00–20:00 (last entry 1 h before close)",
+        "zh-Hant": "平日 10:00～19:00・週末 10:00～20:00（打烊前 1 小時停止入場）"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://nowyeogi.com/posts/busan-things-to-do-2026-09/"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-gamcheon",
+      "title": {
+        "ko": "감천문화마을",
+        "en": "Gamcheon Culture Village",
+        "zh-Hant": "甘川文化村"
+      },
+      "body": {
+        "ko": "사하구 감내2로 203. 산비탈 파스텔 마을. 안내소·상점 09:00~17:00(11~2월), 골목은 상시 개방, 무료. 주민이 사는 동네이니 조용히 다녀요. 문의 051-204-1444.",
+        "en": "203 Gamnae 2-ro, Saha-gu. Pastel hillside village. Info centre and shops 09:00–17:00 (Nov–Feb), lanes open at all times, free. People live here — please keep it quiet. Tel 051-204-1444.",
+        "zh-Hant": "沙下區甘內 2 路 203。山坡上的粉彩村落。服務中心與商店 09:00～17:00（11～2 月），巷弄全天開放，免費。有居民居住，請保持安靜。洽詢 051-204-1444。"
+      },
+      "official_url": "https://nowyeogi.com/posts/busan-things-to-do-2026-09/",
+      "category": "village",
+      "address_ko": "부산광역시 사하구 감내2로 203",
+      "map_query": "감천문화마을",
       "walk_min": null,
       "indoor": false,
       "price_band": null,
@@ -652,378 +880,757 @@
       "vegetarian": null,
       "allergen_note": null,
       "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+        "ko": "안내소·상점 09:00~17:00(11~2월) · 골목 상시 개방 · 무료",
+        "en": "Info centre & shops 09:00–17:00 (Nov–Feb) · lanes open at all times · free",
+        "zh-Hant": "服務中心與商店 09:00～17:00（11～2 月）・巷弄全天開放・免費"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://nowyeogi.com/posts/busan-things-to-do-2026-09/"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-heundyeoul",
+      "title": {
+        "ko": "흰여울문화마을",
+        "en": "Huinnyeoul Culture Village",
+        "zh-Hant": "白淺灘文化村"
+      },
+      "body": {
+        "ko": "영도 절벽 위 흰 집들이 이어진 마을. 상시 개방·무료. 아래 절영해안산책로와 계단으로 이어져요. 남포역 6번 출구에서 7·71·508번 버스.",
+        "en": "White houses along the Yeongdo cliffs. Open at all times, free. Steps lead down to the Jeoryeong coastal trail. From Nampo Station Exit 6 take bus 7, 71 or 508.",
+        "zh-Hant": "榮島懸崖上白色房屋相連的村落。全天開放・免費。可經階梯通往下方絕影海岸步道。南浦站 6 號出口搭乘 7、71、508 號公車。"
+      },
+      "official_url": "https://nowyeogi.com/posts/busan-things-to-do-2026-09/",
+      "category": "village",
+      "address_ko": "부산광역시 영도구 영선동4가 일대 (흰여울길)",
+      "map_query": "흰여울문화마을",
+      "walk_min": null,
+      "indoor": false,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "상시 개방 · 무료",
+        "en": "Open at all times · free",
+        "zh-Hant": "全天開放・免費"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000301001001000&uc_seq=261"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-yongkungsa",
+      "title": {
+        "ko": "해동용궁사",
+        "en": "Haedong Yonggungsa Temple",
+        "zh-Hant": "海東龍宮寺"
+      },
+      "body": {
+        "ko": "기장 바닷가 바위 위 사찰. 04:30~19:20(입장 마감 18:50), 연중무휴, 무료. 108계단이 있어 유아차·휠체어는 어려워요. 문의 051-722-7744.",
+        "en": "Temple built on seaside rocks in Gijang. 04:30–19:20 (last entry 18:50), open daily, free. 108 steps — not stroller or wheelchair friendly. Tel 051-722-7744.",
+        "zh-Hant": "機張海邊岩石上的寺院。04:30～19:20（最後入場 18:50），全年無休，免費。有 108 階梯，嬰兒車與輪椅不便。洽詢 051-722-7744。"
+      },
+      "official_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000301001001000&uc_seq=261",
+      "category": "temple",
+      "address_ko": "부산광역시 기장군 기장읍 용궁길 86",
+      "map_query": "해동용궁사",
+      "walk_min": null,
+      "indoor": false,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "매일 04:30~19:20 (입장 마감 18:50) · 무료",
+        "en": "Daily 04:30–19:20 (last entry 18:50) · free",
+        "zh-Hant": "每日 04:30～19:20（最後入場 18:50）・免費"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204012000000"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-gwangbok-ro",
+      "title": {
+        "ko": "광복로·BIFF 광장",
+        "en": "Gwangbok-ro & BIFF Square",
+        "zh-Hant": "光復路・BIFF 廣場"
+      },
+      "body": {
+        "ko": "남포동 중심 번화가. 겨울빛 트리축제(12/4~1/31, 17:30~22:30)가 열리고 씨앗호떡·완당·비빔당면 노점이 모여 있어요. 자갈치역 7번 출구 도보 2분.",
+        "en": "Nampo-dong's main street. Hosts the Winter Light Tree Festival (4 Dec–31 Jan, 17:30–22:30) and stalls for seed hotteok, wandang and bibim dangmyeon. 2 min from Jagalchi Station Exit 7.",
+        "zh-Hant": "南浦洞主要商圈。舉辦冬季光之樹慶典（12/4～1/31，17:30～22:30），聚集種子糖餅、餛飩、拌冬粉等攤販。自札嘎其站 7 號出口步行 2 分鐘。"
+      },
+      "official_url": "https://visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204012000000",
+      "category": "street",
+      "address_ko": "부산광역시 중구 광복로 72-1 (BIFF광장 남포길 4)",
+      "map_query": "BIFF광장 남포동",
+      "walk_min": null,
+      "indoor": false,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "상시 개방 · 축제 점등 17:30~22:30",
+        "en": "Open at all times · festival lights 17:30–22:30",
+        "zh-Hant": "全天開放・慶典點燈 17:30～22:30"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://cafesarang.tistory.com/14"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-gwangalli-cafe",
+      "title": {
+        "ko": "광안리 카페거리 (광안해변로)",
+        "en": "Gwangalli café street (Gwanganhaebyeon-ro)",
+        "zh-Hant": "廣安里咖啡街（廣安海邊路）"
+      },
+      "body": {
+        "ko": "광안해변로 양쪽으로 바다 뷰 카페가 늘어선 거리. 점포별 영업시간이 달라 방문 전 지도 앱에서 확인하세요. 대표 확인 카페: 까사부사노 광안점(08:30~익일 02:00), 프랭크커핀바 광안점(10:00~23:00).",
+        "en": "Street lined with ocean-view cafés on both sides of Gwanganhaebyeon-ro. Hours vary by shop — check a map app first. Checked examples: Casa Busano Gwangalli (08:30–02:00 next day), Frank Coffin Bar Gwangalli (10:00–23:00).",
+        "zh-Hant": "廣安海邊路兩側林立海景咖啡廳。各店營業時間不同，前往前請以地圖 App 確認。已確認店家：Casa Busano 廣安店（08:30～翌日 02:00）、Frank Coffin Bar 廣安店（10:00～23:00）。"
+      },
+      "official_url": "https://cafesarang.tistory.com/14",
+      "category": "cafe",
+      "address_ko": "부산광역시 수영구 광안해변로 일대 (광안역 3·5번 출구 방면)",
+      "map_query": "광안리 카페거리",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "점포별 상이 (예: 08:30~익일 02:00 / 10:00~23:00)",
+        "en": "Varies by shop (e.g. 08:30–02:00 next day / 10:00–23:00)",
+        "zh-Hant": "各店不同（例：08:30～翌日 02:00／10:00～23:00）"
+      }
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pl-jagalchi",
+      "title": {
+        "ko": "자갈치시장",
+        "en": "Jagalchi Market",
+        "zh-Hant": "札嘎其市場"
+      },
+      "body": {
+        "ko": "국내 최대 수산시장. 1층에서 활어를 고르고 2층 회센터에서 먹어요. 05:00~22:00, 매월 1·3·5째 화요일 휴무(점포별 상이). 자갈치역 10번 출구 도보 3분.",
+        "en": "Korea's largest fish market: pick seafood on 1F and eat it at the 2F raw-fish restaurants. 05:00–22:00, closed on the 1st, 3rd and 5th Tuesdays (shops vary). 3 min from Jagalchi Station Exit 10.",
+        "zh-Hant": "韓國最大水產市場。1 樓挑選活魚，2 樓生魚片餐廳享用。05:00～22:00，每月第 1、3、5 個週二公休（各店不同）。自札嘎其站 10 號出口步行 3 分鐘。"
+      },
+      "official_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000",
+      "category": "market",
+      "address_ko": "부산광역시 중구 자갈치해안로 52",
+      "map_query": "자갈치시장",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "allergen_note": null,
+      "hours_text": {
+        "ko": "05:00~22:00 · 1·3·5째 화요일 휴무 (점포별 상이)",
+        "en": "05:00–22:00 · closed 1st, 3rd, 5th Tuesdays (shops vary)",
+        "zh-Hant": "05:00～22:00・每月第 1、3、5 個週二公休（各店不同）"
       }
     }
   ],
   "planb": [
     {
-      "id": "pb-rain",
       "type": "planb",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "비 오는 날 실내에서",
-        "en": "Indoors on a rainy day",
-        "zh-Hant": "雨天室內行程"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000"
       },
-      "body": {
-        "ko": "비를 피해 잠시 머물 곳을 골라보세요.",
-        "en": "Pick a place to wait out the rain.",
-        "zh-Hant": "選個地方避雨，休息一下。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "pb-rain",
+      "title": {
+        "ko": "비 오는 날엔 센텀 실내로",
+        "en": "On a rainy day, head indoors to Centum",
+        "zh-Hant": "雨天改去 Centum 室內行程"
+      },
+      "body": {
+        "ko": "비를 피해 실내 전시·온천으로 이동하세요. 부산시립미술관(월 휴관)·뮤지엄원·스파랜드 센텀시티(연중무휴).",
+        "en": "Move indoors to an exhibition or a spa: Busan Museum of Art (closed Mon), Museum One, Spa Land Centum City (daily).",
+        "zh-Hant": "改往室內展覽或溫泉：釜山市立美術館（週一休）、Museum One、Spa Land Centum City（全年無休）。"
+      },
       "trigger": "rain",
       "option_place_ids": [
-        "pl-sample-a",
-        "pl-sample-b"
+        "pl-busan-moa",
+        "pl-museum-one",
+        "pl-spaland",
+        "pl-f1963"
       ],
       "reason": {
-        "ko": "비를 피해 잠시 머물 곳을 골라보세요.",
-        "en": "Pick a place to wait out the rain.",
-        "zh-Hant": "選個地方避雨，休息一下。"
+        "ko": "비를 피해 실내 전시·온천으로 이동하세요.",
+        "en": "Move indoors to an exhibition or a spa.",
+        "zh-Hant": "改往室內展覽或溫泉。"
       }
     },
     {
-      "id": "pb-cancel",
       "type": "planb",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "공연 대신 골목으로",
-        "en": "Explore the side streets",
-        "zh-Hant": "改逛巷弄"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.weather.go.kr/w/wnuri-fct/weather/warning.do",
+        "note": "기상청 기상특보 2026-12-26 04:00 부산 강풍주의보"
       },
-      "body": {
-        "ko": "행사가 취소되면 동네 공방이나 전시실을 찾아보세요.",
-        "en": "If the event is off, try a local studio or gallery.",
-        "zh-Hant": "活動取消時，可以到附近的工作室或藝廊走走。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
-      "trigger": "cancel",
+      "id": "pb-wind",
+      "title": {
+        "ko": "강풍·한파엔 실내로",
+        "en": "In strong wind or cold, go indoors",
+        "zh-Hant": "強風・寒流時改往室內"
+      },
+      "body": {
+        "ko": "야외 행사·해변이 미끄럽고 바람이 강할 때는 스파랜드·뮤지엄원·아쿠아리움 같은 실내 시설이 안전해요.",
+        "en": "When winds are strong or the beach is icy, indoor venues such as Spa Land, Museum One and the aquarium are safer.",
+        "zh-Hant": "戶外活動與海灘濕滑、風大時，Spa Land、Museum One、水族館等室內設施較安全。"
+      },
+      "trigger": "wind",
       "option_place_ids": [
-        "pl-studio",
-        "pl-gallery"
+        "pl-spaland",
+        "pl-museum-one",
+        "pl-aquarium",
+        "pl-busan-moa"
       ],
       "reason": {
-        "ko": "행사가 취소되면 동네 공방이나 전시실을 찾아보세요.",
-        "en": "If the event is off, try a local studio or gallery.",
-        "zh-Hant": "活動取消時，可以到附近的工作室或藝廊走走。"
+        "ko": "강풍·한파에는 실내 시설로 이동하세요.",
+        "en": "In strong wind or cold, move to an indoor venue.",
+        "zh-Hant": "強風・寒流時請改往室內設施。"
+      }
+    },
+    {
+      "type": "planb",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "pb-cancel",
+      "title": {
+        "ko": "행사가 취소되면 실내 전시로",
+        "en": "If an event is cancelled, try an indoor show",
+        "zh-Hant": "活動取消時改看室內展覽"
+      },
+      "body": {
+        "ko": "행사가 취소되면 동네 미술관·전시관을 찾아보세요. 부산시립미술관·F1963·뮤지엄원·부산현대미술관.",
+        "en": "If the event is off, try a local museum or gallery: Busan Museum of Art, F1963, Museum One or MoCA Busan.",
+        "zh-Hant": "活動取消時可到附近美術館或展覽館：釜山市立美術館、F1963、Museum One、釜山現代美術館。"
+      },
+      "trigger": "cancel",
+      "option_place_ids": [
+        "pl-f1963",
+        "pl-busan-moa",
+        "pl-museum-one",
+        "pl-moca-busan"
+      ],
+      "reason": {
+        "ko": "행사가 취소되면 동네 미술관·전시관을 찾아보세요.",
+        "en": "If the event is off, try a local museum or gallery.",
+        "zh-Hant": "活動取消時可到附近美術館或展覽館。"
       }
     }
   ],
   "courses": [
     {
-      "id": "course-rain",
       "type": "course",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "빗소리와 책 한 권",
-        "en": "Coffee and a book",
-        "zh-Hant": "雨聲與一本書"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "http://art.busan.go.kr/tblTsite07Display/viewFutureClient.nm?id=20261218094441632"
       },
-      "body": {
-        "ko": "카페와 서점 사이를 짧게 걸어요.",
-        "en": "A short walk from a café to a bookshop.",
-        "zh-Hant": "從咖啡館走一小段路到書店。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "course-rain",
+      "title": {
+        "ko": "비 오는 날 센텀 실내 코스",
+        "en": "Rainy-day Centum indoor route",
+        "zh-Hant": "雨天 Centum 室內路線"
+      },
+      "body": {
+        "ko": "부산시립미술관 → 뮤지엄원 → 스파랜드 센텀시티. 지하철 2호선 벡스코역~센텀시티역 사이 실내 위주.",
+        "en": "Busan Museum of Art → Museum One → Spa Land Centum City. Mostly indoors between BEXCO and Centum City stations on Line 2.",
+        "zh-Hant": "釜山市立美術館 → Museum One → Spa Land Centum City。以 2 號線 BEXCO 站至 Centum City 站之間的室內空間為主。"
+      },
       "mode": "rain",
       "image": "rainy-cafe",
       "stops": [
         {
-          "place_id": "pl-sample-a",
+          "place_id": "pl-busan-moa",
+          "minutes": 13
+        },
+        {
+          "place_id": "pl-museum-one",
+          "minutes": 7
+        },
+        {
+          "place_id": "pl-spaland",
           "minutes": 5
-        },
-        {
-          "place_id": "pl-sample-b",
-          "minutes": 8
-        }
-      ],
-      "total_min": 13,
-      "planb_ids": [
-        "pb-rain",
-        "pb-cancel"
-      ]
-    },
-    {
-      "id": "course-hour",
-      "type": "course",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "바다를 따라 한 시간",
-        "en": "An hour by the sea",
-        "zh-Hant": "沿海散步一小時"
-      },
-      "body": {
-        "ko": "해변에서 다리를 지나 공원까지 천천히 걸어요.",
-        "en": "Follow the shore past the bridge to the park.",
-        "zh-Hant": "沿著海岸欣賞大橋，慢慢走到公園。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "mode": "hour",
-      "image": "coastal-walk",
-      "stops": [
-        {
-          "place_id": "pl-beach",
-          "minutes": 10
-        },
-        {
-          "place_id": "pl-bridge",
-          "minutes": 20
-        },
-        {
-          "place_id": "pl-bay",
-          "minutes": 30
-        }
-      ],
-      "total_min": 60,
-      "planb_ids": [
-        "pb-rain",
-        "pb-cancel"
-      ]
-    },
-    {
-      "id": "course-night",
-      "type": "course",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "불빛을 따라 걷는 밤",
-        "en": "A walk under the lights",
-        "zh-Hant": "沿著燈光夜遊"
-      },
-      "body": {
-        "ko": "해변에서 다리 야경을 감상하세요. 드론쇼 일정은 공지를 확인하세요.",
-        "en": "Enjoy the bridge lights from the beach. Check the drone show notice before you go.",
-        "zh-Hant": "在海灘欣賞大橋夜景。出發前請查看無人機表演公告。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "mode": "night",
-      "image": "drone-night",
-      "stops": [
-        {
-          "place_id": "pl-beach",
-          "minutes": 10
-        },
-        {
-          "place_id": "pl-bridge",
-          "minutes": 15
         }
       ],
       "total_min": 25,
       "planb_ids": [
         "pb-rain",
-        "pb-cancel"
+        "pb-wind"
+      ]
+    },
+    {
+      "type": "course",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=285"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "course-hour",
+      "title": {
+        "ko": "바다를 따라 한 시간",
+        "en": "An hour along the sea",
+        "zh-Hant": "沿著大海一小時"
+      },
+      "body": {
+        "ko": "광안리해수욕장 → 민락수변공원 → 광안리 카페거리. 광안대교를 바라보며 걷는 코스.",
+        "en": "Gwangalli Beach → Millak Waterfront Park → Gwangalli café street. A walk facing Gwangan Bridge.",
+        "zh-Hant": "廣安里海水浴場 → 民樂水邊公園 → 廣安里咖啡街。邊看廣安大橋邊散步的路線。"
+      },
+      "mode": "hour",
+      "image": "coastal-walk",
+      "stops": [
+        {
+          "place_id": "pl-gwangalli",
+          "minutes": 15
+        },
+        {
+          "place_id": "pl-minrak-park",
+          "minutes": 20
+        },
+        {
+          "place_id": "pl-gwangalli-cafe",
+          "minutes": 25
+        }
+      ],
+      "total_min": 60,
+      "planb_ids": [
+        "pb-rain",
+        "pb-wind"
+      ]
+    },
+    {
+      "type": "course",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.gwangallimdrone.co.kr/notice"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "course-night",
+      "title": {
+        "ko": "불빛을 따라 걷는 밤",
+        "en": "A night walk under the lights",
+        "zh-Hant": "沿著燈光的夜晚散步"
+      },
+      "body": {
+        "ko": "광안리해수욕장 → 민락수변공원. 광안대교 야경과 토요일 드론쇼(19:00·21:00, 기상에 따라 변경)를 함께 봐요.",
+        "en": "Gwangalli Beach → Millak Waterfront Park. Gwangan Bridge lights plus the Saturday drone show (19:00 & 21:00, weather permitting).",
+        "zh-Hant": "廣安里海水浴場 → 民樂水邊公園。欣賞廣安大橋夜景與週六無人機秀（19:00、21:00，依天候可能變動）。"
+      },
+      "mode": "night",
+      "image": "drone-night",
+      "stops": [
+        {
+          "place_id": "pl-gwangalli",
+          "minutes": 10
+        },
+        {
+          "place_id": "pl-minrak-park",
+          "minutes": 20
+        }
+      ],
+      "total_min": 30,
+      "planb_ids": [
+        "pb-rain",
+        "pb-wind"
       ]
     }
   ],
   "food": [
     {
-      "id": "food-a",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 국밥집 A",
-        "en": "Sample Pork Soup A",
-        "zh-Hant": "範例豬肉湯飯店 A"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/anmok"
       },
-      "body": {
-        "ko": "돼지국밥과 밥",
-        "en": "Pork soup with rice",
-        "zh-Hant": "豬肉湯飯"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "food-anmok",
+      "title": {
+        "ko": "안목 (돼지국밥)",
+        "en": "Anmok (pork gukbap)",
+        "zh-Hant": "安目（豬肉湯飯）"
+      },
+      "body": {
+        "ko": "미쉐린 가이드 부산 2026 빕 구르망. 다대기·새우젓 없이 먼저 맛보는 담백한 돼지국밥(10,000원)·머릿고기국밥(11,000원). 카운터석이 있어 혼자 식사하기 편해요. 미쉐린 페이지 기준 카드 결제 가능.",
+        "en": "Michelin Guide Busan 2026 Bib Gourmand. Clean, mild pork soup (₩10,000) and head-meat soup (₩11,000) — Michelin suggests tasting before adding chili paste or salted shrimp. Counter seats for solo diners; cards accepted per the Michelin page.",
+        "zh-Hant": "米其林指南釜山 2026 必比登。建議先不加辣椒醬與蝦醬、細細品嚐清爽的豬肉湯飯（10,000 韓元）與頭肉湯飯（11,000 韓元）。有吧台座，適合一人用餐。依米其林頁面可刷卡。"
+      },
+      "official_url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/anmok",
       "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 국밥",
+      "address_ko": "부산광역시 수영구 광남로22번길 3 1층 101호",
+      "map_query": "안목 돼지국밥 수영구",
       "walk_min": null,
       "indoor": true,
       "price_band": 1,
       "card": true,
-      "foreign_pay": true,
+      "foreign_pay": null,
       "solo": true,
       "vegetarian": false,
+      "halal": false,
       "allergen_note": {
-        "ko": "양념에 새우젓이 들어가는지 물어보세요.",
-        "en": "Ask whether the seasoning contains salted shrimp.",
-        "zh-Hant": "請詢問調味料是否含有蝦醬。"
+        "ko": "돼지고기·새우젓·다대기 성분을 직원에게 확인하세요.",
+        "en": "Ask staff about pork, salted shrimp and chili paste.",
+        "zh-Hant": "請向店員確認豬肉、蝦醬與辣椒醬成分。"
       },
       "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+        "ko": "매일 11:00~21:00 (미쉐린 페이지 2026)",
+        "en": "Daily 11:00–21:00 (Michelin page, 2026)",
+        "zh-Hant": "每日 11:00～21:00（米其林頁面 2026）"
       },
       "reservation_no_local": false,
       "order_phrase": {
-        "ko": "돼지국밥 한 그릇에 밥은 따로 주세요.",
-        "en": "One pork soup with rice on the side, please.",
-        "zh-Hant": "請給我一份豬肉湯飯，白飯分開放。"
+        "ko": "돼지국밥 한 그릇 주세요. 다대기와 새우젓은 따로 주세요.",
+        "en": "One pork soup, please. Chili paste and salted shrimp on the side.",
+        "zh-Hant": "請給我一碗豬肉湯飯，辣椒醬和蝦醬另外放。"
       },
       "wallet_pay": null
     },
     {
-      "id": "food-b",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 비빔밥집 B",
-        "en": "Sample Bibimbap B",
-        "zh-Hant": "範例拌飯店 B"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/hanwolgwan"
       },
-      "body": {
-        "ko": "제철 나물 비빔밥",
-        "en": "Bibimbap with seasonal greens",
-        "zh-Hant": "時令野菜拌飯"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "food-hanwol",
+      "title": {
+        "ko": "한월관 (곰탕)",
+        "en": "Hanwolgwan (beef bone soup)",
+        "zh-Hant": "韓月館（牛骨湯）"
+      },
+      "body": {
+        "ko": "2026 부산 빕 구르망. 미경산 한우 암소만 써서 맑은 곰탕 16,000원·뽀얀 곰탕 18,000원. 양지·차돌·도가니를 고를 수 있어요. 토요일은 22:00까지.",
+        "en": "2026 Busan Bib Gourmand. Hanwoo beef only: clear gomtang ₩16,000, milky gomtang ₩18,000, with a choice of brisket, thin beef or tendon. Saturdays until 22:00.",
+        "zh-Hant": "2026 釜山必比登。只用韓牛母牛：清湯牛骨湯 16,000 韓元、濃湯牛骨湯 18,000 韓元，可選牛胸肉、牛五花或牛筋。週六營業至 22:00。"
+      },
+      "official_url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/hanwolgwan",
       "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 비빔밥",
+      "address_ko": "부산광역시 수영구 광안로62번길 10 1층",
+      "map_query": "한월관 광안리",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": false,
+      "halal": false,
+      "allergen_note": {
+        "ko": "소고기 육수예요. 대두·밀(간장) 성분을 직원에게 확인하세요.",
+        "en": "Beef broth. Ask staff about soy and wheat (soy sauce).",
+        "zh-Hant": "為牛肉高湯。請向店員確認大豆與小麥（醬油）成分。"
+      },
+      "hours_text": {
+        "ko": "월~일 09:00~21:00 · 토요일 09:00~22:00 (미쉐린 페이지 2026)",
+        "en": "Mon–Sun 09:00–21:00 · Sat 09:00–22:00 (Michelin page, 2026)",
+        "zh-Hant": "週一～日 09:00～21:00・週六 09:00～22:00（米其林頁面 2026）"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "맑은 곰탕 한 그릇 주세요.",
+        "en": "One clear gomtang, please.",
+        "zh-Hant": "請給我一碗清湯牛骨湯。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurants/bib-gourmand"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "food-songheon",
+      "title": {
+        "ko": "송헌집 (숯불 떡갈비)",
+        "en": "Songheonjip (charcoal tteokgalbi)",
+        "zh-Hant": "松軒家（炭烤牛肉餅）"
+      },
+      "body": {
+        "ko": "2026 부산 빕 구르망 신규. 숯불에 구운 두툼한 떡갈비 한상(갈비살 떡갈비 350g 35,000원 / 살치살 320g 35,000원)에 밥·반찬·된장찌개가 함께 나와요. 미쉐린 페이지 기준 카드 결제 가능.",
+        "en": "New 2026 Busan Bib Gourmand. Thick charcoal-grilled beef patties (galbisal 350 g ₩35,000 / salchisal 320 g ₩35,000) served with rice, side dishes and doenjang stew. Cards accepted per the Michelin page.",
+        "zh-Hant": "2026 釜山必比登新入選。炭火烤製的厚實牛肉餅套餐（牛小排 350g 35,000 韓元／翼板 320g 35,000 韓元），附白飯、小菜與大醬湯。依米其林頁面可刷卡。"
+      },
+      "official_url": "https://guide.michelin.com/en/kr/null/null/restaurants?id=songheonjip",
+      "category": "food",
+      "address_ko": "부산광역시 수영구 민락로19번길 18 1·2층",
+      "map_query": "송헌집 민락동",
       "walk_min": null,
       "indoor": true,
       "price_band": 2,
       "card": true,
-      "foreign_pay": true,
-      "solo": true,
-      "vegetarian": "option",
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": false,
+      "halal": false,
       "allergen_note": {
-        "ko": "양념장에 대두나 밀이 들어가는지 물어보세요.",
-        "en": "Ask whether the sauce contains soy or wheat.",
-        "zh-Hant": "請詢問醬料是否含有大豆或小麥。"
+        "ko": "떡갈비 양념에 밀·대두가 들어갈 수 있어요.",
+        "en": "The patty marinade may contain wheat and soy.",
+        "zh-Hant": "牛肉餅醃醬可能含有小麥與大豆。"
       },
       "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+        "ko": "월·화·목~일 11:00~20:00 · 수요일 휴무 (미쉐린 페이지 2026)",
+        "en": "Mon–Tue, Thu–Sun 11:00–20:00 · closed Wednesdays (Michelin page, 2026)",
+        "zh-Hant": "週一、二、四～日 11:00～20:00・週三公休（米其林頁面 2026）"
       },
-      "reservation_no_local": true,
+      "reservation_no_local": null,
       "order_phrase": {
-        "ko": "고기와 달걀을 빼고 만들 수 있나요?",
-        "en": "Could you make this without meat or egg?",
-        "zh-Hant": "可以不放肉和雞蛋嗎？"
+        "ko": "갈비살 떡갈비 두 인분 주세요.",
+        "en": "Two portions of galbisal tteokgalbi, please.",
+        "zh-Hant": "請給我兩份牛小排牛肉餅。"
       },
       "wallet_pay": null
     },
     {
-      "id": "food-c",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 밀면집 C",
-        "en": "Sample Milmyeon C",
-        "zh-Hant": "範例小麥冷麵店 C"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://d2company818.tistory.com/entry/%EA%B4%91%EC%95%88%EB%A6%AC-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-%EC%A1%B0%EA%B0%9C%EA%B5%AC%EC%9D%B4%C2%B7%ED%9A%8C%C2%B7%EB%B0%80%EB%A9%B4%C2%B7%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5-%EA%B0%80%EA%B2%A9%C2%B7%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC"
       },
-      "body": {
-        "ko": "물밀면과 비빔밀면",
-        "en": "Chilled wheat noodles in broth or spicy sauce",
-        "zh-Hant": "湯冷麵與辣拌冷麵"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "food-gwanan-milmyeon",
+      "title": {
+        "ko": "광안밀면",
+        "en": "Gwangalli Milmyeon",
+        "zh-Hant": "廣安小麥冷麵"
+      },
+      "body": {
+        "ko": "2002년부터 광안역 앞에서 운영한 밀면집. 주문 후 바로 뽑는 쑥·메밀 섞은 면. 밀면 10,000원·비빔면 10,000원·찐만두 6,000원. 2호선 광안역 4번 출구 79m.",
+        "en": "Milmyeon shop by Gwangalli Station since 2002, pulling wormwood-and-buckwheat wheat noodles to order. Cold noodle soup ₩10,000, spicy mixed ₩10,000, steamed dumplings ₩6,000. 79 m from Gwangalli Station Exit 4.",
+        "zh-Hant": "2002 年起在廣安站前營業的小麥冷麵店，點餐後現壓艾草與蕎麥麵條。湯冷麵 10,000 韓元、拌冷麵 10,000 韓元、蒸餃 6,000 韓元。2 號線廣安站 4 號出口 79 公尺。"
+      },
+      "official_url": "https://d2company818.tistory.com/entry/%EA%B4%91%EC%95%88%EB%A6%AC-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-%EC%A1%B0%EA%B0%9C%EA%B5%AC%EC%9D%B4%C2%B7%ED%9A%8C%C2%B7%EB%B0%80%EB%A9%B4%C2%B7%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5-%EA%B0%80%EA%B2%A9%C2%B7%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC",
       "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 밀면",
+      "address_ko": "부산광역시 수영구 수영로 587 1층",
+      "map_query": "광안밀면 광안역",
       "walk_min": null,
       "indoor": true,
       "price_band": 1,
-      "card": false,
-      "foreign_pay": false,
-      "solo": true,
-      "vegetarian": false,
-      "allergen_note": null,
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "halal": null,
+      "allergen_note": {
+        "ko": "면과 육수에 밀·메밀·돼지고기(육수)가 들어갈 수 있어요.",
+        "en": "Noodles and broth may contain wheat, buckwheat and pork broth.",
+        "zh-Hant": "麵條與高湯可能含小麥、蕎麥與豬肉高湯。"
       },
-      "reservation_no_local": false,
+      "hours_text": {
+        "ko": "매일 11:00~19:00 (네이버 플레이스 2026-12-18)",
+        "en": "Daily 11:00–19:00 (Naver Place, 18 Dec 2026)",
+        "zh-Hant": "每日 11:00～19:00（Naver Place 2026-12-18）"
+      },
+      "reservation_no_local": null,
       "order_phrase": {
         "ko": "물밀면 한 그릇에 양념은 따로 주세요.",
         "en": "One cold noodle soup with the spicy sauce on the side, please.",
@@ -1032,1433 +1639,1534 @@
       "wallet_pay": null
     },
     {
-      "id": "food-d",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 채식 식당 D",
-        "en": "Sample Vegan Kitchen D",
-        "zh-Hant": "範例純素餐廳 D"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://d2company818.tistory.com/entry/%EA%B4%91%EC%95%88%EB%A6%AC-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-%EC%A1%B0%EA%B0%9C%EA%B5%AC%EC%9D%B4%C2%B7%ED%9A%8C%C2%B7%EB%B0%80%EB%A9%B4%C2%B7%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5-%EA%B0%80%EA%B2%A9%C2%B7%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC"
       },
-      "body": {
-        "ko": "구운 채소와 두부 정식",
-        "en": "Roasted vegetables and tofu set",
-        "zh-Hant": "烤蔬菜與豆腐套餐"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
-      "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 채식 식당",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": 3,
-      "card": true,
-      "foreign_pay": true,
-      "solo": true,
-      "vegetarian": "vegan",
-      "allergen_note": {
-        "ko": "두부와 소스의 콩 성분을 확인하세요.",
-        "en": "Ask about soy in the tofu and sauce.",
-        "zh-Hant": "請確認豆腐和醬汁中的大豆成分。"
-      },
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      },
-      "reservation_no_local": true,
-      "order_phrase": {
-        "ko": "오늘 채식 정식에는 어떤 반찬이 나오나요?",
-        "en": "What side dishes come with the vegan set today?",
-        "zh-Hant": "今天的純素套餐有哪些小菜？"
-      },
-      "wallet_pay": null
-    },
-    {
-      "id": "food-e",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
+      "id": "food-subyeon",
       "title": {
-        "ko": "샘플 횟집 E",
-        "en": "Sample Sashimi E",
-        "zh-Hant": "範例生魚片店 E"
+        "ko": "수변최고돼지국밥 민락본점",
+        "en": "Subyeon Choego Pork Soup (Millak main)",
+        "zh-Hant": "水邊最高豬肉湯飯 民樂本店"
       },
       "body": {
-        "ko": "모둠회와 매운탕",
-        "en": "Assorted sashimi and spicy fish stew",
-        "zh-Hant": "綜合生魚片與辣魚湯"
+        "ko": "블루리본 서베이 전국 2026·24시간 연중무휴. 항정살만 넣은 항정국밥 13,000원·고기국밥 11,000원. 드론쇼가 끝난 뒤나 새벽에도 열어요.",
+        "en": "Blue Ribbon Survey 2026 · open 24 hours every day. Jowl-only gukbap ₩13,000, meat gukbap ₩11,000. Good after the drone show or at dawn.",
+        "zh-Hant": "藍絲帶調查 2026・24 小時全年無休。只放豬頰肉的豬頰肉湯飯 13,000 韓元、豬肉湯飯 11,000 韓元。無人機秀結束後或凌晨都能吃。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://d2company818.tistory.com/entry/%EA%B4%91%EC%95%88%EB%A6%AC-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-%EC%A1%B0%EA%B0%9C%EA%B5%AC%EC%9D%B4%C2%B7%ED%9A%8C%C2%B7%EB%B0%80%EB%A9%B4%C2%B7%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5-%EA%B0%80%EA%B2%A9%C2%B7%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC",
       "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 횟집",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": 3,
-      "card": true,
-      "foreign_pay": true,
-      "solo": false,
-      "vegetarian": false,
-      "allergen_note": {
-        "ko": "곁들이는 해산물의 종류를 확인하세요.",
-        "en": "Ask which seafood comes with the platter.",
-        "zh-Hant": "請確認附餐包含哪些海鮮。"
-      },
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      },
-      "reservation_no_local": true,
-      "order_phrase": {
-        "ko": "모둠회는 몇 명부터 주문할 수 있나요?",
-        "en": "What is the minimum party size for the sashimi platter?",
-        "zh-Hant": "綜合生魚片最少要幾個人才能點？"
-      },
-      "wallet_pay": null
-    },
-    {
-      "id": "food-f",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 김밥집 F",
-        "en": "Sample Gimbap F",
-        "zh-Hant": "範例紫菜飯捲店 F"
-      },
-      "body": {
-        "ko": "채소 김밥",
-        "en": "Vegetable rice rolls",
-        "zh-Hant": "蔬菜紫菜飯捲"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 김밥",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": 1,
-      "card": true,
-      "foreign_pay": false,
-      "solo": true,
-      "vegetarian": "option",
-      "allergen_note": null,
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      },
-      "reservation_no_local": false,
-      "order_phrase": {
-        "ko": "채소 김밥 한 줄 포장해 주세요.",
-        "en": "One vegetable rice roll to go, please.",
-        "zh-Hant": "請給我一條蔬菜紫菜飯捲，外帶。"
-      },
-      "wallet_pay": null
-    },
-    {
-      "id": "food-g",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 파전집 G",
-        "en": "Sample Pancake House G",
-        "zh-Hant": "範例韓式煎餅店 G"
-      },
-      "body": {
-        "ko": "파전과 감자전",
-        "en": "Scallion and potato pancakes",
-        "zh-Hant": "蔥煎餅與馬鈴薯煎餅"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 파전",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": 2,
-      "card": false,
-      "foreign_pay": false,
-      "solo": false,
-      "vegetarian": "option",
-      "allergen_note": {
-        "ko": "반죽에 달걀이나 밀이 들어가는지 물어보세요.",
-        "en": "Ask about egg and wheat in the batter.",
-        "zh-Hant": "請詢問麵糊裡是否含有雞蛋或小麥。"
-      },
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      },
-      "reservation_no_local": false,
-      "order_phrase": {
-        "ko": "해물 없이 파전만 주문할 수 있나요?",
-        "en": "Can I order the scallion pancake without seafood?",
-        "zh-Hant": "蔥煎餅可以不加海鮮嗎？"
-      },
-      "wallet_pay": null
-    },
-    {
-      "id": "food-h",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 생선구이집 H",
-        "en": "Sample Grilled Fish H",
-        "zh-Hant": "範例烤魚店 H"
-      },
-      "body": {
-        "ko": "고등어구이 정식",
-        "en": "Grilled mackerel set",
-        "zh-Hant": "烤鯖魚套餐"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 생선구이",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": 2,
-      "card": true,
-      "foreign_pay": true,
-      "solo": null,
-      "vegetarian": false,
-      "allergen_note": null,
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      },
-      "reservation_no_local": null,
-      "order_phrase": {
-        "ko": "고등어구이 정식은 혼자서도 주문할 수 있나요?",
-        "en": "Can I order the grilled mackerel set for one?",
-        "zh-Hant": "一個人可以點烤鯖魚套餐嗎？"
-      },
-      "wallet_pay": null
-    },
-    {
-      "id": "food-i",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 빵집 I",
-        "en": "Sample Bakery I",
-        "zh-Hant": "範例麵包店 I"
-      },
-      "body": {
-        "ko": "쌀빵과 통밀빵",
-        "en": "Rice bread and whole wheat bread",
-        "zh-Hant": "米麵包與全麥麵包"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 빵집",
+      "address_ko": "부산광역시 수영구 광안해변로370번길 9-32",
+      "map_query": "수변최고돼지국밥 민락본점",
       "walk_min": null,
       "indoor": true,
       "price_band": 1,
       "card": null,
       "foreign_pay": null,
-      "solo": true,
-      "vegetarian": "option",
+      "solo": null,
+      "vegetarian": false,
+      "halal": false,
       "allergen_note": {
-        "ko": "쌀빵에도 밀가루를 섞는지 확인하세요.",
-        "en": "Ask if the rice bread also contains wheat flour.",
-        "zh-Hant": "請確認米麵包是否也加了小麥粉。"
+        "ko": "다진 양념이 미리 들어가 매콤해요. 빼고 싶으면 주문 시 말하세요.",
+        "en": "Minced seasoning is mixed in (mildly spicy). Ask for it without if you prefer.",
+        "zh-Hant": "已預先加入剁碎調味，略帶辣味。若要不加請於點餐時告知。"
       },
       "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+        "ko": "24시간 · 연중무휴 (네이버 플레이스 2026-12-18)",
+        "en": "24 hours · every day (Naver Place, 18 Dec 2026)",
+        "zh-Hant": "24 小時・全年無休（Naver Place 2026-12-18）"
       },
-      "reservation_no_local": false,
+      "reservation_no_local": null,
       "order_phrase": {
-        "ko": "이 빵에 우유가 들어가나요?",
-        "en": "Does this bread contain milk?",
-        "zh-Hant": "這款麵包有加牛奶嗎？"
+        "ko": "고기국밥 한 그릇 주세요. 양념은 빼고요.",
+        "en": "One meat gukbap, please — without the spicy seasoning.",
+        "zh-Hant": "請給我一碗豬肉湯飯，不要加辣醬。"
       },
       "wallet_pay": null
     },
     {
-      "id": "food-j",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 두부집 J",
-        "en": "Sample Tofu House J",
-        "zh-Hant": "範例豆腐店 J"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://d2company818.tistory.com/entry/%EA%B4%91%EC%95%88%EB%A6%AC-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-%EC%A1%B0%EA%B0%9C%EA%B5%AC%EC%9D%B4%C2%B7%ED%9A%8C%C2%B7%EB%B0%80%EB%A9%B4%C2%B7%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5-%EA%B0%80%EA%B2%A9%C2%B7%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC"
       },
-      "body": {
-        "ko": "순두부찌개",
-        "en": "Soft tofu stew",
-        "zh-Hant": "嫩豆腐鍋"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
-      "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 두부",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": 2,
-      "card": true,
-      "foreign_pay": null,
-      "solo": true,
-      "vegetarian": null,
-      "allergen_note": {
-        "ko": "찌개에 조개류가 들어가는지 물어보세요.",
-        "en": "Ask whether the stew contains shellfish.",
-        "zh-Hant": "請詢問鍋裡是否有貝類。"
-      },
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      },
-      "reservation_no_local": false,
-      "order_phrase": {
-        "ko": "순두부찌개에 어떤 육수를 쓰시나요?",
-        "en": "What broth do you use for the soft tofu stew?",
-        "zh-Hant": "嫩豆腐鍋用的是哪一種高湯？"
-      },
-      "wallet_pay": null
-    },
-    {
-      "id": "food-k",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
+      "id": "food-cheongchoon",
       "title": {
-        "ko": "샘플 구이집 K",
-        "en": "Sample Barbecue K",
-        "zh-Hant": "範例烤肉店 K"
+        "ko": "청춘조개 광안리본점",
+        "en": "Cheongchun Jogae Gwangalli (grilled clams)",
+        "zh-Hant": "青春貝 廣安里本店（烤貝）"
       },
       "body": {
-        "ko": "숯불 돼지갈비",
-        "en": "Charcoal-grilled pork ribs",
-        "zh-Hant": "炭烤豬排骨"
+        "ko": "해변 남쪽 4층 조개구이·조개찜 전문점. 청춘조개한상 35,500원·가리비타워 37,000원·굴찜 45,000원. 2호선 금련산역 3번 출구 387m.",
+        "en": "Grilled and steamed shellfish on the 4th floor south of the beach. Cheongchun clam table ₩35,500, scallop tower ₩37,000, steamed oysters ₩45,000. 387 m from Geumnyeonsan Station Exit 3.",
+        "zh-Hant": "位於海灘南側 4 樓的烤貝・蒸貝專門店。青春貝套餐 35,500 韓元、扇貝塔 37,000 韓元、蒸牡蠣 45,000 韓元。2 號線金蓮山站 3 號出口 387 公尺。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://d2company818.tistory.com/entry/%EA%B4%91%EC%95%88%EB%A6%AC-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-%EC%A1%B0%EA%B0%9C%EA%B5%AC%EC%9D%B4%C2%B7%ED%9A%8C%C2%B7%EB%B0%80%EB%A9%B4%C2%B7%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5-%EA%B0%80%EA%B2%A9%C2%B7%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC",
       "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 고깃집",
+      "address_ko": "부산광역시 수영구 남천바다로 38-1 4층",
+      "map_query": "청춘조개 광안리본점",
       "walk_min": null,
       "indoor": true,
       "price_band": 3,
-      "card": true,
-      "foreign_pay": false,
-      "solo": false,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
       "vegetarian": false,
-      "allergen_note": null,
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      },
-      "reservation_no_local": false,
-      "order_phrase": {
-        "ko": "양념하지 않은 고기도 있나요?",
-        "en": "Do you also have unmarinated meat?",
-        "zh-Hant": "有沒有未醃製的肉？"
-      },
-      "wallet_pay": null
-    },
-    {
-      "id": "food-l",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 샐러드집 L",
-        "en": "Sample Salad Bar L",
-        "zh-Hant": "範例沙拉店 L"
-      },
-      "body": {
-        "ko": "곡물과 버섯 샐러드",
-        "en": "Grain and mushroom salad",
-        "zh-Hant": "穀物蘑菇沙拉"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 샐러드",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": 2,
-      "card": false,
-      "foreign_pay": false,
-      "solo": true,
-      "vegetarian": "vegan",
+      "halal": null,
       "allergen_note": {
-        "ko": "드레싱과 토핑에 견과류가 있는지 물어보세요.",
-        "en": "Ask about nuts in the dressing and toppings.",
-        "zh-Hant": "請詢問沙拉醬和配料是否含有堅果。"
+        "ko": "조개류·갑각류 알레르기에 주의하세요.",
+        "en": "Shellfish and crustacean allergies: take care.",
+        "zh-Hant": "請注意貝類與甲殼類過敏。"
       },
       "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+        "ko": "월~수 11:30~익일 01:00 · 금 11:30~03:00 · 토 11:00~03:00 · 일 11:00~24:00 (네이버 플레이스 2026-12-18)",
+        "en": "Mon–Wed 11:30–01:00 · Fri 11:30–03:00 · Sat 11:00–03:00 · Sun 11:00–24:00 (Naver Place, 18 Dec 2026)",
+        "zh-Hant": "週一～三 11:30～翌日 01:00・週五 11:30～03:00・週六 11:00～03:00・週日 11:00～24:00（Naver Place 2026-12-18）"
       },
-      "reservation_no_local": true,
+      "reservation_no_local": null,
       "order_phrase": {
-        "ko": "드레싱은 따로 담아 주세요.",
-        "en": "Please serve the dressing on the side.",
-        "zh-Hant": "沙拉醬請另外裝。"
+        "ko": "청춘조개한상 두 명 주세요. 치즈는 빼 주세요.",
+        "en": "Cheongchun clam table for two, please — no cheese.",
+        "zh-Hant": "請給我兩人份青春貝套餐，不要加起司。"
       },
       "wallet_pay": null
     },
     {
-      "id": "food-m",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 분식집 M",
-        "en": "Sample Snack Bar M",
-        "zh-Hant": "範例韓式小吃店 M"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://halalmap.org/ko/places/halal-restaurants/south-korea/busan/turkish-kebab-halal-restaurant"
       },
-      "body": {
-        "ko": "떡볶이와 어묵",
-        "en": "Spicy rice cakes and fish cakes",
-        "zh-Hant": "辣炒年糕與魚板"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
-      "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 분식",
-      "walk_min": null,
-      "indoor": true,
-      "price_band": 1,
-      "card": true,
-      "foreign_pay": true,
-      "solo": true,
-      "vegetarian": false,
-      "allergen_note": null,
-      "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
-      },
-      "reservation_no_local": false,
-      "order_phrase": {
-        "ko": "떡볶이 덜 맵게 해 주실 수 있나요?",
-        "en": "Could you make the rice cakes less spicy?",
-        "zh-Hant": "辣炒年糕可以做小辣嗎？"
-      },
-      "wallet_pay": null
-    },
-    {
-      "id": "food-n",
-      "type": "place",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
+      "id": "food-turkish-kebab",
       "title": {
-        "ko": "샘플 만둣집 N",
-        "en": "Sample Dumplings N",
-        "zh-Hant": "範例餃子店 N"
+        "ko": "TURKISH KEBAB (광안리 할랄)",
+        "en": "TURKISH KEBAB (Gwangalli, halal)",
+        "zh-Hant": "TURKISH KEBAB（廣安里，清真）"
       },
       "body": {
-        "ko": "채소 만두와 고기만두",
-        "en": "Vegetable and meat dumplings",
-        "zh-Hant": "蔬菜餃與肉餃"
+        "ko": "광안리 케밥·메제 전문점. 돼지고기 없음·주류 없음(할랄 메뉴, 사용자 제보 기반·2026-12-25 확인). 케밥·메제. 문의 051-758-9195.",
+        "en": "Kebab and mezze in Gwangalli. No pork, no alcohol (halal menu, user-reported; checked 25 Dec 2026). Kebab and mezze. Tel 051-758-9195.",
+        "zh-Hant": "廣安里烤肉串與中東前菜專門店。無豬肉、無酒類（清真菜單，依使用者回報・2026-12-25 確認）。烤肉串與前菜。洽詢 051-758-9195。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://halalmap.org/ko/places/halal-restaurants/south-korea/busan/turkish-kebab-halal-restaurant",
       "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 만두",
+      "address_ko": "부산광역시 수영구 광안로61번길 60",
+      "map_query": "터키케밥 광안리",
       "walk_min": null,
       "indoor": true,
       "price_band": null,
-      "card": true,
-      "foreign_pay": true,
-      "solo": true,
-      "vegetarian": "option",
-      "allergen_note": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "halal": "self",
+      "allergen_note": {
+        "ko": "할랄 여부·재료·기도 공간은 방문 전 직원에게 확인하세요.",
+        "en": "Confirm halal status, ingredients and prayer space with staff before visiting.",
+        "zh-Hant": "前往前請向店員確認清真狀態、食材與祈禱空間。"
+      },
       "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+        "ko": "월 06:00~02:00 · 화 06:00~03:00 · 수 06:00~24:00 · 목~일 24시간 (할랄맵 기준 — 방문 전 확인)",
+        "en": "Mon 06:00–02:00 · Tue 06:00–03:00 · Wed 06:00–24:00 · Thu–Sun 24 hours (HalalMap — confirm before going)",
+        "zh-Hant": "週一 06:00～02:00・週二 06:00～03:00・週三 06:00～24:00・週四～日 24 小時（HalalMap—前往前請確認）"
       },
       "reservation_no_local": null,
       "order_phrase": {
-        "ko": "채소 만두에 고기나 해산물이 들어가나요?",
-        "en": "Do the vegetable dumplings contain meat or seafood?",
-        "zh-Hant": "蔬菜餃裡有肉或海鮮嗎？"
+        "ko": "치킨 케밥 하나 주세요. 할랄인가요?",
+        "en": "One chicken kebab, please. Is it halal?",
+        "zh-Hant": "請給我一份雞肉烤肉串。這是清真的嗎？"
       },
       "wallet_pay": null
     },
     {
-      "id": "food-o",
       "type": "place",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 찻집 O",
-        "en": "Sample Tea House O",
-        "zh-Hant": "範例茶館 O"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://cafesarang.tistory.com/14"
       },
-      "body": {
-        "ko": "전통차와 떡",
-        "en": "Traditional tea and rice cakes",
-        "zh-Hant": "傳統茶與韓式年糕"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "food-casa-busano",
+      "title": {
+        "ko": "까사 부사노 광안점 (오션뷰 카페)",
+        "en": "Casa Busano Gwangalli (ocean-view café)",
+        "zh-Hant": "Casa Busano 廣安店（海景咖啡廳）"
+      },
+      "body": {
+        "ko": "광안리 해변 바로 앞 에스프레소 바. 시그니처 부사노 크렘프레소. 모든 음료 디카페인·비건 변경 가능(공개 후기 기준). 08:30~익일 02:00.",
+        "en": "Espresso bar right on Gwangalli Beach. Signature Busano cremesso. Drinks can be made decaf or vegan (per public reviews). 08:30–02:00 next day.",
+        "zh-Hant": "就在廣安里海灘旁的義式濃縮咖啡吧。招牌 Busano Cremesso。所有飲品可改無咖啡因或純素（依公開評價）。08:30～翌日 02:00。"
+      },
+      "official_url": "https://the15thfloor.tistory.com/628",
       "category": "food",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 찻집",
+      "address_ko": "부산광역시 수영구 광안해변로 179 1층",
+      "map_query": "까사부사노 광안점",
       "walk_min": null,
       "indoor": true,
-      "price_band": 2,
+      "price_band": 1,
       "card": null,
       "foreign_pay": null,
       "solo": null,
-      "vegetarian": null,
+      "vegetarian": "option",
+      "halal": null,
       "allergen_note": {
-        "ko": "떡고물에 땅콩이나 콩가루를 쓰는지 확인하세요.",
-        "en": "Ask whether the rice cake coating contains peanuts or soy flour.",
-        "zh-Hant": "請確認年糕表面的粉是否含有花生或黃豆粉。"
+        "ko": "우유·견과류가 들어간 음료가 있어요. 비건 변경을 요청하세요.",
+        "en": "Some drinks contain milk or nuts. Ask for the vegan option.",
+        "zh-Hant": "部分飲品含牛奶或堅果，請要求純素選項。"
       },
       "hours_text": {
-        "ko": "영업시간은 현장에서 확인하세요.",
-        "en": "Check hours on site.",
-        "zh-Hant": "請到現場確認營業時間。"
+        "ko": "매일 08:30~익일 02:00 (라스트오더 01:00 — 자료마다 03:00까지로 표기되기도 함)",
+        "en": "Daily 08:30–02:00 (last order 01:00; some listings say until 03:00)",
+        "zh-Hant": "每日 08:30～翌日 02:00（最後點餐 01:00；部分資料寫到 03:00）"
       },
       "reservation_no_local": null,
       "order_phrase": {
-        "ko": "단맛을 더하지 않은 차가 있나요?",
-        "en": "Do you have tea with no added sweetener?",
-        "zh-Hant": "有沒有不加糖的茶？"
+        "ko": "부사노 크렘프레소 한 잔 비건으로 부탁해요.",
+        "en": "One Busano cremesso, vegan please.",
+        "zh-Hant": "請給我一杯 Busano Cremesso，改純素。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/arp"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "food-arp",
+      "title": {
+        "ko": "아르프 ARP (비건)",
+        "en": "ARP (vegan)",
+        "zh-Hant": "ARP（純素）"
+      },
+      "body": {
+        "ko": "미쉐린 가이드 부산 2026 빕 구르망·100% 비건. 고사리 파스타가 시그니처. 월~수 11:30~16:00 · 목 휴무 · 금~일 11:30~20:00(브레이크 16:00~17:00). 카드 결제·1인 식사 가능.",
+        "en": "Michelin Guide Busan 2026 Bib Gourmand · 100% vegan. Signature bracken pasta. Mon–Wed 11:30–16:00 · closed Thu · Fri–Sun 11:30–20:00 (break 16:00–17:00). Cards accepted, good for solo dining.",
+        "zh-Hant": "米其林指南釜山 2026 必比登・100% 純素。招牌蕨菜義大利麵。週一～三 11:30～16:00・週四公休・週五～日 11:30～20:00（16:00～17:00 休息）。可刷卡、適合一人用餐。"
+      },
+      "official_url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/arp",
+      "category": "food",
+      "address_ko": "부산광역시 영도구 태종로99번길 35 1층",
+      "map_query": "아르프 영도 비건",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": true,
+      "foreign_pay": null,
+      "solo": true,
+      "vegetarian": "vegan",
+      "halal": null,
+      "allergen_note": {
+        "ko": "견과류·대두(비건 치즈) 성분을 직원에게 확인하세요.",
+        "en": "Ask staff about nuts and soy (vegan cheese).",
+        "zh-Hant": "請向店員確認堅果與大豆（純素起司）成分。"
+      },
+      "hours_text": {
+        "ko": "월~수 11:30~16:00 · 목 휴무 · 금~일 11:30~20:00 (브레이크 16:00~17:00, 라스트오더 19:00 — 미쉐린 페이지 2026)",
+        "en": "Mon–Wed 11:30–16:00 · closed Thu · Fri–Sun 11:30–20:00 (break 16:00–17:00, last order 19:00 — Michelin page, 2026)",
+        "zh-Hant": "週一～三 11:30～16:00・週四公休・週五～日 11:30～20:00（16:00～17:00 休息，最後點餐 19:00—米其林頁面 2026）"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "오늘 비건 메뉴 중 추천하는 것 하나 주세요.",
+        "en": "One of today's vegan dishes, your recommendation please.",
+        "zh-Hant": "請給我一份今天推薦的純素料理。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/moemiljip"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "food-moemil",
+      "title": {
+        "ko": "뫼밀집 (메밀국수)",
+        "en": "Moemiljip (buckwheat noodles)",
+        "zh-Hant": "Meomiljip（蕎麥麵）"
+      },
+      "body": {
+        "ko": "2026 부산 빕 구르망 신규. 국산 100% 메밀을 직접 제면. 들기름메밀국수 17,000원·물메밀국수 16,000원·비빔메밀국수 16,000원·수제만두 4개 11,000원. 미쉐린 페이지 기준 카드 결제 가능.",
+        "en": "New 2026 Busan Bib Gourmand. 100% Korean buckwheat, made in-house. Perilla-oil noodles ₩17,000, cold broth noodles ₩16,000, spicy mixed ₩16,000, 4 handmade dumplings ₩11,000. Cards accepted per the Michelin page.",
+        "zh-Hant": "2026 釜山必比登新入選。100% 韓國蕎麥自製麵條。紫蘇油蕎麥麵 17,000 韓元、冷湯蕎麥麵 16,000 韓元、辣拌蕎麥麵 16,000 韓元、手工餃子 4 顆 11,000 韓元。依米其林頁面可刷卡。"
+      },
+      "official_url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/moemiljip",
+      "category": "food",
+      "address_ko": "부산광역시 해운대구 마린시티3로 23 오렌지 프라자 2층",
+      "map_query": "뫼밀집 해운대 마린시티",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": true,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": null,
+      "halal": null,
+      "allergen_note": {
+        "ko": "육수에 멸치·가쓰오부시 등 어류가 들어갈 수 있어요.",
+        "en": "The broth may contain fish stock (anchovy, bonito).",
+        "zh-Hant": "高湯可能含有魚類（小魚乾、柴魚）。"
+      },
+      "hours_text": {
+        "ko": "월요일 휴무 · 화~일 11:30~15:30 / 17:00~20:30 (미쉐린 페이지 2026)",
+        "en": "Closed Mon · Tue–Sun 11:30–15:30 / 17:00–20:30 (Michelin page, 2026)",
+        "zh-Hant": "週一公休・週二～日 11:30～15:30 / 17:00～20:30（米其林頁面 2026）"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "들기름메밀국수 한 그릇 주세요.",
+        "en": "One perilla-oil buckwheat noodle, please.",
+        "zh-Hant": "請給我一碗紫蘇油蕎麥麵。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/nagahama-mangetsu"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "food-nagahama",
+      "title": {
+        "ko": "나가하마 만게츠 (라멘)",
+        "en": "Nagahama Mangetsu (ramen)",
+        "zh-Hant": "長濱滿月（拉麵）"
+      },
+      "body": {
+        "ko": "2026 부산 빕 구르망. 후쿠오카 나가하마 라멘의 부산 첫 지점. 진한 돈사골 국물 라멘 11,000원·야끼라멘 12,000원. 면 익힘 정도를 고를 수 있어요. 카운터석·카드 결제 가능.",
+        "en": "2026 Busan Bib Gourmand. The first Busan branch of Fukuoka's Nagahama ramen. Rich pork-bone ramen ₩11,000, fried ramen ₩12,000; choose noodle firmness. Counter seats, cards accepted.",
+        "zh-Hant": "2026 釜山必比登。福岡長濱拉麵在釜山的第一家分店。濃郁豚骨拉麵 11,000 韓元、炒拉麵 12,000 韓元，可選麵條硬度。有吧台座、可刷卡。"
+      },
+      "official_url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/nagahama-mangetsu",
+      "category": "food",
+      "address_ko": "부산광역시 해운대구 우동1로 57 대영빌딩 1층",
+      "map_query": "나가하마 만게츠 해운대",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": true,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": false,
+      "halal": false,
+      "allergen_note": {
+        "ko": "돼지 사골(돈코츠) 육수예요. 밀·대두 성분을 확인하세요.",
+        "en": "Pork bone (tonkotsu) broth. Check for wheat and soy.",
+        "zh-Hant": "為豚骨高湯。請確認小麥與大豆成分。"
+      },
+      "hours_text": {
+        "ko": "월~금 11:00~15:30 / 16:30~20:30 · 토~일 11:00~20:30 (미쉐린 페이지 2026)",
+        "en": "Mon–Fri 11:00–15:30 / 16:30–20:30 · Sat–Sun 11:00–20:30 (Michelin page, 2026)",
+        "zh-Hant": "週一～五 11:00～15:30 / 16:30～20:30・週六～日 11:00～20:30（米其林頁面 2026）"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "나가하마 라멘 한 그릇 주세요. 면은 보통으로요.",
+        "en": "One Nagahama ramen, please — regular noodle firmness.",
+        "zh-Hant": "請給我一碗長濱拉麵，麵條普通硬度。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/haemok"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "food-haemok",
+      "title": {
+        "ko": "해목 해운대점 (히츠마부시)",
+        "en": "Haemok Haeundae (hitsumabushi)",
+        "zh-Hant": "海木 海雲臺店（鰻魚三吃）"
+      },
+      "body": {
+        "ko": "2026 부산 빕 구르망. 나고야식 장어덮밥 히츠마부시 39,000원·카이센동 37,000원. 미쉐린 페이지 기준 카드 결제 가능. 평일 11:00~14:50 / 17:00~22:00, 금~일 11:00~22:00.",
+        "en": "2026 Busan Bib Gourmand. Nagoya-style eel rice hitsumabushi ₩39,000, kaisendon ₩37,000. Cards accepted per the Michelin page. Weekdays 11:00–14:50 / 17:00–22:00; Fri–Sun 11:00–22:00.",
+        "zh-Hant": "2026 釜山必比登。名古屋式鰻魚飯三吃 39,000 韓元、海鮮丼 37,000 韓元。依米其林頁面可刷卡。平日 11:00～14:50 / 17:00～22:00，週五～日 11:00～22:00。"
+      },
+      "official_url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/haemok",
+      "category": "food",
+      "address_ko": "부산광역시 해운대구 구남로24번길 8",
+      "map_query": "해목 해운대점",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 2,
+      "card": true,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": false,
+      "halal": false,
+      "allergen_note": {
+        "ko": "장어·해산물·밀(간장) 성분을 직원에게 확인하세요.",
+        "en": "Ask staff about eel, seafood and wheat (soy sauce).",
+        "zh-Hant": "請向店員確認鰻魚、海鮮與小麥（醬油）成分。"
+      },
+      "hours_text": {
+        "ko": "월~목 11:00~14:50 / 17:00~22:00 · 금~일 11:00~22:00 (미쉐린 페이지 2026)",
+        "en": "Mon–Thu 11:00–14:50 / 17:00–22:00 · Fri–Sun 11:00–22:00 (Michelin page, 2026)",
+        "zh-Hant": "週一～四 11:00～14:50 / 17:00～22:00・週五～日 11:00～22:00（米其林頁面 2026）"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "히츠마부시 한 상 주세요.",
+        "en": "One hitsumabushi set, please.",
+        "zh-Hant": "請給我一份鰻魚三吃套餐。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/buda-myeonoak"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "food-budamyeonok",
+      "title": {
+        "ko": "부다면옥 (평양냉면)",
+        "en": "Budamyeonok (Pyongyang naengmyeon)",
+        "zh-Hant": "富達麵屋（平壤冷麵）"
+      },
+      "body": {
+        "ko": "2026 부산 빕 구르망. 순메밀냉면 12,000원·맛보기 한우수육 20,000원. 카드 결제 가능. 미쉐린 페이지에는 토·일 11:00~20:00만 표기(평일 휴무)되어 있어 공개 자료(월요일 휴무·매일)와 다릅니다 — 방문 전 전화 확인.",
+        "en": "2026 Busan Bib Gourmand. Pure buckwheat cold noodles ₩12,000, Hanwoo beef tasting plate ₩20,000. Cards accepted. The Michelin page lists only Sat–Sun 11:00–20:00 (weekdays closed), which differs from other listings (closed Mon, daily) — call ahead.",
+        "zh-Hant": "2026 釜山必比登。純蕎麥冷麵 12,000 韓元、韓牛白切肉嚐鮮盤 20,000 韓元。可刷卡。米其林頁面僅標示週六、日 11:00～20:00（平日公休），與其他公開資料（週一公休・每日）不同—前往前請先電話確認。"
+      },
+      "official_url": "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/buda-myeonoak",
+      "category": "food",
+      "address_ko": "부산광역시 해운대구 중동1로 36 2층",
+      "map_query": "부다면옥 해운대",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": true,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": false,
+      "halal": false,
+      "allergen_note": {
+        "ko": "냉면 육수와 수육은 소고기 기반이에요.",
+        "en": "The broth and boiled beef are beef-based.",
+        "zh-Hant": "冷麵高湯與白切肉以牛肉為主。"
+      },
+      "hours_text": {
+        "ko": "토·일 11:00~20:00 (미쉐린 페이지 2026) · 다른 자료는 월요일 휴무·매일 11:00~20:00 — 방문 전 확인",
+        "en": "Sat–Sun 11:00–20:00 (Michelin page, 2026) · other listings say closed Mon, daily 11:00–20:00 — confirm before going",
+        "zh-Hant": "週六、日 11:00～20:00（米其林頁面 2026）・其他資料為週一公休、每日 11:00～20:00—前往前請確認"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "순메밀냉면 한 그릇과 맛보기 수육 주세요.",
+        "en": "One pure buckwheat naengmyeon and a tasting plate of beef, please.",
+        "zh-Hant": "請給我一碗純蕎麥冷麵和一份嚐鮮白切肉。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://asiaseat.com/food/seomyeon/"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "food-pohang-gukbap",
+      "title": {
+        "ko": "포항돼지국밥 서면시장점",
+        "en": "Pohang Pork Soup (Seomyeon Market)",
+        "zh-Hant": "浦項豬肉湯飯 西面市場店"
+      },
+      "body": {
+        "ko": "24시간 연중무휴·블루리본 2026·비짓부산 소개. 돼지국밥·순대국밥·모듬국밥 10,000원·삼겹국밥 11,000원. 2호선 서면역 1번 출구 도보 3분.",
+        "en": "Open 24 hours · Blue Ribbon 2026 · listed by Visit Busan. Pork, sundae and mixed gukbap ₩10,000, pork belly gukbap ₩11,000. 3 min from Seomyeon Station (Line 2) Exit 1.",
+        "zh-Hant": "24 小時全年無休・藍絲帶 2026・Visit Busan 介紹。豬肉湯飯、米腸湯飯、綜合湯飯 10,000 韓元，五花肉湯飯 11,000 韓元。2 號線西面站 1 號出口步行 3 分鐘。"
+      },
+      "official_url": "https://asiaseat.com/food/seomyeon/",
+      "category": "food",
+      "address_ko": "부산광역시 부산진구 서면로68번길 27",
+      "map_query": "포항돼지국밥 서면시장",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": 1,
+      "card": null,
+      "foreign_pay": null,
+      "solo": null,
+      "vegetarian": false,
+      "halal": false,
+      "allergen_note": {
+        "ko": "돼지고기·순대(돼지 내장) 성분이 있어요.",
+        "en": "Contains pork and sundae (pork offal).",
+        "zh-Hant": "含豬肉與米腸（豬內臟）。"
+      },
+      "hours_text": {
+        "ko": "24시간 (카카오맵에는 03:30~05:30 쉬는 시간 표기 — 새벽 방문 시 확인)",
+        "en": "24 hours (Kakao Map lists a 03:30–05:30 break — check if visiting at dawn)",
+        "zh-Hant": "24 小時（Kakao Map 標示 03:30～05:30 休息—凌晨前往請確認）"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "돼지국밥 한 그릇 주세요.",
+        "en": "One pork gukbap, please.",
+        "zh-Hant": "請給我一碗豬肉湯飯。"
+      },
+      "wallet_pay": null
+    },
+    {
+      "type": "place",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://nowyeogi.com/posts/nampo-food-2026-10/"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "food-busan-jokbal",
+      "title": {
+        "ko": "부산족발 (부평동 족발골목)",
+        "en": "Busan Jokbal (Bupyeong jokbal alley)",
+        "zh-Hant": "釜山豬腳（富平洞豬腳街）"
+      },
+      "body": {
+        "ko": "부평동 족발골목. 족발·냉채족발·장육을 1인분부터 주문 가능. 10:00~24:00 연중무휴. 포장 가능. 냉채족발이 인기 메뉴. 가격은 매장 확인(한국관광공사 자료).",
+        "en": "In Bupyeong-dong's jokbal alley. Braised pork trotters, chilled spicy jokbal and jangyuk from one serving. 10:00–24:00 daily, takeaway available. Chilled jokbal is the popular dish. Prices at the shop (KTO data).",
+        "zh-Hant": "位於富平洞豬腳街。豬腳、涼拌豬腳、醬肉可從 1 人份起點。10:00～24:00 全年無休，可外帶。涼拌豬腳是人氣菜色。價格請見店內（韓國觀光公社資料）。"
+      },
+      "official_url": "https://nowyeogi.com/posts/nampo-food-2026-10/",
+      "category": "food",
+      "address_ko": "부산광역시 중구 광복로 13-1",
+      "map_query": "부산족발 남포동",
+      "walk_min": null,
+      "indoor": true,
+      "price_band": null,
+      "card": null,
+      "foreign_pay": null,
+      "solo": true,
+      "vegetarian": false,
+      "halal": false,
+      "allergen_note": {
+        "ko": "돼지고기·대두(간장)·밀 성분을 확인하세요.",
+        "en": "Check for pork, soy (soy sauce) and wheat.",
+        "zh-Hant": "請確認豬肉、大豆（醬油）與小麥成分。"
+      },
+      "hours_text": {
+        "ko": "10:00~24:00 · 연중무휴 (한국관광공사 자료)",
+        "en": "10:00–24:00 · open daily (KTO data)",
+        "zh-Hant": "10:00～24:00・全年無休（韓國觀光公社資料）"
+      },
+      "reservation_no_local": null,
+      "order_phrase": {
+        "ko": "냉채족발 한 인분 주세요.",
+        "en": "One portion of chilled jokbal, please.",
+        "zh-Hant": "請給我一份涼拌豬腳。"
       },
       "wallet_pay": null
     }
   ],
   "convenience": [
     {
-      "id": "svc-luggage-a",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 역 보관함 A",
-        "en": "Sample Station Lockers A",
-        "zh-Hant": "範例車站置物櫃 A"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://www.icn-info.co.kr/station/busan/luggage"
       },
-      "body": {
-        "ko": "큰 캐리어가 들어가는지 확인하세요.",
-        "en": "Check whether a large suitcase fits.",
-        "zh-Hant": "請確認能否放入大型行李箱。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-korail-busan",
+      "title": {
+        "ko": "KTX 부산역 물품보관함 (코레일)",
+        "en": "KTX Busan Station coin lockers (Korail)",
+        "zh-Hant": "KTX 釜山站置物櫃（KORAIL）"
+      },
+      "body": {
+        "ko": "1층 5번 출구 부근(에스컬레이터 옆)과 2층 5·6번 타는 곳 방향(특대형 많음). 1층은 소·중·대·특대형, 2층은 소·대·특대형. 기본 2시간 소형 1,000원·중형 1,500원·대형 2,000원·특대형 3,000원.",
+        "en": "1F near Exit 5 (by the escalator) and 2F toward platform 5–6 (more XL lockers). 1F has S/M/L/XL, 2F S/L/XL. First 2 hours: S ₩1,000, M ₩1,500, L ₩2,000, XL ₩3,000.",
+        "zh-Hant": "1 樓 5 號出口附近（手扶梯旁）與 2 樓 5、6 號月台方向（特大櫃較多）。1 樓有小・中・大・特大，2 樓有小・大・特大。基本 2 小時：小 1,000、中 1,500、大 2,000、特大 3,000 韓元。"
+      },
+      "official_url": "https://www.icn-info.co.kr/station/busan/luggage",
       "category": "luggage",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 역 물품보관함",
+      "address_ko": "부산광역시 동구 중앙대로 206 (부산역 1·2층)",
+      "map_query": "부산역 물품보관함",
       "fee_text": {
-        "ko": "크기별 요금 문의",
-        "en": "Check fees by size",
-        "zh-Hant": "請洽詢各尺寸費用"
+        "ko": "기본 2시간: 소형 1,000 · 중형 1,500 · 대형 2,000 · 특대형 3,000원 (이후 1시간마다 200/300/400/500원)",
+        "en": "First 2 h: S ₩1,000 · M ₩1,500 · L ₩2,000 · XL ₩3,000 (then ₩200/300/400/500 per hour)",
+        "zh-Hant": "基本 2 小時：小 1,000・中 1,500・大 2,000・特大 3,000 韓元（之後每小時 200/300/400/500 韓元）"
       },
       "hours_text": {
-        "ko": "마지막 수령 시각 확인",
-        "en": "Ask about the last pickup time",
-        "zh-Hant": "請確認最晚取件時間"
+        "ko": "역 운영시간 05:00~24:00 (야간 출입 제한 시 짐을 꺼낼 수 없어요)",
+        "en": "Station hours 05:00–24:00 (cannot retrieve bags when the station is closed)",
+        "zh-Hant": "車站營業時間 05:00～24:00（夜間閉站時無法取件）"
       }
     },
     {
-      "id": "svc-luggage-b",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 짐 보관소 B",
-        "en": "Sample Luggage Storage B",
-        "zh-Hant": "範例行李寄存處 B"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://www.icn-info.co.kr/station/busan/luggage"
       },
-      "body": {
-        "ko": "보관증이 필요한지 물어보세요.",
-        "en": "Ask if you need a claim ticket.",
-        "zh-Hant": "請詢問是否需要取件憑證。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-jimcarry-busan",
+      "title": {
+        "ko": "짐캐리 부산역점 (직원 보관)",
+        "en": "Jimcarry Busan Station (staffed storage)",
+        "zh-Hant": "Jimcarry 釜山站（專人寄存）"
+      },
+      "body": {
+        "ko": "부산역 1층 5번 출구 안쪽, KTX특송 왼쪽. 직원이 맡아 주는 짐 보관·배송. 캐리어 1일: S(55cm까지) 5,000원·M(56~70cm) 8,000원·L(71cm~) 10,000원. 가방은 3,000/5,000/8,000원.",
+        "en": "Inside 1F near Exit 5, left of KTX parcel service. Staffed storage and delivery. Per day: suitcase S (to 55 cm) ₩5,000, M (56–70 cm) ₩8,000, L (71 cm+) ₩10,000; bags ₩3,000/5,000/8,000.",
+        "zh-Hant": "釜山站 1 樓 5 號出口內側，KTX 特送左側。專人寄存與配送。行李箱每日：S（55cm 以下）5,000 韓元、M（56～70cm）8,000 韓元、L（71cm 以上）10,000 韓元；背包 3,000/5,000/8,000 韓元。"
+      },
+      "official_url": "https://www.icn-info.co.kr/station/busan/luggage",
       "category": "luggage",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 짐 보관",
+      "address_ko": "부산광역시 동구 중앙대로 206 부산역 1층 5번 출구 안쪽",
+      "map_query": "짐캐리 부산역점",
       "fee_text": {
-        "ko": "크기별 요금 문의",
-        "en": "Check fees by size",
-        "zh-Hant": "請洽詢各尺寸費用"
+        "ko": "캐리어 1일 S 5,000 · M 8,000 · L 10,000원 (가방 S 3,000 · M 5,000 · L 8,000원)",
+        "en": "Suitcase per day: S ₩5,000 · M ₩8,000 · L ₩10,000 (bag S ₩3,000 · M ₩5,000 · L ₩8,000)",
+        "zh-Hant": "行李箱每日：S 5,000・M 8,000・L 10,000 韓元（背包 S 3,000・M 5,000・L 8,000 韓元）"
       },
       "hours_text": {
-        "ko": "마지막 수령 시각 확인",
-        "en": "Ask about the last pickup time",
-        "zh-Hant": "請確認最晚取件時間"
+        "ko": "매일 09:00~22:00 (22:00 전에 찾아야 해요)",
+        "en": "Daily 09:00–22:00 (collect before 22:00)",
+        "zh-Hant": "每日 09:00～22:00（須於 22:00 前取件）"
       }
     },
     {
-      "id": "svc-luggage-c",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 무인 보관함 C",
-        "en": "Sample Self-service Lockers C",
-        "zh-Hant": "範例自助置物櫃 C"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www2.humetro.busan.kr/homepage/default/facilities/list02.do?gubun=4&menu_no=1001010804"
       },
-      "body": {
-        "ko": "결제 전에 잠금 해제 방법을 확인하세요.",
-        "en": "Check how to open the locker before paying.",
-        "zh-Hant": "付款前請確認開鎖方式。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-locker-gwangan",
+      "title": {
+        "ko": "광안역 물품보관함 (2호선)",
+        "en": "Gwangalli Station coin lockers (Line 2)",
+        "zh-Hant": "廣安站置物櫃（2 號線）"
+      },
+      "body": {
+        "ko": "2호선 광안역 지하 1층 5번 출입구 방향. 80칸(소형 50·대형 20·특대형 10). 기본 3시간 소형 2,500원(주말 2,700)·대형 4,500원(주말 4,950)·특대형 6,000원(주말 6,600).",
+        "en": "B1 toward Exit 5. 80 lockers (S 50, L 20, XL 10). First 3 hours: S ₩2,500 (weekend ₩2,700), L ₩4,500 (₩4,950), XL ₩6,000 (₩6,600).",
+        "zh-Hant": "2 號線廣安站地下 1 樓 5 號出口方向。共 80 格（小 50・大 20・特大 10）。基本 3 小時：小 2,500 韓元（週末 2,700）、大 4,500 韓元（週末 4,950）、特大 6,000 韓元（週末 6,600）。"
+      },
+      "official_url": "https://www2.humetro.busan.kr/homepage/default/facilities/list02.do?gubun=4&menu_no=1001010804",
       "category": "luggage",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 무인보관함",
+      "address_ko": "부산광역시 수영구 수영로 지하 576 (광안역 5번 출구 방향 B1)",
+      "map_query": "광안역 물품보관함",
       "fee_text": {
-        "ko": "크기별 요금 문의",
-        "en": "Check fees by size",
-        "zh-Hant": "請洽詢各尺寸費用"
+        "ko": "3시간 기본: 소형 2,500 · 대형 4,500 · 특대형 6,000원 (주말 2,700 · 4,950 · 6,600원)",
+        "en": "First 3 h: S ₩2,500 · L ₩4,500 · XL ₩6,000 (weekend ₩2,700 · ₩4,950 · ₩6,600)",
+        "zh-Hant": "基本 3 小時：小 2,500・大 4,500・特大 6,000 韓元（週末 2,700・4,950・6,600 韓元）"
       },
       "hours_text": {
-        "ko": "마지막 수령 시각 확인",
-        "en": "Ask about the last pickup time",
-        "zh-Hant": "請確認最晚取件時間"
+        "ko": "역 운영시간 내 이용 (막차 후 출입 제한 — 현장 안내 확인)",
+        "en": "Station hours only (closed after last train — check on site)",
+        "zh-Hant": "僅於車站營業時間內使用（末班車後禁止出入—請看現場公告）"
       }
     },
     {
-      "id": "svc-luggage-d",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 캐리어 보관소 D",
-        "en": "Sample Suitcase Storage D",
-        "zh-Hant": "範例行李箱寄存處 D"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www2.humetro.busan.kr/homepage/default/facilities/list02.do?gubun=4&menu_no=1001010804"
       },
-      "body": {
-        "ko": "이튿날 찾아갈 수 있는지 물어보세요.",
-        "en": "Ask if you can collect bags the next day.",
-        "zh-Hant": "請詢問隔天能否取件。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-locker-haeundae",
+      "title": {
+        "ko": "해운대역 물품보관함 (2호선)",
+        "en": "Haeundae Station coin lockers (Line 2)",
+        "zh-Hant": "海雲臺站置物櫃（2 號線）"
+      },
+      "body": {
+        "ko": "2호선 해운대역 지하 1층 7번 출입구 방향. 154칸(소형 85·대형 40·특대형 29). 2호선 요금 기준 기본 3시간 소형 2,500원·대형 4,500원·특대형 6,000원 (주말 소폭 인상).",
+        "en": "B1 toward Exit 7. 154 lockers (S 85, L 40, XL 29). Line 2 rate, first 3 hours: S ₩2,500, L ₩4,500, XL ₩6,000 (slightly higher at weekends).",
+        "zh-Hant": "2 號線海雲臺站地下 1 樓 7 號出口方向。共 154 格（小 85・大 40・特大 29）。2 號線費率基本 3 小時：小 2,500 韓元、大 4,500 韓元、特大 6,000 韓元（週末略高）。"
+      },
+      "official_url": "https://www2.humetro.busan.kr/homepage/default/facilities/list02.do?gubun=4&menu_no=1001010804",
       "category": "luggage",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 캐리어 보관",
+      "address_ko": "부산광역시 해운대구 해운대로 지하 626 (해운대역 7번 출구 방향 B1)",
+      "map_query": "해운대역 물품보관함",
       "fee_text": {
-        "ko": "크기별 요금 문의",
-        "en": "Check fees by size",
-        "zh-Hant": "請洽詢各尺寸費用"
+        "ko": "3시간 기본: 소형 2,500 · 대형 4,500 · 특대형 6,000원 (2호선 요금표)",
+        "en": "First 3 h: S ₩2,500 · L ₩4,500 · XL ₩6,000 (Line 2 tariff)",
+        "zh-Hant": "基本 3 小時：小 2,500・大 4,500・特大 6,000 韓元（2 號線費率）"
       },
       "hours_text": {
-        "ko": "마지막 수령 시각 확인",
-        "en": "Ask about the last pickup time",
-        "zh-Hant": "請確認最晚取件時間"
+        "ko": "역 운영시간 내 이용 (막차 후 출입 제한 — 현장 안내 확인)",
+        "en": "Station hours only (closed after last train — check on site)",
+        "zh-Hant": "僅於車站營業時間內使用（末班車後禁止出入—請看現場公告）"
       }
     },
     {
-      "id": "svc-laundry-a",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 셀프 빨래방 A",
-        "en": "Sample Laundromat A",
-        "zh-Hant": "範例自助洗衣店 A"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.busanbank.co.kr/ib20/mnu/FPMFRX192005000"
       },
-      "body": {
-        "ko": "세제가 포함되는지 확인하세요.",
-        "en": "Ask whether detergent is included.",
-        "zh-Hant": "請確認是否提供洗衣精。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
-      "category": "laundry",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 셀프 빨래방",
-      "fee_text": {
-        "ko": "세탁·건조 요금 확인",
-        "en": "Check wash and dry prices",
-        "zh-Hant": "請確認洗衣與烘衣費用"
-      },
-      "hours_text": {
-        "ko": "마지막 세탁 시작 시각 확인",
-        "en": "Check the last wash time",
-        "zh-Hant": "請確認最晚開始洗衣的時間"
-      }
-    },
-    {
-      "id": "svc-laundry-b",
-      "type": "convenience",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
+      "id": "svc-bnk-airport",
       "title": {
-        "ko": "샘플 세탁소 B",
-        "en": "Sample Laundry Service B",
-        "zh-Hant": "範例洗衣店 B"
+        "ko": "BNK부산은행 김해국제공항지점",
+        "en": "BNK Busan Bank Gimhae Airport branch",
+        "zh-Hant": "BNK 釜山銀行 金海國際機場分行"
       },
       "body": {
-        "ko": "출국 전 받을 수 있는지 물어보세요.",
-        "en": "Check if your laundry will be ready before departure.",
-        "zh-Hant": "請詢問能否在離境前取件。"
+        "ko": "김해국제공항 건물 안(공항진입로 108). 16개 통화(USD·JPY·CNY·EUR·TWD·THB·VND 등) 외화 환전, 여행자수표 매입. 문의 051-971-2643.",
+        "en": "Inside Gimhae International Airport (108 Gonghangjinip-ro). 16 currencies (USD, JPY, CNY, EUR, TWD, THB, VND and more) and traveller's cheques. Tel 051-971-2643.",
+        "zh-Hant": "金海國際機場航廈內（機場進入路 108）。16 種貨幣（USD・JPY・CNY・EUR・TWD・THB・VND 等）兌換與旅行支票。洽詢 051-971-2643。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "laundry",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 세탁소",
-      "fee_text": {
-        "ko": "세탁·건조 요금 확인",
-        "en": "Check wash and dry prices",
-        "zh-Hant": "請確認洗衣與烘衣費用"
-      },
-      "hours_text": {
-        "ko": "마지막 세탁 시작 시각 확인",
-        "en": "Check the last wash time",
-        "zh-Hant": "請確認最晚開始洗衣的時間"
-      }
-    },
-    {
-      "id": "svc-laundry-c",
-      "type": "convenience",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 코인 세탁실 C",
-        "en": "Sample Coin Laundry C",
-        "zh-Hant": "範例投幣洗衣店 C"
-      },
-      "body": {
-        "ko": "동전 교환기가 있는지 확인하세요.",
-        "en": "Check for a change machine.",
-        "zh-Hant": "請確認是否有兌幣機。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "laundry",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 코인세탁",
-      "fee_text": {
-        "ko": "세탁·건조 요금 확인",
-        "en": "Check wash and dry prices",
-        "zh-Hant": "請確認洗衣與烘衣費用"
-      },
-      "hours_text": {
-        "ko": "마지막 세탁 시작 시각 확인",
-        "en": "Check the last wash time",
-        "zh-Hant": "請確認最晚開始洗衣的時間"
-      }
-    },
-    {
-      "id": "svc-laundry-d",
-      "type": "convenience",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 대형 빨래방 D",
-        "en": "Sample Large-load Laundry D",
-        "zh-Hant": "範例大型自助洗衣店 D"
-      },
-      "body": {
-        "ko": "침구를 세탁할 수 있는지 물어보세요.",
-        "en": "Ask whether bedding is accepted.",
-        "zh-Hant": "請詢問能否洗滌寢具。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
-      "category": "laundry",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 대형 빨래방",
-      "fee_text": {
-        "ko": "세탁·건조 요금 확인",
-        "en": "Check wash and dry prices",
-        "zh-Hant": "請確認洗衣與烘衣費用"
-      },
-      "hours_text": {
-        "ko": "마지막 세탁 시작 시각 확인",
-        "en": "Check the last wash time",
-        "zh-Hant": "請確認最晚開始洗衣的時間"
-      }
-    },
-    {
-      "id": "svc-exchange-a",
-      "type": "convenience",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
-      "title": {
-        "ko": "샘플 환전소 A",
-        "en": "Sample Currency Exchange A",
-        "zh-Hant": "範例換匯處 A"
-      },
-      "body": {
-        "ko": "바꿀 수 있는 통화를 확인하세요.",
-        "en": "Check which currencies are accepted.",
-        "zh-Hant": "請確認可兌換的幣別。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://www.busanbank.co.kr/ib20/mnu/FPMFRX192005000",
       "category": "exchange",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 환전소",
+      "address_ko": "부산광역시 강서구 공항진입로 108 김해국제공항",
+      "map_query": "BNK부산은행 김해국제공항지점",
       "fee_text": {
-        "ko": "환율·수수료 확인",
-        "en": "Check rates and fees",
-        "zh-Hant": "請確認匯率與手續費"
+        "ko": "환율·수수료는 환전소에서 확인 (16개 통화 지폐 + JPY 동전)",
+        "en": "Check rates and fees at the counter (16 currencies in notes + JPY coins)",
+        "zh-Hant": "匯率與手續費請於櫃檯確認（16 種紙鈔＋日圓硬幣）"
       },
       "hours_text": {
-        "ko": "이용 가능 시간 확인",
-        "en": "Check service hours",
-        "zh-Hant": "請確認服務時間"
+        "ko": "매일 06:00~21:00 (토·일·공휴일 동일)",
+        "en": "Daily 06:00–21:00 (same on weekends and holidays)",
+        "zh-Hant": "每日 06:00～21:00（週末與例假日相同）"
       }
     },
     {
-      "id": "svc-exchange-b",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 해외카드 ATM B",
-        "en": "Sample International ATM B",
-        "zh-Hant": "範例海外卡提款機 B"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://m-box.com/branch/gimhae-airport"
       },
-      "body": {
-        "ko": "카드의 결제망 표시를 기기와 대조하세요.",
-        "en": "Match your card network logo with the ATM.",
-        "zh-Hant": "請對照卡片與提款機的支付網路標誌。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-moneybox-airport",
+      "title": {
+        "ko": "머니박스 김해공항지점",
+        "en": "MoneyBox Gimhae Airport",
+        "zh-Hant": "MoneyBox 金海機場"
+      },
+      "body": {
+        "ko": "경전철 공항역 1층 대합실(공항진입로 165), 1번 출구 도보 1분 미만. 연중무휴 06:00~21:00. 온라인 예약 시 예약 환율 적용. 문의 051-973-9996.",
+        "en": "Gimhae Light Rail Airport Station 1F concourse (165 Gonghangjinip-ro), under 1 min from Exit 1. Daily 06:00–21:00. Book online for a quoted rate. Tel 051-973-9996.",
+        "zh-Hant": "輕軌機場站 1 樓大廳（機場進入路 165），1 號出口步行不到 1 分鐘。全年無休 06:00～21:00。線上預約可鎖定匯率。洽詢 051-973-9996。"
+      },
+      "official_url": "https://m-box.com/branch/gimhae-airport",
       "category": "exchange",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 글로벌 ATM",
+      "address_ko": "부산광역시 강서구 공항진입로 165 (공항역 1층 대합실)",
+      "map_query": "머니박스 김해공항지점",
       "fee_text": {
-        "ko": "환율·수수료 확인",
-        "en": "Check rates and fees",
-        "zh-Hant": "請確認匯率與手續費"
+        "ko": "환율·수수료는 현장 확인 · 온라인 예약 가능",
+        "en": "Check rates and fees on site · online booking available",
+        "zh-Hant": "匯率與手續費請現場確認・可線上預約"
       },
       "hours_text": {
-        "ko": "이용 가능 시간 확인",
-        "en": "Check service hours",
-        "zh-Hant": "請確認服務時間"
+        "ko": "매일 06:00~21:00 (연중무휴)",
+        "en": "Daily 06:00–21:00 (every day)",
+        "zh-Hant": "每日 06:00～21:00（全年無休）"
       }
     },
     {
-      "id": "svc-exchange-c",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 은행 환전 창구 C",
-        "en": "Sample Bank Exchange Desk C",
-        "zh-Hant": "範例銀行換匯櫃檯 C"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://m-box.com/branch/busan-stn"
       },
-      "body": {
-        "ko": "필요한 신분증을 먼저 물어보세요.",
-        "en": "Ask what identification you need.",
-        "zh-Hant": "請先詢問需要哪種身分證件。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-moneybox-busan",
+      "title": {
+        "ko": "머니박스 부산역지점",
+        "en": "MoneyBox Busan Station",
+        "zh-Hant": "MoneyBox 釜山站"
+      },
+      "body": {
+        "ko": "부산역 7번 출구에서 도보 1분(중앙대로203번길 10 1층). 09:00~19:30. 문의 051-467-8880.",
+        "en": "1 min from Busan Station Exit 7 (10 Jungang-daero 203beon-gil, 1F). 09:00–19:30. Tel 051-467-8880.",
+        "zh-Hant": "釜山站 7 號出口步行 1 分鐘（中央大路 203 街 10，1 樓）。09:00～19:30。洽詢 051-467-8880。"
+      },
+      "official_url": "https://m-box.com/branch/busan-stn",
       "category": "exchange",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 은행 환전",
+      "address_ko": "부산광역시 동구 중앙대로203번길 10 1층",
+      "map_query": "머니박스 부산역지점",
       "fee_text": {
-        "ko": "환율·수수료 확인",
-        "en": "Check rates and fees",
-        "zh-Hant": "請確認匯率與手續費"
+        "ko": "환율·수수료는 현장 확인",
+        "en": "Check rates and fees on site",
+        "zh-Hant": "匯率與手續費請現場確認"
       },
       "hours_text": {
-        "ko": "이용 가능 시간 확인",
-        "en": "Check service hours",
-        "zh-Hant": "請確認服務時間"
+        "ko": "매일 09:00~19:30",
+        "en": "Daily 09:00–19:30",
+        "zh-Hant": "每日 09:00～19:30"
       }
     },
     {
-      "id": "svc-exchange-d",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 편의점 ATM D",
-        "en": "Sample Convenience Store ATM D",
-        "zh-Hant": "範例便利商店提款機 D"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://nicetaxfree.co.kr/service/cash_counter"
       },
-      "body": {
-        "ko": "인출 전에 수수료 화면을 확인하세요.",
-        "en": "Review fees before withdrawing cash.",
-        "zh-Hant": "提款前請核對螢幕上的手續費。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
-      "category": "exchange",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 편의점 ATM",
-      "fee_text": {
-        "ko": "환율·수수료 확인",
-        "en": "Check rates and fees",
-        "zh-Hant": "請確認匯率與手續費"
-      },
-      "hours_text": {
-        "ko": "이용 가능 시간 확인",
-        "en": "Check service hours",
-        "zh-Hant": "請確認服務時間"
-      }
-    },
-    {
-      "id": "svc-taxrefund-a",
-      "type": "convenience",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
+      "id": "svc-taxrefund-airport-desk",
       "title": {
-        "ko": "샘플 환급 창구 A",
-        "en": "Sample Refund Desk A",
-        "zh-Hant": "範例退稅櫃檯 A"
+        "ko": "김해공항 세금환급 창구 (4번 게이트)",
+        "en": "Gimhae Airport tax refund desk (Gate 4)",
+        "zh-Hant": "金海機場退稅櫃檯（4 號登機門）"
       },
       "body": {
-        "ko": "영수증을 보여주고 환급 절차를 물어보세요.",
-        "en": "Show your receipt and ask how to claim a refund.",
-        "zh-Hant": "請出示收據並詢問退稅流程。"
+        "ko": "출국 후 구역 2층 4번 게이트 부근. 유인 창구 06:30~21:00. 지급 통화: 원화·달러·엔화·알리페이·위챗페이. 출국 전 세관 반출 확인(2층 B24 체크인 카운터 부근)을 먼저 받으세요.",
+        "en": "Airside, 2F near Gate 4. Staffed 06:30–21:00. Payout: KRW, USD, JPY, Alipay, WeChat Pay. Get the customs export check first (2F near check-in B24).",
+        "zh-Hant": "出境後區域 2 樓 4 號登機門附近。人工櫃檯 06:30～21:00。給付幣別：韓元、美元、日圓、支付寶、微信支付。請先於出境前海關辦理攜出確認（2 樓 B24 報到櫃檯附近）。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://nicetaxfree.co.kr/service/cash_counter",
       "category": "taxrefund",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 택스리펀드",
+      "address_ko": "부산광역시 강서구 공항진입로 108 김해국제공항 국제선 2층",
+      "map_query": "김해공항 세금환급 창구",
       "fee_text": {
-        "ko": "환급액·수수료 문의",
-        "en": "Ask about refunds and fees",
-        "zh-Hant": "請洽詢退稅金額與手續費"
+        "ko": "환급액·수수료는 구매처 환급전표 확인 (1건 15,000원 이상)",
+        "en": "Amount and fee per receipt (purchases from ₩15,000)",
+        "zh-Hant": "退稅金額與手續費見購買憑證（單筆 15,000 韓元以上）"
       },
       "hours_text": {
-        "ko": "접수 마감 시각 확인",
-        "en": "Check the service cutoff time",
-        "zh-Hant": "請確認受理截止時間"
+        "ko": "유인 06:30~21:00",
+        "en": "Staffed 06:30–21:00",
+        "zh-Hant": "人工 06:30～21:00"
       }
     },
     {
-      "id": "svc-taxrefund-b",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 환급 기기 B",
-        "en": "Sample Refund Kiosk B",
-        "zh-Hant": "範例自助退稅機 B"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://www.ktaxpay.com/blog-content/4"
       },
-      "body": {
-        "ko": "기기에서 처리할 수 있는 영수증인지 확인하세요.",
-        "en": "Check that the kiosk accepts your receipt.",
-        "zh-Hant": "請確認機器能否受理您的收據。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-taxrefund-kiosk",
+      "title": {
+        "ko": "김해공항 무인 세금환급 키오스크",
+        "en": "Gimhae Airport self-service tax refund kiosk",
+        "zh-Hant": "金海機場自助退稅機"
+      },
+      "body": {
+        "ko": "국제선 2층 4번 게이트 부근. 24시간 운영. 원화·알리페이·위챗페이 지급. 이른 아침·밤 항공편이면 키오스크를 이용하세요.",
+        "en": "International terminal 2F near Gate 4. Open 24 hours. Pays KRW, Alipay, WeChat Pay. Use the kiosk for early-morning or late-night flights.",
+        "zh-Hant": "國際線 2 樓 4 號登機門附近。24 小時營運。給付韓元、支付寶、微信支付。搭乘清晨或深夜航班請使用自助機。"
+      },
+      "official_url": "https://www.ktaxpay.com/blog-content/4",
       "category": "taxrefund",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 택스리펀드 키오스크",
+      "address_ko": "부산광역시 강서구 공항진입로 108 김해국제공항 국제선 2층 4번 게이트 부근",
+      "map_query": "김해공항 무인 환급 키오스크",
       "fee_text": {
-        "ko": "환급액·수수료 문의",
-        "en": "Ask about refunds and fees",
-        "zh-Hant": "請洽詢退稅金額與手續費"
+        "ko": "환급액·수수료는 키오스크 화면 확인",
+        "en": "See kiosk screen for amount and fee",
+        "zh-Hant": "退稅金額與手續費請看自助機螢幕"
       },
       "hours_text": {
-        "ko": "접수 마감 시각 확인",
-        "en": "Check the service cutoff time",
-        "zh-Hant": "請確認受理截止時間"
+        "ko": "24시간",
+        "en": "24 hours",
+        "zh-Hant": "24 小時"
       }
     },
     {
-      "id": "svc-taxrefund-c",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 즉시 환급 매장 C",
-        "en": "Sample Instant Refund Shop C",
-        "zh-Hant": "範例現場退稅商店 C"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://ko.japa-go.com/gimhae-airport-tax-refund/"
       },
-      "body": {
-        "ko": "결제 전에 즉시 환급이 되는지 물어보세요.",
-        "en": "Ask about an instant refund before paying.",
-        "zh-Hant": "付款前請詢問能否現場退稅。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-taxrefund-customs",
+      "title": {
+        "ko": "김해공항 세관 반출확인 (B24 체크인 카운터)",
+        "en": "Gimhae Airport customs export check (check-in B24)",
+        "zh-Hant": "金海機場海關攜出確認（B24 報到櫃檯）"
+      },
+      "body": {
+        "ko": "일반 환급은 출국 전 국제선 2층 B24 체크인 카운터 근처 세관에서 물건·환급전표·여권을 확인받으세요. 짐을 부치기 전에 확인해야 해요. 즉시환급 구매 건은 공항에서 따로 받지 않아요.",
+        "en": "For standard refunds, show the goods, refund slip and passport at customs near check-in B24 on 2F before check-in. Do this before checking your bag. Instant-refund purchases need no second claim at the airport.",
+        "zh-Hant": "一般退稅請於出境前至國際線 2 樓 B24 報到櫃檯附近海關出示商品、退稅憑證與護照。須在托運行李前確認。現場退稅商品不需在機場再次領取。"
+      },
+      "official_url": "https://ko.japa-go.com/gimhae-airport-tax-refund/",
       "category": "taxrefund",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 즉시환급",
+      "address_ko": "부산광역시 강서구 공항진입로 108 김해국제공항 국제선 2층 B24 체크인 카운터 근처",
+      "map_query": "김해공항 세관 반출확인",
       "fee_text": {
-        "ko": "환급액·수수료 문의",
-        "en": "Ask about refunds and fees",
-        "zh-Hant": "請洽詢退稅金額與手續費"
+        "ko": "무료 (환급 대상 상품 확인)",
+        "en": "Free (goods eligibility check)",
+        "zh-Hant": "免費（確認退稅商品資格）"
       },
       "hours_text": {
-        "ko": "접수 마감 시각 확인",
-        "en": "Check the service cutoff time",
-        "zh-Hant": "請確認受理截止時間"
+        "ko": "24시간 무인 키오스크 있음 · 유인 창구 06:30~21:00",
+        "en": "24 h kiosk · staffed desk 06:30–21:00",
+        "zh-Hant": "設有 24 小時自助機・人工櫃檯 06:30～21:00"
       }
     },
     {
-      "id": "svc-taxrefund-d",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 환급 안내소 D",
-        "en": "Sample Refund Information D",
-        "zh-Hant": "範例退稅服務台 D"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160283938862675"
       },
-      "body": {
-        "ko": "출국 때 필요한 서류를 문의하세요.",
-        "en": "Ask which documents to bring to the airport.",
-        "zh-Hant": "請詢問離境時需要哪些文件。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
-      "category": "taxrefund",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 세금 환급",
-      "fee_text": {
-        "ko": "환급액·수수료 문의",
-        "en": "Ask about refunds and fees",
-        "zh-Hant": "請洽詢退稅金額與手續費"
-      },
-      "hours_text": {
-        "ko": "접수 마감 시각 확인",
-        "en": "Check the service cutoff time",
-        "zh-Hant": "請確認受理截止時間"
-      }
-    },
-    {
-      "id": "svc-transit-a",
-      "type": "convenience",
-      "site": [
-        "nowro"
-      ],
-      "lang": "ko",
+      "id": "svc-limousine1",
       "title": {
-        "ko": "샘플 역 충전기 A",
-        "en": "Sample Station Top-up Machine A",
-        "zh-Hant": "範例車站加值機 A"
+        "ko": "김해공항 리무진 1번 (해운대·기장)",
+        "en": "Gimhae Airport Limousine 1 (Haeundae · Gijang)",
+        "zh-Hant": "金海機場豪華巴士 1 號（海雲臺・機張）"
       },
       "body": {
-        "ko": "사용하는 카드가 지원되는지 확인하세요.",
-        "en": "Check that the machine accepts your card.",
-        "zh-Hant": "請確認機器是否支援您的卡片。"
+        "ko": "성인 9,500원·청소년 7,600원·어린이 4,800원. 승차: 국내선·국제선 1층 3번 승차장. 공항 국제선 07:10~21:40 / 국내선 07:15~21:45. 신세계 센텀시티·벡스코·해운대해수욕장·장산역 경유, 약 90분. 현금 없음(예매 또는 카드).",
+        "en": "Adults ₩9,500, teens ₩7,600, children ₩4,800. Board at 1F Gate 3 (domestic and international). From the airport: international 07:10–21:40, domestic 07:15–21:45. Stops at Shinsegae Centum City, BEXCO, Haeundae Beach and Jangsan Station; about 90 min. No cash (ticket or card).",
+        "zh-Hant": "成人 9,500 韓元、青少年 7,600 韓元、兒童 4,800 韓元。搭乘：國內線與國際線 1 樓 3 號乘車處。機場國際線 07:10～21:40／國內線 07:15～21:45。經新世界 Centum City、BEXCO、海雲臺海水浴場、萇山站，約 90 分鐘。不收現金（預約或刷卡）。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160283938862675",
       "category": "transit",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 지하철 교통카드 충전",
+      "address_ko": "부산 강서구 공항진입로 108 김해국제공항 1층 3번 승차장",
+      "map_query": "김해공항 리무진 해운대",
       "fee_text": {
-        "ko": "충전 단위·결제 방법 확인",
-        "en": "Check top-up amounts and payment methods",
-        "zh-Hant": "請確認加值金額與付款方式"
+        "ko": "성인 9,500원 · 청소년 7,600원 · 어린이 4,800원 (현금 수납 없음)",
+        "en": "Adults ₩9,500 · teens ₩7,600 · children ₩4,800 (no cash)",
+        "zh-Hant": "成人 9,500 韓元・青少年 7,600 韓元・兒童 4,800 韓元（不收現金）"
       },
       "hours_text": {
-        "ko": "충전 가능 시간 확인",
-        "en": "Check top-up hours",
-        "zh-Hant": "請確認可加值的時段"
+        "ko": "공항 출발 국제선 07:10~21:40 · 국내선 07:15~21:45",
+        "en": "From airport: international 07:10–21:40 · domestic 07:15–21:45",
+        "zh-Hant": "機場出發：國際線 07:10～21:40・國內線 07:15～21:45"
       }
     },
     {
-      "id": "svc-transit-b",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 편의점 충전소 B",
-        "en": "Sample Convenience Store Top-up B",
-        "zh-Hant": "範例便利商店加值處 B"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://athatbuilding.com/gimhae-airport-limousine-bus-guide/"
       },
-      "body": {
-        "ko": "충전할 금액을 직원에게 보여 주세요.",
-        "en": "Show the cashier how much you want to add.",
-        "zh-Hant": "請向店員出示想加值的金額。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-limousine2",
+      "title": {
+        "ko": "김해공항 리무진 2번 (서면·부전)",
+        "en": "Gimhae Airport Limousine 2 (Seomyeon · Bujeon)",
+        "zh-Hant": "金海機場豪華巴士 2 號（西面・釜田）"
+      },
+      "body": {
+        "ko": "성인 6,000원·청소년 4,800원·어린이 3,000원. 공항 국제선 07:20~21:30. 서면역(롯데백화점)·부전시장·부전역 경유, 약 50분. 승차 1층 3번 승차장.",
+        "en": "Adults ₩6,000, teens ₩4,800, children ₩3,000. From the airport international terminal 07:20–21:30. Stops at Seomyeon Station (Lotte Department Store), Bujeon Market and Bujeon Station; about 50 min. Board at 1F Gate 3.",
+        "zh-Hant": "成人 6,000 韓元、青少年 4,800 韓元、兒童 3,000 韓元。機場國際線 07:20～21:30。經西面站（樂天百貨）、釜田市場、釜田站，約 50 分鐘。1 樓 3 號乘車處。"
+      },
+      "official_url": "https://athatbuilding.com/gimhae-airport-limousine-bus-guide/",
       "category": "transit",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 편의점 교통카드 충전",
+      "address_ko": "부산 강서구 공항진입로 108 김해국제공항 1층 3번 승차장",
+      "map_query": "김해공항 리무진 서면",
       "fee_text": {
-        "ko": "충전 단위·결제 방법 확인",
-        "en": "Check top-up amounts and payment methods",
-        "zh-Hant": "請確認加值金額與付款方式"
+        "ko": "성인 6,000원 · 청소년 4,800원 · 어린이 3,000원",
+        "en": "Adults ₩6,000 · teens ₩4,800 · children ₩3,000",
+        "zh-Hant": "成人 6,000 韓元・青少年 4,800 韓元・兒童 3,000 韓元"
       },
       "hours_text": {
-        "ko": "충전 가능 시간 확인",
-        "en": "Check top-up hours",
-        "zh-Hant": "請確認可加值的時段"
+        "ko": "공항 출발 국제선 07:20~21:30 · 국내선 07:25~21:35",
+        "en": "From airport: international 07:20–21:30 · domestic 07:25–21:35",
+        "zh-Hant": "機場出發：國際線 07:20～21:30・國內線 07:25～21:35"
       }
     },
     {
-      "id": "svc-transit-c",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 무인 충전기 C",
-        "en": "Sample Top-up Kiosk C",
-        "zh-Hant": "範例自助加值機 C"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://digitaldive.co.kr/%EB%B6%80%EC%82%B0-%EC%A7%80%ED%95%98%EC%B2%A0-2%ED%98%B8%EC%84%A0-%EC%B2%AB%EC%B0%A8-%EB%A7%89%EC%B0%A8-%EC%8B%9C%EA%B0%84%ED%91%9C/"
       },
-      "body": {
-        "ko": "충전 전후 잔액을 비교하세요.",
-        "en": "Compare your balance before and after the top-up.",
-        "zh-Hant": "請核對加值前後的餘額。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-metro-last-train",
+      "title": {
+        "ko": "2호선 광안역·해운대역 막차",
+        "en": "Line 2 last trains at Gwangalli & Haeundae",
+        "zh-Hant": "2 號線廣安站・海雲臺站末班車"
+      },
+      "body": {
+        "ko": "부산교통공사 시각표(평일·토·일 동일). 광안역: 장산 방면 00:20 · 양산 방면 23:26(양산행)/23:42(호포행). 해운대역: 장산 방면 00:32 · 양산 방면 23:14(양산행)/23:29(호포행). 12/31 카운트다운 때는 연장 운행(광안역 양산중앙행 01:10·장산행 01:47:30).",
+        "en": "Busan Transportation Corp. timetable (same on weekdays, Sat and Sun). Gwangalli: to Jangsan 00:20 · to Yangsan 23:26 / Hopo 23:42. Haeundae: to Jangsan 00:32 · to Yangsan 23:14 / Hopo 23:29. On 31 Dec the countdown adds service (Gwangalli: Yangsan Jungang 01:10, Jangsan 01:47:30).",
+        "zh-Hant": "釜山交通公社時刻表（平日、週六、週日相同）。廣安站：往萇山 00:20・往梁山 23:26（梁山市）／23:42（壺浦）。海雲臺站：往萇山 00:32・往梁山 23:14（梁山市）／23:29（壺浦）。12/31 跨年延長行駛（廣安站往梁山中央 01:10、往萇山 01:47:30）。"
+      },
+      "official_url": "https://digitaldive.co.kr/%EB%B6%80%EC%82%B0-%EC%A7%80%ED%95%98%EC%B2%A0-2%ED%98%B8%EC%84%A0-%EC%B2%AB%EC%B0%A8-%EB%A7%89%EC%B0%A8-%EC%8B%9C%EA%B0%84%ED%91%9C/",
       "category": "transit",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 교통카드 무인 충전",
+      "address_ko": "부산 수영구 수영로 지하 576 (광안역) · 해운대구 해운대로 지하 626 (해운대역)",
+      "map_query": "광안역 2호선 막차",
       "fee_text": {
-        "ko": "충전 단위·결제 방법 확인",
-        "en": "Check top-up amounts and payment methods",
-        "zh-Hant": "請確認加值金額與付款方式"
+        "ko": "기본운임 1,700원 내외(교통카드) · 방면·행선지 확인 필수",
+        "en": "Base fare around ₩1,700 (transit card) · check direction and destination",
+        "zh-Hant": "基本票價約 1,700 韓元（交通卡）・務必確認方向與終點站"
       },
       "hours_text": {
-        "ko": "충전 가능 시간 확인",
-        "en": "Check top-up hours",
-        "zh-Hant": "請確認可加值的時段"
+        "ko": "장산 방면 광안 00:20 · 해운대 00:32 / 양산 방면 광안 23:26 · 해운대 23:14",
+        "en": "To Jangsan: Gwangalli 00:20 · Haeundae 00:32 / to Yangsan: Gwangalli 23:26 · Haeundae 23:14",
+        "zh-Hant": "往萇山：廣安 00:20・海雲臺 00:32／往梁山：廣安 23:26・海雲臺 23:14"
       }
     },
     {
-      "id": "svc-transit-d",
       "type": "convenience",
       "site": [
         "nowro"
       ],
       "lang": "ko",
-      "title": {
-        "ko": "샘플 교통카드 판매점 D",
-        "en": "Sample Transit Card Shop D",
-        "zh-Hant": "範例交通卡販售處 D"
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.bglrt.com/00011/00149.web?scode=904"
       },
-      "body": {
-        "ko": "구매와 충전을 함께 할 수 있는지 물어보세요.",
-        "en": "Ask whether you can buy and top up a card together.",
-        "zh-Hant": "請詢問能否同時購卡及加值。"
-      },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
       "ad": false,
       "medical": false,
+      "id": "svc-airport-rail-last",
+      "title": {
+        "ko": "공항역 경전철 막차·2호선 환승",
+        "en": "Airport Station light rail last trains",
+        "zh-Hant": "機場站輕軌末班車・2 號線轉乘"
+      },
+      "body": {
+        "ko": "부산김해경전철 공항역. 사상(서부터미널) 방면 막차 00:10, 가야대(삼계) 방면 막차 23:48(토·일·휴일 동일). 사상역에서 2호선 환승: 장산 방면 23:45·양산 방면 00:01·전포 방면 00:02.",
+        "en": "Busan–Gimhae Light Rail, Airport Station. Last train to Sasang 00:10, to Gayadae 23:48 (same Sat/Sun/holidays). Transfer to Line 2 at Sasang: Jangsan 23:45, Yangsan 00:01, Jeonpo 00:02.",
+        "zh-Hant": "釜山金海輕軌機場站。往沙上（西部巴士站）末班 00:10，往加耶大 23:48（週六、日與例假日相同）。於沙上站轉乘 2 號線：往萇山 23:45・往梁山 00:01・往田浦 00:02。"
+      },
+      "official_url": "https://www.bglrt.com/00011/00149.web?scode=904",
       "category": "transit",
-      "address_ko": "[필요: 실제 주소]",
-      "map_query": "광안리 교통카드 판매",
+      "address_ko": "부산광역시 강서구 공항진입로 165 (공항역)",
+      "map_query": "공항역 경전철 막차",
       "fee_text": {
-        "ko": "충전 단위·결제 방법 확인",
-        "en": "Check top-up amounts and payment methods",
-        "zh-Hant": "請確認加值金額與付款方式"
+        "ko": "경전철·도시철도 요금 (환승 할인 적용)",
+        "en": "Light rail and metro fares (transfer discount applies)",
+        "zh-Hant": "輕軌與地鐵票價（適用轉乘優惠）"
       },
       "hours_text": {
-        "ko": "충전 가능 시간 확인",
-        "en": "Check top-up hours",
-        "zh-Hant": "請確認可加值的時段"
+        "ko": "공항역 사상 방면 00:10 · 가야대 방면 23:48",
+        "en": "Airport Station: to Sasang 00:10 · to Gayadae 23:48",
+        "zh-Hant": "機場站：往沙上 00:10・往加耶大 23:48"
+      }
+    },
+    {
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://ezkoreatravel.com/ko/destinations/busan/information/"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "svc-ti-gwangan",
+      "title": {
+        "ko": "광안리관광안내소",
+        "en": "Gwangalli Tourist Information Center",
+        "zh-Hant": "廣安里觀光諮詢處"
+      },
+      "body": {
+        "ko": "수영구 광안해변로 219. 연중무휴 10:00~19:00(7~8월 10:00~22:00). 월~목 13:00~14:00·15:00~15:50 휴게. 문의 051-610-4848.",
+        "en": "219 Gwanganhaebyeon-ro, Suyeong-gu. Daily 10:00–19:00 (Jul–Aug 10:00–22:00). Mon–Thu breaks 13:00–14:00 and 15:00–15:50. Tel 051-610-4848.",
+        "zh-Hant": "水營區廣安海邊路 219。全年無休 10:00～19:00（7～8 月 10:00～22:00）。週一～四 13:00～14:00、15:00～15:50 休息。洽詢 051-610-4848。"
+      },
+      "official_url": "https://ezkoreatravel.com/ko/destinations/busan/information/",
+      "category": "info",
+      "address_ko": "부산광역시 수영구 광안해변로 219",
+      "map_query": "광안리관광안내소",
+      "fee_text": {
+        "ko": "무료 (안내·지도·홍보물)",
+        "en": "Free (information, maps, brochures)",
+        "zh-Hant": "免費（諮詢、地圖、宣傳品）"
+      },
+      "hours_text": {
+        "ko": "연중무휴 10:00~19:00 (7~8월 10:00~22:00)",
+        "en": "Daily 10:00–19:00 (Jul–Aug 10:00–22:00)",
+        "zh-Hant": "全年無休 10:00～19:00（7～8 月 10:00～22:00）"
+      }
+    },
+    {
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000007770062&fileDetailSn=1"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "svc-ti-haeundae",
+      "title": {
+        "ko": "해운대관광안내소",
+        "en": "Haeundae Tourist Information Center",
+        "zh-Hant": "海雲臺觀光諮詢處"
+      },
+      "body": {
+        "ko": "해운대해변로 264 (해운대해수욕장). 공공데이터 기준 연중무휴 09:00~18:00, 영어·일본어·중국어 안내. 자료마다 08:30~19:00로 표기되기도 해 방문 전 전화 확인. 문의 051-749-5700.",
+        "en": "264 Haeundaehaebyeon-ro (Haeundae Beach). Public data: daily 09:00–18:00, English, Japanese and Chinese. Some sources say 08:30–19:00 — call first. Tel 051-749-5700.",
+        "zh-Hant": "海雲臺海邊路 264（海雲臺海水浴場）。公共資料：全年無休 09:00～18:00，提供英語、日語、中文。部分資料寫 08:30～19:00，前往前請先電話確認。洽詢 051-749-5700。"
+      },
+      "official_url": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000007770062&fileDetailSn=1",
+      "category": "info",
+      "address_ko": "부산광역시 해운대구 해운대해변로 264",
+      "map_query": "해운대관광안내소",
+      "fee_text": {
+        "ko": "무료 (안내·지도·홍보물)",
+        "en": "Free (information, maps, brochures)",
+        "zh-Hant": "免費（諮詢、地圖、宣傳品）"
+      },
+      "hours_text": {
+        "ko": "연중무휴 09:00~18:00 (자료에 따라 08:30~19:00 표기)",
+        "en": "Daily 09:00–18:00 (some sources 08:30–19:00)",
+        "zh-Hant": "全年無休 09:00～18:00（部分資料標示 08:30～19:00）"
+      }
+    },
+    {
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://bta.or.kr/centerList"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "svc-ti-busan-station",
+      "title": {
+        "ko": "부산역관광안내소",
+        "en": "Busan Station Tourist Information Center",
+        "zh-Hant": "釜山站觀光諮詢處"
+      },
+      "body": {
+        "ko": "부산역 2층(동구 중앙대로 206). 09:00~18:00, 설·추석 당일 휴무. 문의 051-441-6565. 부산광역시관광협회 소개.",
+        "en": "Busan Station 2F (206 Jungang-daero, Dong-gu). 09:00–18:00, closed Lunar New Year's Day and Chuseok. Tel 051-441-6565.",
+        "zh-Hant": "釜山站 2 樓（東區中央大路 206）。09:00～18:00，農曆新年與中秋當天休。洽詢 051-441-6565。"
+      },
+      "official_url": "https://bta.or.kr/centerList",
+      "category": "info",
+      "address_ko": "부산광역시 동구 중앙대로 206 부산역 2층",
+      "map_query": "부산역관광안내소",
+      "fee_text": {
+        "ko": "무료 (안내·지도·홍보물)",
+        "en": "Free (information, maps, brochures)",
+        "zh-Hant": "免費（諮詢、地圖、宣傳品）"
+      },
+      "hours_text": {
+        "ko": "09:00~18:00 (설·추석 당일 휴무)",
+        "en": "09:00–18:00 (closed Lunar New Year's Day and Chuseok)",
+        "zh-Hant": "09:00～18:00（農曆新年與中秋當天休息）"
+      }
+    },
+    {
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://bta.or.kr/centerList"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "svc-ti-airport",
+      "title": {
+        "ko": "김해공항 국제선 관광안내소",
+        "en": "Gimhae Airport International Terminal Tourist Information Center",
+        "zh-Hant": "金海機場國際線觀光諮詢處"
+      },
+      "body": {
+        "ko": "국제선 1층(강서구 공항진입로 108). 09:00~18:00, 설·추석 당일 휴무. 문의 051-973-2800. 국내선 안내소는 051-973-4607.",
+        "en": "International terminal 1F (108 Gonghangjinip-ro, Gangseo-gu). 09:00–18:00, closed Lunar New Year's Day and Chuseok. Tel 051-973-2800; domestic terminal desk 051-973-4607.",
+        "zh-Hant": "國際線 1 樓（江西區機場進入路 108）。09:00～18:00，農曆新年與中秋當天休。洽詢 051-973-2800；國內線諮詢處 051-973-4607。"
+      },
+      "official_url": "https://bta.or.kr/centerList",
+      "category": "info",
+      "address_ko": "부산광역시 강서구 공항진입로 108 김해국제공항 국제선 1층",
+      "map_query": "김해공항 관광안내소",
+      "fee_text": {
+        "ko": "무료 (안내·지도·홍보물)",
+        "en": "Free (information, maps, brochures)",
+        "zh-Hant": "免費（諮詢、地圖、宣傳品）"
+      },
+      "hours_text": {
+        "ko": "09:00~18:00 (설·추석 당일 휴무)",
+        "en": "09:00–18:00 (closed Lunar New Year's Day and Chuseok)",
+        "zh-Hant": "09:00～18:00（農曆新年與中秋當天休息）"
+      }
+    },
+    {
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://medi.kbizin.com/region/busan/suyeonggu/gwangandong"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "svc-pharm-sejong",
+      "title": {
+        "ko": "세종약국 (광안리 공공심야약국)",
+        "en": "Sejong Pharmacy (Gwangalli late-night)",
+        "zh-Hant": "世宗藥局（廣安里公營深夜藥局）"
+      },
+      "body": {
+        "ko": "광안리해수욕장 사거리 앞(수영구 광남로 151 태영빌딩 1층). 부산시 공공심야약국 22:00~익일 01:00. 신고 시간: 월 21:00~01:00, 화~일 12:00~01:00. 문의 051-758-4915.",
+        "en": "By Gwangalli Beach junction (151 Gwangnam-ro, Taeyoung Bldg 1F). City-designated late-night pharmacy 22:00–01:00. Registered hours: Mon 21:00–01:00, Tue–Sun 12:00–01:00. Tel 051-758-4915.",
+        "zh-Hant": "廣安里海水浴場十字路口前（水營區廣南路 151 泰榮大樓 1 樓）。釜山市公營深夜藥局 22:00～翌日 01:00。登記時間：週一 21:00～01:00，週二～日 12:00～01:00。洽詢 051-758-4915。"
+      },
+      "official_url": "https://medi.kbizin.com/region/busan/suyeonggu/gwangandong",
+      "category": "pharmacy",
+      "address_ko": "부산광역시 수영구 광남로 151 태영빌딩 1층",
+      "map_query": "세종약국 광안리",
+      "fee_text": {
+        "ko": "조제료는 평일 야간·주말·공휴일 30% 가산",
+        "en": "Dispensing fee adds 30% at night, weekends and holidays",
+        "zh-Hant": "調劑費於平日夜間、週末與例假日加收 30%"
+      },
+      "hours_text": {
+        "ko": "공공심야 22:00~익일 01:00 (월 21:00부터)",
+        "en": "Late-night 22:00–01:00 (Mon from 21:00)",
+        "zh-Hant": "公營深夜 22:00～翌日 01:00（週一 21:00 起）"
+      }
+    },
+    {
+      "type": "convenience",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공개 자료 확인)",
+      "evidence": {
+        "kind": "public_guide",
+        "url": "https://medi.kbizin.com/region/busan/haeundaegu"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "svc-pharm-centum",
+      "title": {
+        "ko": "센텀홍은약국 (해운대 공공심야약국)",
+        "en": "Centum Hongeun Pharmacy (Haeundae late-night)",
+        "zh-Hant": "Centum 弘恩藥局（海雲臺公營深夜藥局）"
+      },
+      "body": {
+        "ko": "센텀시티역 11번 출구 약 20m(해운대구 센텀2로 10). 부산시 공공심야약국 22:00~익일 01:00. 신고 시간: 월~토 09:00~01:00, 일·공휴일 22:00~01:00. 문의 051-746-1131.",
+        "en": "About 20 m from Centum City Station Exit 11 (10 Centum 2-ro, Haeundae-gu). City-designated late-night pharmacy 22:00–01:00. Registered: Mon–Sat 09:00–01:00, Sun/holidays 22:00–01:00. Tel 051-746-1131.",
+        "zh-Hant": "Centum City 站 11 號出口約 20 公尺（海雲臺區 Centum 2 路 10）。釜山市公營深夜藥局 22:00～翌日 01:00。登記時間：週一～六 09:00～01:00，週日與例假日 22:00～01:00。洽詢 051-746-1131。"
+      },
+      "official_url": "https://medi.kbizin.com/region/busan/haeundaegu",
+      "category": "pharmacy",
+      "address_ko": "부산광역시 해운대구 센텀2로 10",
+      "map_query": "센텀홍은약국",
+      "fee_text": {
+        "ko": "조제료는 평일 야간·주말·공휴일 30% 가산",
+        "en": "Dispensing fee adds 30% at night, weekends and holidays",
+        "zh-Hant": "調劑費於平日夜間、週末與例假日加收 30%"
+      },
+      "hours_text": {
+        "ko": "공공심야 22:00~익일 01:00 (월~토 09:00부터)",
+        "en": "Late-night 22:00–01:00 (Mon–Sat from 09:00)",
+        "zh-Hant": "公營深夜 22:00～翌日 01:00（週一～六 09:00 起）"
       }
     }
   ],
@@ -2471,27 +3179,27 @@
       ],
       "lang": "ko",
       "title": {
-        "ko": "NOWRO Stay Demo House",
-        "en": "NOWRO Stay Demo House",
-        "zh-Hant": "NOWRO Stay Demo House"
+        "ko": "NOWRO Stay Demo House (시연용 샘플 숙소)",
+        "en": "NOWRO Stay Demo House (sample)",
+        "zh-Hant": "NOWRO Stay Demo House（示範住宿）"
       },
       "body": {
-        "ko": "시연용 숙소입니다. 실제 숙소의 안내는 예약 메시지에서 확인하세요.",
-        "en": "This is a demo. See your booking messages for your actual accommodation details.",
-        "zh-Hant": "此為示範住宿。實際住宿資訊請查看訂房訊息。"
+        "ko": "시연용 샘플 숙소입니다. 실제 입점·계약한 숙소가 아니며, 실제 숙소 안내는 예약 메시지에서 확인하세요.",
+        "en": "This is a demo sample stay. It is not a real listed or contracted property; see your booking messages for your actual accommodation details.",
+        "zh-Hant": "此為示範用樣本住宿，並非實際入住或簽約的住宿。實際住宿資訊請查看訂房訊息。"
       },
       "status": "unconfirmed",
       "checked_at": null,
       "checked_by": null,
       "evidence": null,
       "expires_at": null,
-      "info_date": "2026-12-25",
+      "info_date": "2026-12-26",
       "demo": true,
       "ad": false,
       "medical": false,
       "name": "NOWRO Stay Demo House",
       "code": "demo",
-      "address_ko": "[필요: 실제 주소]",
+      "address_ko": "[시연용 샘플 — 실제 주소 없음]",
       "checkin": {
         "ko": "도착 전에 호스트에게 입실 시각을 물어보세요.",
         "en": "Confirm your check-in time with the host before arrival.",
@@ -2529,44 +3237,53 @@
   ],
   "stayb": [
     {
-      "id": "stayb-d-7",
       "type": "stayb",
       "site": [
         "nowro",
         "stayb"
       ],
       "lang": "ko",
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-26",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "id": "stayb-d-7",
       "title": {
         "ko": "도착 준비",
         "en": "Before arrival",
         "zh-Hant": "抵達前準備"
       },
       "body": {
-        "ko": "학교 등록 일정과 숙소 입실 방법을 확인하세요.",
-        "en": "Check school enrollment dates and how to enter your accommodation.",
-        "zh-Hant": "請確認學校註冊日期與住宿報到方式。"
+        "ko": "등록 일정과 숙소 입실 방법을 확인하세요.",
+        "en": "Check enrollment dates and how to enter your accommodation.",
+        "zh-Hant": "請確認註冊日期與住宿報到方式。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
       "phase": "D-7",
       "official_url": "https://www.busan.go.kr/eng/study-busan-hub",
       "external_url": null
     },
     {
-      "id": "stayb-d-plus-1",
       "type": "stayb",
       "site": [
         "nowro",
         "stayb"
       ],
       "lang": "ko",
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-26",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "id": "stayb-d-plus-1",
       "title": {
         "ko": "통신과 교통",
         "en": "Phone and transport",
@@ -2577,27 +3294,27 @@
         "en": "Look up phone plans and your route to campus.",
         "zh-Hant": "查詢手機門號申辦方式與通學路線。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
       "phase": "D+1",
       "official_url": "https://www.busan.go.kr/eng/study-busan-hub",
       "external_url": null
     },
     {
-      "id": "stayb-d-plus-30",
       "type": "stayb",
       "site": [
         "nowro",
         "stayb"
       ],
       "lang": "ko",
+      "status": "unconfirmed",
+      "checked_at": null,
+      "checked_by": null,
+      "evidence": null,
+      "expires_at": null,
+      "info_date": "2026-12-26",
+      "demo": true,
+      "ad": false,
+      "medical": false,
+      "id": "stayb-d-plus-30",
       "title": {
         "ko": "계좌와 주거",
         "en": "Banking and housing",
@@ -2608,15 +3325,6 @@
         "en": "Check bank account requirements and when housing payments are due.",
         "zh-Hant": "請確認開戶所需文件與住宿費繳費期限。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": true,
-      "ad": false,
-      "medical": false,
       "phase": "D+30",
       "official_url": "https://www.busan.go.kr/eng/study-busan-hub",
       "external_url": null
@@ -2624,31 +3332,35 @@
   ],
   "emergency": [
     {
-      "id": "help-119",
       "type": "emergency",
       "site": [
         "nowro"
       ],
       "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=376&vcontsId=140042"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": true,
+      "id": "help-119",
       "title": {
         "ko": "응급·구급",
         "en": "Ambulance & fire",
         "zh-Hant": "救護與消防"
       },
       "body": {
-        "ko": "119를 불러 주세요.",
-        "en": "Please call 119.",
-        "zh-Hant": "請幫我撥打 119。"
+        "ko": "119를 불러 주세요. 24시간, 통역 지원 가능.",
+        "en": "Please call 119. 24 hours, interpretation available.",
+        "zh-Hant": "請撥打 119。24 小時，可提供口譯協助。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": false,
-      "ad": false,
-      "medical": true,
+      "official_url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=376&vcontsId=140042",
       "category": "emergency",
       "phone": "119",
       "hours_text": {
@@ -2656,35 +3368,38 @@
         "en": "24 hours",
         "zh-Hant": "24 小時"
       },
-      "source_name": "VISITKOREA",
-      "official_url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=376&vcontsId=140042"
+      "source_name": "VISITKOREA"
     },
     {
-      "id": "help-112",
       "type": "emergency",
       "site": [
         "nowro"
       ],
       "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=376&vcontsId=140042"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "help-112",
       "title": {
         "ko": "경찰",
         "en": "Police",
         "zh-Hant": "警察"
       },
       "body": {
-        "ko": "경찰을 불러 주세요.",
-        "en": "Please call the police.",
-        "zh-Hant": "請幫我報警。"
+        "ko": "경찰을 불러 주세요. 24시간.",
+        "en": "Please call the police. 24 hours.",
+        "zh-Hant": "請幫我報警。24 小時。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": false,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=376&vcontsId=140042",
       "category": "police",
       "phone": "112",
       "hours_text": {
@@ -2692,119 +3407,290 @@
         "en": "24 hours",
         "zh-Hant": "24 小時"
       },
-      "source_name": "VISITKOREA",
-      "official_url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=376&vcontsId=140042"
+      "source_name": "VISITKOREA"
     },
     {
-      "id": "help-1330",
       "type": "emergency",
       "site": [
         "nowro"
       ],
       "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=454&vcontsId=140632"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "help-1330",
       "title": {
         "ko": "관광 통역·안내",
         "en": "Travel help & interpretation",
         "zh-Hant": "旅遊諮詢與口譯"
       },
       "body": {
-        "ko": "여행 안내나 통역이 필요할 때",
-        "en": "For travel questions and interpretation",
-        "zh-Hant": "旅遊諮詢與口譯服務"
+        "ko": "여행 안내나 통역이 필요할 때. 한국어·영어·일본어·중국어 등 8개 언어.",
+        "en": "For travel questions and interpretation. 8 languages including Korean, English, Japanese and Chinese.",
+        "zh-Hant": "旅遊諮詢或需要口譯時。提供韓語、英語、日語、中文等 8 種語言。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": false,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=454&vcontsId=140632",
       "category": "tourism",
       "phone": "1330",
       "hours_text": {
-        "ko": "8개 언어 · 안내처에 따라 24시간 또는 07:00–24:00로 표기돼요. 언어별 상담 시간을 확인하세요.",
-        "en": "8 languages. Sources list either 24 hours or 07:00–24:00 KST. Check the hours for your language.",
-        "zh-Hant": "提供 8 種語言。各來源分別標示為 24 小時或韓國時間 07:00–24:00。請確認所需語言的服務時段。"
+        "ko": "공식 안내에 따라 24시간 또는 07:00~24:00로 표기돼요(언어별 상담 시간이 다를 수 있음). 해외에서 +82-2-1330.",
+        "en": "Official sources list either 24 hours or 07:00–24:00 KST (hours may differ by language). From abroad +82-2-1330.",
+        "zh-Hant": "官方資料分別標示為 24 小時或 07:00～24:00（各語言服務時段可能不同）。海外請撥 +82-2-1330。"
       },
       "source_name": "VISITKOREA",
-      "official_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=454&vcontsId=140632",
       "source_hours_24_url": "https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_3_1.jsp",
       "source_hours_17_url": "https://www.kdca.go.kr/kdca/2777/subview.do"
     },
     {
-      "id": "help-120",
       "type": "emergency",
       "site": [
         "nowro"
       ],
       "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.busan.go.kr/minwon/callguide01"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "help-120",
       "title": {
         "ko": "부산시 콜센터",
         "en": "Busan city helpline",
         "zh-Hant": "釜山市民服務專線"
       },
       "body": {
-        "ko": "부산 생활과 시정 문의",
-        "en": "For daily life and city services",
-        "zh-Hant": "釜山生活與市政諮詢"
+        "ko": "부산 생활과 시정 문의 (민원·당번약국·의료기관 안내).",
+        "en": "For daily life and city services (civil queries, duty pharmacies, clinics).",
+        "zh-Hant": "釜山生活與市政諮詢（陳情、值班藥局、醫療機構資訊）。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": false,
-      "ad": false,
-      "medical": false,
+      "official_url": "https://www.busan.go.kr/minwon/callguide01",
+      "language_url": "https://www.busan.go.kr/minwon/callguide04",
       "category": "city",
       "phone": "051-120",
       "hours_text": {
-        "ko": "월~금 08:30–18:30 · 영어·중국어 09:00–18:00 · 공휴일 제외",
-        "en": "Mon–Fri 08:30–18:30 · English and Chinese 09:00–18:00 · Closed on public holidays",
-        "zh-Hant": "週一至週五 08:30–18:30 · 英語及中文 09:00–18:00 · 國定假日除外"
+        "ko": "월~금 08:30~18:30 · 영어·중국어 09:00~18:00 · 공휴일 제외",
+        "en": "Mon–Fri 08:30–18:30 · English and Chinese 09:00–18:00 · closed public holidays",
+        "zh-Hant": "週一～五 08:30～18:30・英語及中文 09:00～18:00・國定假日除外"
       },
-      "source_name": "Busan Metropolitan City",
-      "official_url": "https://www.busan.go.kr/minwon/callguide01",
-      "language_url": "https://www.busan.go.kr/minwon/callguide04"
+      "source_name": "Busan Metropolitan City"
     },
     {
-      "id": "help-egen",
       "type": "emergency",
       "site": [
         "nowro"
       ],
       "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://paik.ac.kr/haeundae_eng/user/contents/view.do?menuNo=600011",
+        "note": "해운대백병원 공식 영문 Appointments · 비짓부산 국제진료 서비스 페이지와 토요일 시간 차이 있음"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": true,
+      "id": "help-ihc",
+      "title": {
+        "ko": "해운대백병원 국제진료센터 (외국어 진료)",
+        "en": "Haeundae Paik Hospital International Health Care Center",
+        "zh-Hant": "海雲臺白醫院國際診療中心（外語門診）"
+      },
+      "body": {
+        "ko": "인제대학교 해운대백병원 지하 1층 국제건강증진센터. 외국어(영·중·일) 진료 문의. 공식 영문 페이지 기준 평일 08:30~17:00, 주말·공휴일 휴진. 비짓부산 안내에는 토요일 09:00~12:00로 적혀 있어 방문 전 전화 확인이 필요해요. 첫 방문 시 여권·신분증 지참.",
+        "en": "International Health Care Center, B1 of Inje University Haeundae Paik Hospital. Foreign-language support (EN/ZH/JA). Per the official English page: Mon–Fri 08:30–17:00, closed weekends and national holidays. Visit Busan lists Sat 09:00–12:00, so call ahead. Bring your passport/ID for a first visit.",
+        "zh-Hant": "仁濟大學海雲臺白醫院地下 1 樓國際健康增進中心。提供外語（英・中・日）門診諮詢。依官方英文頁面：週一～五 08:30～17:00，週末與例假日休診。Visit Busan 資料卻寫週六 09:00～12:00，前往前請先電話確認。初診請攜帶護照或身分證件。"
+      },
+      "official_url": "https://paik.ac.kr/haeundae_eng/user/contents/view.do?menuNo=600011",
+      "category": "clinic",
+      "phone": "+82-51-797-0566",
+      "hours_text": {
+        "ko": "평일(월~금) 08:30~17:00 (외래 09:00~12:00·13:30~17:00) · 주말·공휴일 휴진 · 비짓부산은 토 09:00~12:00 표기",
+        "en": "Mon–Fri 08:30–17:00 (clinic 09:00–12:00, 13:30–17:00) · closed weekends and holidays · Visit Busan lists Sat 09:00–12:00",
+        "zh-Hant": "週一～五 08:30～17:00（門診 09:00～12:00・13:30～17:00）・週末與例假日休診・Visit Busan 標示週六 09:00～12:00"
+      },
+      "address_ko": "부산광역시 해운대구 해운대로 875 (좌동 1435)",
+      "source_name": "Haeundae Paik Hospital"
+    },
+    {
+      "type": "emergency",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.damc.or.kr/02/02_1_2017.php?chk=1&code=625000",
+        "note": "동아대학교병원 응급의학과 공식 안내 · E-Gen 2026-12-09 24시간 응급실"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": true,
+      "id": "help-donga-er",
+      "title": {
+        "ko": "동아대학교병원 권역응급의료센터 (24시간)",
+        "en": "Dong-A University Hospital Regional Emergency Center (24h)",
+        "zh-Hant": "東亞大學醫院區域急救醫療中心（24 小時）"
+      },
+      "body": {
+        "ko": "부산 서구 대신공원로 26. 보건복지부 지정 권역응급의료센터, 365일 24시간 응급진료. 응급 상황은 먼저 119에 전화하세요. 응급실 051-240-5300 / 대표 051-240-2000. 진료 가능 여부·병상은 방문 전 확인.",
+        "en": "26 Daesin-gongwon-ro, Seo-gu. Ministry-designated regional emergency medical center, 24/7. In an emergency call 119 first. ER 051-240-5300 / main 051-240-2000. Check bed and treatment availability before visiting.",
+        "zh-Hant": "釜山西區大新公園路 26。保健福祉部指定區域急救醫療中心，365 天 24 小時急診。緊急情況請先撥 119。急診室 051-240-5300／代表 051-240-2000。前往前請確認可否收治與病床狀況。"
+      },
+      "official_url": "https://www.damc.or.kr/02/02_1_2017.php?chk=1&code=625000",
+      "category": "er",
+      "phone": "051-240-5300",
+      "hours_text": {
+        "ko": "365일 24시간 응급진료",
+        "en": "24 hours, 365 days",
+        "zh-Hant": "365 天 24 小時急診"
+      },
+      "address_ko": "부산광역시 서구 대신공원로 26",
+      "source_name": "E-Gen · 동아대학교병원"
+    },
+    {
+      "type": "emergency",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://machim.kr/er/busan/seo",
+        "note": "국립중앙의료원 E-Gen 전국 응급의료기관 정보(2026-12-25 기준) 정리"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": true,
+      "id": "help-psu-er",
+      "title": {
+        "ko": "부산대학교병원 응급의료센터 (24시간)",
+        "en": "Pusan National University Hospital Emergency Center (24h)",
+        "zh-Hant": "釜山大學醫院急救醫療中心（24 小時）"
+      },
+      "body": {
+        "ko": "부산 서구 구덕로 179. 국립중앙의료원 E-Gen 분류상 '지역응급의료센터', 24시간 응급실 운영(2026-12-09 E-Gen 자료). 응급 상황은 먼저 119에 전화하세요. 응급실 051-240-7000. 진료 가능 여부는 방문 전 확인.",
+        "en": "179 Gudeok-ro, Seo-gu. Classified by E-Gen (National Emergency Medical Center) as a 'regional emergency medical center', ER open 24 hours (E-Gen, 9 Dec 2026). In an emergency call 119 first. ER 051-240-7000. Check availability before visiting.",
+        "zh-Hant": "釜山西區九德路 179。國立中央醫療院 E-Gen 分類為「區域急救醫療中心」，急診室 24 小時營運（E-Gen 2026-12-09 資料）。緊急情況請先撥 119。急診室 051-240-7000。前往前請確認可否收治。"
+      },
+      "official_url": "https://www.e-gen.or.kr",
+      "category": "er",
+      "phone": "051-240-7000",
+      "hours_text": {
+        "ko": "24시간 응급실 (E-Gen 2026-12-09 기준)",
+        "en": "ER 24 hours (E-Gen, 9 Dec 2026)",
+        "zh-Hant": "急診室 24 小時（E-Gen 2026-12-09 資料）"
+      },
+      "address_ko": "부산광역시 서구 구덕로 179",
+      "source_name": "E-Gen"
+    },
+    {
+      "type": "emergency",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.pharm114.or.kr/",
+        "note": "대한약사회 휴일지킴이약국 공식 사이트"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": false,
+      "id": "help-pharmacy",
+      "title": {
+        "ko": "휴일지킴이약국·심야약국 찾기",
+        "en": "Holiday & late-night pharmacy finder",
+        "zh-Hant": "假日與深夜藥局查詢"
+      },
+      "body": {
+        "ko": "대한약사회 휴일지킴이약국(pharm114.or.kr)에서 날짜·지역별 운영 약국을 확인하세요. 전화 119로도 문 연 약국을 안내받을 수 있어요. 광안리 야간: 세종약국(22:00~익일 01:00), 해운대: 센텀홍은약국(22:00~익일 01:00).",
+        "en": "Check the Korean Pharmaceutical Association's Holiday Pharmacy service (pharm114.or.kr) by date and district. Dial 119 for open pharmacies. Gwangalli late-night: Sejong Pharmacy (22:00–01:00); Haeundae: Centum Hongeun Pharmacy (22:00–01:00).",
+        "zh-Hant": "請於大韓藥師會「假日守護藥局」（pharm114.or.kr）依日期與地區查詢營業藥局，也可撥 119 查詢。廣安里夜間：世宗藥局（22:00～翌日 01:00）；海雲臺：Centum 弘恩藥局（22:00～翌日 01:00）。"
+      },
+      "official_url": "https://www.pharm114.or.kr/",
+      "category": "pharmacy",
+      "phone": null,
+      "hours_text": {
+        "ko": "약국마다 다름 · 휴일지킴이약국·E-Gen에서 당일 확인",
+        "en": "Varies by pharmacy · check on the day via pharm114 or E-Gen",
+        "zh-Hant": "各藥局不同・請於當日透過 pharm114 或 E-Gen 確認"
+      },
+      "source_name": "대한약사회"
+    },
+    {
+      "type": "emergency",
+      "site": [
+        "nowro"
+      ],
+      "lang": "ko",
+      "status": "checked",
+      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_by": "쿠키(공식 페이지 확인)",
+      "evidence": {
+        "kind": "official",
+        "url": "https://www.e-gen.or.kr/"
+      },
+      "expires_at": "2026-12-27T09:00:00+09:00",
+      "info_date": "2026-12-26",
+      "demo": false,
+      "ad": false,
+      "medical": true,
+      "id": "help-egen",
       "title": {
         "ko": "중앙응급의료센터 E-Gen",
         "en": "National Emergency Medical Center · E-Gen",
         "zh-Hant": "中央急救醫療中心 E-Gen"
       },
       "body": {
-        "ko": "병원·약국 공식 검색",
-        "en": "Official hospital and pharmacy search",
-        "zh-Hant": "醫院與藥局官方查詢"
+        "ko": "병원·약국 공식 검색 (응급실 실시간 병상·진료 제한 안내 포함).",
+        "en": "Official hospital and pharmacy search, including real-time ER beds and treatment restrictions.",
+        "zh-Hant": "醫院與藥局官方查詢（含急診室即時病床與收治限制資訊）。"
       },
-      "status": "unconfirmed",
-      "checked_at": null,
-      "checked_by": null,
-      "evidence": null,
-      "expires_at": null,
-      "info_date": "2026-12-25",
-      "demo": false,
-      "ad": false,
-      "medical": true,
+      "official_url": "https://www.e-gen.or.kr/",
       "category": "search",
       "phone": null,
       "hours_text": {
-        "ko": "방문 전 직접 확인하세요.",
-        "en": "Contact the facility before visiting.",
-        "zh-Hant": "出發前請自行向院所確認。"
+        "ko": "24시간 조회 가능",
+        "en": "Available 24 hours",
+        "zh-Hant": "24 小時可查詢"
       },
-      "source_name": "E-Gen",
-      "official_url": "https://www.e-gen.or.kr"
+      "source_name": "E-Gen"
     }
   ]
 }

@@ -9,7 +9,7 @@ nav.eat|먹거리|Eat|美食
 nav.go|이동|Go|交通
 nav.stay|숙소|Stay|住宿
 nav.help|도움|Help|求助
-nav.hosts|호스트 데모|Host demo|房東示範
+nav.hosts|호스트 미리보기|Host preview|房東預覽
 nav.address|택시 주소 카드|Taxi address card|計程車地址卡
 nav.departure|출국 타임라인|Departure timeline|離境時間表
 nav.main|주 메뉴|Main navigation|主選單
@@ -29,10 +29,20 @@ status.update|상태를 갱신했어요|Status updated|狀態已更新
 status.before|가기 전에 확인하세요|Check before you go|出發前請確認
 status.by|확인자|Checked by|確認人
 status.reviewer|쿠키(공식 페이지 확인)|Cookie (official site)|Cookie（官網查核）
+status.info|기준 정보|Reference info|基準資訊
+status.reviewerPublic|쿠키(공개 자료 확인)|Cookie (public sources)|Cookie（公開資料查核）
+go.info|관광안내소|Tourist info|觀光諮詢處
+go.pharmacy|약국·심야|Pharmacy|藥局・深夜
+food.halal|할랄|Halal|清真
+food.halalNo|불가|No|否
+food.halalSelf|자가 인증|Self-certified|自我認證
+food.halalFriendly|무슬림 프렌들리|Muslim-friendly|穆斯林友善
+food.vegOption|채식 조정 가능|Vegetarian option|可調整素食
+help.medicalTitle|응급·야간 의료 안내|Emergency & late-night care|緊急・夜間醫療資訊
 status.ad|광고|Ad|廣告
 demo.banner|시연용 샘플 · 실제 확인 아님|Demo sample · not verified|示範資料・未經確認
 demo.tag|샘플|Sample|範例
-demo.foot|시연용 샘플 · AI 생성 이미지 포함|Demo samples · Includes AI-generated images|示範資料・包含 AI 生成圖片
+demo.foot|AI 생성 이미지 포함|Includes AI-generated images|包含 AI 生成圖片
 demo.ai|AI 생성 이미지|AI-generated image|AI 生成圖片
 empty.none|아직 확인한 정보가 없어요|Nothing confirmed yet|尚無已確認資訊
 error|정보를 불러오지 못했어요|Couldn’t load the guide|無法載入資料
@@ -113,7 +123,7 @@ go.luggage|짐 보관|Luggage|行李寄放
 go.laundry|세탁|Laundry|洗衣
 go.exchange|환전·ATM|Exchange & ATM|換匯與 ATM
 go.taxrefund|택스리펀드|Tax refund|退稅
-go.transitCard|교통카드 충전|Transit top-up|交通卡加值
+go.transitCard|대중교통|Public transit|大眾運輸
 go.empty|이 분류는 조사 중입니다|We’re checking this category|此分類正在調查中
 go.sample|지도는 주변 업종을 검색합니다. 샘플 주소는 길찾기에 사용할 수 없습니다.|Maps search for nearby services. Sample addresses aren’t directions.|地圖搜尋附近同類服務。範例地址無法用於導航。
 go.fee|요금|Fees|費用
@@ -162,9 +172,9 @@ stay.quiet_hours|조용한 시간|Quiet hours|安靜時段
 stay.luggage|짐 보관|Luggage|行李寄放
 stay.host_contact|호스트 연락|Contact host|聯絡房東
 stay.approved|숙소 안내 기준일|Guest guide as of|住宿指南日期
-stay.long|유학생·가족이라면|Students and families|留學生與家庭
-stay.intro|유학·가족 동반으로 오래 지낸다면, 첫 주 생활 안내를 STAY B.에서 확인하세요.|Staying longer for study or with family? Find first-week essentials at STAY B.|若因留學或與家人長住，請至 STAY B. 查看第一週生活指南。
-stay.link|STAY B.로 이동|Visit STAY B.|前往 STAY B.
+stay.long|장기 체류 안내|Longer stays|長期住宿指南
+stay.intro|체류 기간에 필요한 생활 정보를 확인하세요.|Find practical information for your stay.|查看住宿期間所需的生活資訊。
+stay.link|생활 안내 보기|View local guide|查看生活指南
 stay.soon|준비 중|Coming soon|準備中
 help.title|긴급 전화와 도움|Emergency & help|緊急求助
 help.call_119|구급·소방|Ambulance & fire|救護與消防
@@ -173,19 +183,19 @@ help.call_1330|관광 통역·안내|Travel help & interpreting|旅遊諮詢與�
 help.call_051-120|부산시 민원 안내|Busan city helpline|釜山市民服務
 help.show|주변 사람에게 보여 주세요|Show someone nearby|請向身邊的人出示
 help.search|응급실·약국 검색|Find emergency rooms or pharmacies|搜尋急診室或藥局
-help.disclaimer|NOWRO는 병원을 소개·추천·예약하지 않습니다. 응급 상황은 119에 전화하세요. 진료 가능 여부는 방문 전에 직접 확인하세요.|NOWRO does not refer you to, recommend or book hospitals. In an emergency, call 119. Check availability directly before visiting.|NOWRO 不介紹、推薦或代約醫院。緊急情況請撥打 119。前往之前請自行確認能否看診。
-host.open|상태 바꿔 보기|Try changing a status|試著更改狀態
-host.intro|샘플 행사 상태와 대안을 바꿔 보세요. 새로고침하면 원래대로 돌아갑니다.|Try an event change and see the alternatives. Reload to restore all samples.|試著更改活動狀態並查看備案。重新整理即可還原。
-host.select|시연 행사|Sample event|示範活動
+help.disclaimer|NOWRO는 병원을 소개·추천·예약하거나 알선하지 않습니다. 아래는 공식 기관이 공개한 운영 정보이며, 응급 상황은 119에 전화하세요. 진료 가능 여부는 방문 전에 직접 확인하세요.|NOWRO does not refer you to hospitals, recommend them, book appointments or arrange care. The operating information below comes from official sources. In an emergency, call 119. Contact the facility directly before visiting to confirm it can see you.|NOWRO 不介紹、推薦、代約或仲介醫院。以下為官方機構公布的服務資訊。緊急情況請撥打 119。前往前請直接向院方確認是否可看診。
+host.open|행사 상태 미리보기|Preview event status|預覽活動狀態
+host.intro|행사를 선택해 상태와 대안을 미리 보세요. 변경 내용은 현재 브라우저 탭에서만 적용되며 새로고침하면 초기화됩니다.|Choose an event to preview its status and alternatives. Changes stay in this tab and reset on reload.|選擇活動以預覽狀態和備案。變更僅在此分頁生效，重新整理後即還原。
+host.select|미리 볼 행사|Event to preview|選擇預覽活動
 host.check|확인|Confirm|確認
 host.reason|변경·취소 사유|Reason for change or cancellation|變更或取消原因
 host.next|하루 뒤 보기|View a day later|查看隔天
 host.now|현재로 돌아가기|Back to now|返回現在
-host.empty|시연할 샘플이 없어요|No demo events available|沒有可示範的活動
+host.empty|미리 볼 행사가 없어요|No events to preview|目前沒有可預覽的活動
 host.choose|표시 상태|Display status|顯示狀態
 host.step1|시각과 근거를 함께 기록합니다.|Record the time and source.|記錄時間與依據。
 host.step2|일정이 바뀌면 사유를 남깁니다.|Explain what changed.|留下變更原因。
-host.step3|취소하면 대안 두 곳을 표시합니다.|Show two alternatives after a cancellation.|取消時顯示兩個備案。
+host.step3|취소하면 대안을 표시합니다.|Cancellations show alternative plans.|取消時顯示備案。
 host.draft|게시용 JSON 만들기|Prepare JSON for publication|建立發布用 JSON
 host.real|실제 행사|Public event|公開活動
 host.copy|게시용 JSON 복사|Copy JSON for publication|複製發布用 JSON
@@ -251,9 +261,9 @@ const states = ['checked','changed','cancelled','unconfirmed'];
 let db, route, stayCode, savedFocus, renderKey='', failed=false, rain=false, course='rain', category='luggage';
 let chosen='', tomorrow=false, pendingCourse=false, firstHero=true;
 const filters = new Set(), prices = new Set(), expanded = new Map(), edits = new Map();
-const visibleEvents = () => db.events.slice(0,6).map(i => i.demo && edits.get(i.id) || i);
+const visibleEvents = () => db.events.map(i => edits.get(i.id) || i);
 const activeStay = () => stayCode && db?.stays.find(s=>s.code===stayCode);
-const sampleEvents = () => visibleEvents().filter(i=>i.demo===true);
+const sampleEvents = () => visibleEvents();
 const hostNow = () => new Date(Date.now() + (tomorrow ? 86400000 : 0));
 const notice = text => { $('#announce').textContent=text; };
 try { stayCode = sessionStorage.getItem('nowro-stay'); } catch {}
@@ -274,12 +284,20 @@ const paths = {
   clock:'M21 12a9 9 0 1 0-18 0 9 9 0 1 0 18 0M12 7v5l3 2'
 };
 const icon = id => `<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[id]}"/></svg>`;
-const banner = () => `<div class="banner"><i class="dot"></i>${t('demo.banner')}</div>`;
+const hasDemo = rows => rows.some(i=>i?.demo===true);
+const banner = rows => rows && !hasDemo(rows)?'':`<div class="banner"><i class="dot"></i>${t('demo.banner')}</div>`;
 const info = date => `<span class="meta">${t('info')} ${esc(date||db.meta.info_date)}</span>`;
 const safeUrl = value => { try { const u=new URL(value); return u.protocol==='https:' && !u.username && !u.password ? u.href : ''; } catch { return ''; } };
 function external(url,label,context='') {
   const href = safeUrl(url);
   return href ? `<a class="external" target="_blank" rel="noopener noreferrer" href="${esc(href)}">${esc(label)}${icon('out')}<span class="sr"> ${esc(context)} · ${t('new')}</span></a>` : '';
+}
+function sourceLinks(i) {
+  const src=safeUrl(i.evidence?.url), official=safeUrl(i.official_url);
+  const name=i.title?.[lang] || i.title?.ko || '';
+  const links=external(src,t('source'),name)+
+    (official && official!==src?external(official,t('official'),name):'');
+  return stamp(i)+(links?`<div class="actions">${links}</div>`:'');
 }
 function maps(query) {
   const q = query ? encodeURIComponent(query) : '';
@@ -294,19 +312,25 @@ const title = label => `<h1 tabindex="-1">${label}</h1>`;
 const area = (html,cls='') => `<div class="wrap page ${cls}">${html}</div>`;
 const prop = (key,value) => `<div><dt>${key}</dt><dd>${value}</dd></div>`;
 function chip(item,d=new Date(),food=false) {
-  const state=statusOf(item,d), demo=item.demo!==false;
-  const real=!demo && state==='checked';
-  const word=t((food && ['cancelled','changed'].includes(state)?'food.':'status.')+state);
+  const demo=item.demo!==false;
+  const state=demo?'unconfirmed':statusOf(item,d);
+  const real=state==='checked';
+  const ref=!demo && state==='unconfirmed';
+  const word=demo?t('demo.tag')+' · '+t('status.unconfirmed'):
+    ref?t('status.info'):t((food && ['cancelled','changed'].includes(state)?'food.':'status.')+state);
   return `<span class="status ${real?'valid':''}" data-state="${state}" data-sample="${demo}">
-    ${demo || real ? '<i class="dot"></i>':''}${demo?t('demo.tag')+' · ':''}${icon(state)}${word}</span>${item.ad?` <b>${t('status.ad')}</b>`:''}`;
+    ${demo || real ? '<i class="dot"></i>':''}${icon(ref?'clock':state)}${word}</span>${item.ad?` <b>${t('status.ad')}</b>`:''}`;
 }
 function stamp(item,d=new Date()) {
+  if (item.demo===true) return '';
+  const reviewer=item.checked_by===STRINGS.ko['status.reviewer']?t('status.reviewer'):
+    item.checked_by===STRINGS.ko['status.reviewerPublic']?t('status.reviewerPublic'):esc(item.checked_by);
   const at=new Date(item.checked_at);
   if(item.status==='unconfirmed' && item.checked_at && at<=d && kstDay(at)===kstDay(d)) return '';
   if (!item.checked_at || !(at<=d) || !item.evidence?.kind || !item.checked_by) return '';
   return statusOf(item,d)==='unconfirmed'
     ? `<small>${t('status.last')} ${mmdd(at)}</small>`
-    : `<small>${clock(at)} KST · <span class="sr">${t('status.by')} </span><span>${item.checked_by==='쿠키(공식 페이지 확인)'?t('status.reviewer'):esc(item.checked_by)}</span></small>`;
+    : `<small>${clock(at)} KST · <span class="sr">${t('status.by')} </span><span>${reviewer}</span></small>`;
 }
 
 // The line drawing stays visible until a real local photo has loaded.
@@ -398,7 +422,7 @@ function bridge() {
 
 function rainContent(items) {
   const original=items.find(i=>i.weekday!=null)||items[0];
-  return `<div class="between"><h3>${t('planb.rain')}</h3>${banner()}</div>
+  return `<div class="between"><h3>${t('planb.rain')}</h3>${banner([rainPlan(),...alternativePlaces(rainPlan())])}</div>
     ${original?`<p>${t('planb.original')} · ${content(original.title)}</p>`:''}
     ${alternatives(rainPlan(),new Date(),true)}`;
 }
@@ -414,9 +438,10 @@ function alternatives(pb,d=new Date(),withPhoto=false) {
 }
 const rainPlan = () => db.planb.find(p=>p.trigger==='rain');
 function planPanel(plan,d) {
-  return `<div class="between"><h3>${t('planb.title')}</h3>${banner()}</div>${alternatives(plan,d)}`;
+  return `<div class="between"><h3>${t('planb.title')}</h3>${banner([plan,...alternativePlaces(plan)])}</div>${alternatives(plan,d)}`;
 }
-const eventPlan = (i,s) => db.planb.find(p=>i.planb_ids?.includes(p.id) && (s!=='cancelled'||p.trigger==='cancel')) ||
+const eventPlan = (i,s) => (i.demo===true && s==='cancelled' && db.planb.find(p=>p.trigger==='cancel')) ||
+ db.planb.find(p=>i.planb_ids?.includes(p.id) && (s!=='cancelled'||p.trigger==='cancel')) ||
  db.planb.find(p=>i.planb_ids?.includes(p.id));
 function eventRow(i,d=new Date(),preview=false) {
   const s=statusOf(i,d), plan=eventPlan(i,s), key=(preview?'host-':'ev-')+i.id;
@@ -426,7 +451,7 @@ function eventRow(i,d=new Date(),preview=false) {
   const detail=edits.get(i.id)?.reason;
   return `<article class="event" data-event="${esc(i.id)}">
     <div class="status-col">${chip(i,d)}${stamp(i,d)}</div>
-    <div class="event-copy"><h3>${name}</h3>${i.id==='ev-light'&&s==='checked'?`<p>${t('tour.checked')}</p>`:''}<p>${content(i.body)}</p>
+    <div class="event-copy"><h3>${name}</h3>${i.demo===false&&i.id==='ev-light'&&s==='checked'?`<p>${t('tour.checked')}</p>`:''}<p>${content(i.body)}</p>
     ${reason?`<p class="reason ${s}">${detail?'<span data-user-reason></span>':content(i.change_note)||t('status.'+s)}</p>`:''}
     ${s==='unconfirmed'?`<small>${t('status.before')} · ${info(i.info_date)}</small>`:''}
     ${source||i.official_url?`<div class="actions">${external(source,t('source'),label)}
@@ -441,7 +466,7 @@ function paintReasons() {
 function coursePanel() {
   const c=db.courses.find(x=>x.mode===course);
   if(!c?.stops.length) return `<p>${t('course.empty')}</p>${visit()}`;
-  return `<div class="route-grid"><div>${photo(c.image)}
+  return `<div class="route-grid"><div>${banner([c,...c.stops.map(s=>placeFor(s.place_id))])}${photo(c.image)}
     <h3>${content(c.title)}</h3><p>${content(c.body)}</p><strong>${t('course.total',Number(c.total_min))}</strong></div>
     <ol class="stops">${c.stops.map(stop=>{
       const p=placeFor(stop.place_id);
@@ -474,7 +499,7 @@ function today() {
           ${items.filter(i=>i.demo!==false).map(i=>eventRow(i)).join('')}</div>`:
           `<p>${t('empty.none')}</p>${visit()}${button('walk',t('courses'),'next')}`}
       </section>
-      <section id="courses" class="block"><div class="between"><h2>${t('courses')}</h2>${banner()}</div>
+      <section id="courses" class="block"><div class="between"><h2>${t('courses')}</h2></div>
         <div class="tabs" role="tablist" aria-label="${t('courses')}">
           ${modes.map(m=>`<button role="tab" data-mode="${m}" id="tab-${m}" tabindex="${m===course?0:-1}" aria-selected="${m===course}" aria-controls="walk-panel">${t('course.'+m)}</button>`).join('')}
           <i class="nav-ind"></i></div>
@@ -497,23 +522,27 @@ function foodMatches(i) {
   if(filters.has('allergy') && !langs.some(l=>i.allergen_note?.[l]?.trim())) return false;
   return values.every(k=>!filters.has(k) || (i[k]==null?unknown:!!i[k]));
 }
-const yn = value => t(value==null?'status.unconfirmed':value==='vegan'?'food.vegan':value?'yes':'no');
+const yn = value => t(value==null?'status.unconfirmed':value==='vegan'?'food.vegan':
+  value==='option'?'food.vegOption':value?'yes':'no');
+const halal = value => t(value===false?'food.halalNo':value==='self'?'food.halalSelf':
+  value==='friendly'?'food.halalFriendly':'status.unconfirmed');
 const won = value => [1,2,3].includes(value)?'₩'.repeat(value):t('status.unconfirmed');
 function foodList(list) {
   return list.length?list.map(i=>`<article class="listing">
     <div class="between">${chip(i,new Date(),true)}<b>${won(i.price_band)}</b></div>
     <h3>${content(i.title)}</h3><p>${content(i.body)}</p>
     <dl class="attributes">${values.map(k=>prop(t(rule(k)),yn(i[k]))).join('')}
+      ${prop(t('food.halal'),halal(i.halal))}
       ${prop(t('food.foreign'),yn(i.foreign_pay))}${prop(t('food.pay'),yn(i.wallet_pay))}${prop(t('food.book'),yn(i.reservation_no_local))}</dl>
     ${i.allergen_note?`<p class="note">${content(i.allergen_note)}</p>`:''}
-    <small>${info(i.info_date)} · ${t('food.staff')}</small>
+    <small>${info(i.info_date)} · ${t('food.staff')}</small>${sourceLinks(i)}
     <button class="btn" data-act="order" data-id="${esc(i.id)}">${t('food.order')}${icon('next')}</button>
   </article>`).join(''):`<div class="empty"><h3>${t('food.empty')}</h3><div class="actions">${button('reset-food',t('reset'))}${button('include',t('food.unknown'))}</div></div>`;
 }
 function eat() {
   const list=db.food.filter(foodMatches);
   const filterBtn=k=>`<button data-filter="${k}" aria-pressed="${filters.has(k)}">${t(k==='unknown'?'food.unknown':rule(k))}</button>`;
-  return area(`${title(t('food.title'))}${banner()}
+  return area(`${title(t('food.title'))}<div id="food-demo">${banner(list)}</div>
     <div class="filters"><fieldset><legend>${t('food.filter')}</legend>
       <div class="actions">${[...values,'allergy'].map(filterBtn).join('')}</div></fieldset>
     <fieldset><legend>${t('food.price')}</legend><div class="actions">
@@ -528,19 +557,22 @@ function updateFood() {
   const list=db.food.filter(foodMatches);
   for(const b of $$('[data-filter],[data-price]')) b.setAttribute('aria-pressed',b.dataset.filter?filters.has(b.dataset.filter):prices.has(+b.dataset.price));
   $('#count').textContent=t('food.results',list.length);
+  $('#food-demo').innerHTML=banner(list);
   refresh($('#foods'),foodList(list));
 }
 
-const categories=['luggage','laundry','exchange','taxrefund','transit'];
+const categories=['luggage','exchange','taxrefund','transit','info','pharmacy'];
 const addressBtn = () => button('address',t('address.show'),'next','btn primary');
 function serviceList() {
   const items=db.convenience.filter(i=>i.category===category || (category==='exchange' && i.category==='atm'));
-  return items.map(i=>`<article class="listing">
+  const note=hasDemo(items)?`${banner()}<small>${t('go.sample')}</small>`:'';
+  const cards=items.map(i=>`<article class="listing">
     ${chip(i)}<h3>${content(i.title)}</h3><p>${content(i.body)}</p>
     <dl class="attributes">${prop(t('go.fee'),content(i.fee_text))}${prop(t('go.hours'),content(i.hours_text))}</dl>
     ${info(i.info_date)}<p>${i.demo?t('address.sample'):esc(i.address_ko)}</p>
     <button class="link" data-act="copy-service" data-id="${esc(i.id)}">${icon('copy')}${t('address.copy')}</button>
-    ${maps(i.map_query)}</article>`).join('')||`<p>${t('go.empty')}</p>${visit()}`;
+    ${maps(i.map_query)}${sourceLinks(i)}</article>`).join('')||`<p>${t('go.empty')}</p>${visit()}`;
+  return `${note}<div class="list-grid">${cards}</div>`;
 }
 function go() {
   return area(`${title(t('go.title'))}<div class="tools">${addressBtn()}
@@ -553,9 +585,9 @@ function go() {
       ${['taxi','metro','bus'].map(k=>prop(t('go.'+k),t('go.'+k+'Info'))).join('')}</dl>
       <div class="actions">${external('https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140654','VISITKOREA')}${external(airportUrl,t('go.public'))}</div>
     </section></div>
-    <section class="block"><div class="between"><h2>${t('go.convenience')}</h2>${banner()}</div>
+    <section class="block"><div class="between"><h2>${t('go.convenience')}</h2></div>
       <div class="actions categories">${categories.map(k=>`<button aria-pressed="${category===k}" data-category="${k}">${t('go.'+(k==='transit'?'transitCard':k))}</button>`).join('')}</div>
-      <small>${t('go.sample')}</small><div class="list-grid" id="services">${serviceList()}</div></section>
+      <div id="services">${serviceList()}</div></section>
     <section class="block pass"><h2>Visit Busan Pass</h2>${info()}
       <dl>${[['24H','55,000'],['48H','85,000'],['BIG3','45,000'],['BIG5','65,000']].map(([k,v])=>prop(k,'₩'+v)).join('')}</dl>
       <p>${t('go.pass')}</p><div class="actions">${external('https://www.visitbusanpass.com/pass/',t('go.public'))}${button('walk',t('go.outside'),'next','link')}</div>
@@ -571,20 +603,36 @@ function phoneLinks() {
         ${e.language_url?`<div class="actions">${external(e.official_url,t('official'))}${external(e.language_url,'EN / 中文')}</div>`:''}`:''}</div>`;
   }).join('');
 }
+function medicalCard(i) {
+  const phone=String(i.phone||'').trim();
+  const tel=phone.replace(/[()\s-]/g,'');
+  return `<article class="listing">
+    ${chip(i)}<h3>${content(i.title)}</h3><p>${content(i.body)}</p>
+    <p>${content(i.hours_text)}</p>
+    ${/^\+?\d+$/.test(tel)?`<a class="btn" href="tel:${tel}">${icon('phone')}${esc(phone)}</a>`:''}
+    ${sourceLinks(i)}
+  </article>`;
+}
 function help() {
   const e=db.emergency.find(i=>i.category==='search');
+  const medical=db.emergency.filter(i=>['clinic','er','pharmacy'].includes(i.category));
   return area(`${title(t('help.title'))}${info()}<div class="phones">${phoneLinks()}</div>
     <section class="phrase"><h2>${t('help.show')}</h2><p lang="ko">119를 불러 주세요.</p></section>
     <section><h2>${t('help.search')}</h2>${external('https://www.e-gen.or.kr',content(e?.title)||'E-Gen')}
-    <p>${t('help.disclaimer')}</p>${external(db.emergency.find(i=>i.phone==='119')?.official_url,'VISITKOREA')}</section>`,'help');
+    ${external(db.emergency.find(i=>i.phone==='119')?.official_url,'VISITKOREA')}</section>
+    <section class="block"><h2>${t('help.medicalTitle')}</h2>
+      <p>${t('help.disclaimer')}</p>
+      <div class="list-grid">${medical.map(medicalCard).join('')}</div>
+    </section>`,'help');
 }
 function stayB() {
+  if (db.meta.feature_flags?.show_stayb !== true) return '';
   const rows=db.stayb.filter(i=>!i.medical && i.site.includes('stayb'));
   if(!rows.length) return '';
   const link=rows.find(i=>safeUrl(i.external_url) && statusOf(i)!=='cancelled')?.external_url;
   return `<section class="block stayb"><h2>${t('stay.long')}</h2><p>${t('stay.intro')}</p>${rows.some(i=>i.demo)?banner():''}
     <dl class="guide">${rows.map(i=>prop(esc(i.phase),`<strong>${content(i.title)}</strong> ${chip(i)}<p>${content(i.body)}</p>`)).join('')}</dl>
-    ${info(rows[0].info_date)}<div class="actions">${link?external(link,t('stay.link')):`<strong>STAY B. · ${t('stay.soon')}</strong>`}
+    ${info(rows[0].info_date)}<div class="actions">${link?external(link,t('stay.link')):`<strong>${t('stay.soon')}</strong>`}
     ${external(rows[0].official_url,t('official'))}</div></section>`;
 }
 function stay() {
@@ -759,17 +807,18 @@ function hostDialog(trigger) {
   hostPreview(true);
 }
 function hostPreview(reset=false) {
-  const item=sampleEvents().find(i=>i.id===chosen), d=hostNow();
+  const item=visibleEvents().find(i=>i.id===chosen), d=hostNow();
+  if (!item) return;
   if(reset) $('#reason').value=edits.get(item.id)?.reason||'';
   for(const b of $$('[data-set]')) b.setAttribute('aria-pressed',b.dataset.set===statusOf(item,d));
   const next=$('[data-act=tomorrow]');
   next.innerHTML=t(tomorrow?'host.now':'host.next')+icon('clock');
   next.setAttribute('aria-pressed',tomorrow);
-  refresh($('#preview'),`<small>${dayLabel(d)} KST</small>${eventRow(item,d,true)}`,'swap');
+  refresh($('#preview'),`<small>${dayLabel(d)} KST</small>${eventRow({...item,demo:true},d,true)}`,'swap');
   paintReasons();
 }
 function editState(s) {
-  const item=db.events.find(i=>i.id===chosen && i.demo===true);
+  const item=db.events.find(i=>i.id===chosen);
   if(!item || !states.includes(s)) return;
   tomorrow=false;
   const reason=$('#reason').value.trim();
@@ -917,14 +966,15 @@ function focusCourses() {
   el.focus({preventScroll:true});$('#courses').scrollIntoView({block:'start'});
 }
 function togglePlan(b) {
-  const row=b.closest('.event'), id=b.dataset.plan, state=$('.status',row).dataset.state;
+  const row=b.closest('.event'), id=b.dataset.plan;
+  const event=visibleEvents().find(i=>i.id===row.dataset.event);
+  const d=dialog.open?hostNow():new Date(), state=statusOf(event,d);
   const on=b.getAttribute('aria-expanded')!=='true', box=document.getElementById(id);
   expanded.set(id+'-'+state,on);
   b.setAttribute('aria-expanded',on);
   b.innerHTML=t(on?'planb.hide':'planb.action')+icon(on?'minus':'plus');
   box.hidden=!on;
-  const event=visibleEvents().find(i=>i.id===row.dataset.event);
-  box.innerHTML=on?planPanel(eventPlan(event,state),dialog.open?hostNow():new Date()):'';
+  box.innerHTML=on?planPanel(eventPlan(event,state),d):'';
   if(on) observe();
   const msg=on?t('planb.show',$$('article',box).length):t('planb.hide');
   if(dialog.open) $('#dialog-live').textContent=msg; else notice(msg);
@@ -963,7 +1013,7 @@ const actions={
   },
   wifi:b=>copyValue(b,activeStay().wifi_name),
   host:hostDialog,tomorrow:()=>{tomorrow=!tomorrow;hostPreview();},
-  'reset-host':()=>{edits.clear();expanded.clear();tomorrow=false;chosen=sampleEvents()[0].id;$('#host-item').value=chosen;hostPreview(true);},
+  'reset-host':()=>{edits.clear();expanded.clear();tomorrow=false;chosen=db.events[0]?.id||'';$('#host-item').value=chosen;hostPreview(true);},
   'publish-copy':draftCopy
 };
 document.addEventListener('click',e=>{
