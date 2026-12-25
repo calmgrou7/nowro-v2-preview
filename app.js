@@ -35,7 +35,7 @@ go.info|관광안내소|Tourist info|觀光諮詢處
 go.pharmacy|약국·심야|Pharmacy|藥局・深夜
 food.halal|할랄|Halal|清真
 food.halalNo|불가|No|否
-food.halalSelf|자가 인증|Self-certified|自我認證
+food.halalSelf|이용자 제보(미확인)|User report (unverified)|使用者回報（未確認）
 food.halalFriendly|무슬림 프렌들리|Muslim-friendly|穆斯林友善
 food.vegOption|채식 조정 가능|Vegetarian option|可調整素食
 help.medicalTitle|응급·야간 의료 안내|Emergency & late-night care|緊急・夜間醫療資訊
@@ -433,7 +433,7 @@ function alternativePlaces(pb) {
 function alternatives(pb,d=new Date(),withPhoto=false) {
   const options=alternativePlaces(pb);
   if(!options.length) return `<p>${t('planb.empty')}</p><div class="actions"><a href="tel:051-120">051-120</a><a href="tel:1330">1330</a></div>`;
-  return `<div class="options">${withPhoto?photo('rainy-cafe'):''}${options.map(p=>`<article>
+  return `${pb.body?`<p class="note">${content(pb.body)}</p>`:''}<div class="options">${withPhoto?photo('rainy-cafe'):''}${options.map(p=>`<article>
     ${chip(p,d)}<h4>${content(p.title)}</h4><p>${content(p.body)}</p>${maps(p.map_query)}</article>`).join('')}</div>`;
 }
 const rainPlan = () => db.planb.find(p=>p.trigger==='rain');
@@ -615,7 +615,7 @@ function medicalCard(i) {
 }
 function help() {
   const e=db.emergency.find(i=>i.category==='search');
-  const medical=db.emergency.filter(i=>['clinic','er','pharmacy'].includes(i.category));
+  const medical=db.emergency.filter(i=>['clinic','er','pharmacy'].includes(i.category) && !i.hidden);
   return area(`${title(t('help.title'))}${info()}<div class="phones">${phoneLinks()}</div>
     <section class="phrase"><h2>${t('help.show')}</h2><p lang="ko">119를 불러 주세요.</p></section>
     <section><h2>${t('help.search')}</h2>${external('https://www.e-gen.or.kr',content(e?.title)||'E-Gen')}

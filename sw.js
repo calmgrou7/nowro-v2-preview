@@ -1,6 +1,6 @@
 'use strict';
 // Cache version bumped with the NOWRO brand/logo update (2026-12-25) so no older CSS or icon copy stays.
-const CACHE_VERSION = 'nowro-v3-real-20261226';
+const CACHE_VERSION = 'nowro-v3-real-20261226b';
 // Only optional local photos are intercepted. Never store pages, data or requests.
 self.addEventListener('install', e => e.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', e => e.waitUntil(

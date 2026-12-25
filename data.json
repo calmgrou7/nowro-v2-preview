@@ -12,7 +12,8 @@
     "images_ready": true,
     "checked_at": "2026-12-26T07:50:00+09:00",
     "feature_flags": {
-      "show_stayb": false
+      "show_stayb": false,
+      "show_ihc": false
     },
     "data_sources_note": "2026-12-26 KST 공개 공식 페이지·공공데이터로 확인. 자세한 출처는 downloads/nowro-v3-tourist-service/07-cookie-real-data-verified.md",
     "counts": {
@@ -24,7 +25,11 @@
       "convenience": 20,
       "stays": 1,
       "stayb": 3,
-      "emergency": 9
+      "emergency": 9,
+      "source_tier": {
+        "primary": 50,
+        "secondary": 24
+      }
     }
   },
   "events": [
@@ -69,7 +74,8 @@
       ],
       "change_note": null,
       "start_date": "2026-11-28",
-      "end_date": "2027-01-10"
+      "end_date": "2027-01-10",
+      "source_tier": "primary"
     },
     {
       "type": "event",
@@ -119,7 +125,8 @@
       ],
       "change_note": null,
       "next_date": "2026-12-26",
-      "image": "drone-night"
+      "image": "drone-night",
+      "source_tier": "primary"
     },
     {
       "type": "event",
@@ -162,7 +169,8 @@
       ],
       "change_note": null,
       "start_date": "2026-12-31",
-      "end_date": "2026-12-31"
+      "end_date": "2026-12-31",
+      "source_tier": "primary"
     },
     {
       "type": "event",
@@ -202,7 +210,8 @@
       "planb_ids": [],
       "change_note": null,
       "start_date": "2026-12-20",
-      "end_date": "2028-01-01"
+      "end_date": "2028-01-01",
+      "source_tier": "primary"
     },
     {
       "type": "event",
@@ -242,7 +251,8 @@
       "planb_ids": [],
       "change_note": null,
       "start_date": "2026-12-11",
-      "end_date": "2027-03-28"
+      "end_date": "2027-03-28",
+      "source_tier": "primary"
     },
     {
       "type": "event",
@@ -270,9 +280,9 @@
         "zh-Hant": "F1963《尚-米榭爾・歐托尼耶：愛之迷宮》"
       },
       "body": {
-        "ko": "2026.8.28~12.31 · F1963 석천홀·달빛가든 · 10:00~18:00(입장 마감 17:30) · 월요일 휴관. 성인 10,000원·청소년 8,000원·어린이 6,000원(현장 구매 가능). 부산 첫 개인전, 약 100여 점. 수영구 구락로 123번길 20. 문의 051-756-1963.",
-        "en": "28 Aug – 31 Dec 2026 · F1963 Seokcheon Hall & Moonlight Garden · 10:00–18:00 (last entry 17:30) · closed Mondays. Adults ₩10,000, teens ₩8,000, children ₩6,000 (tickets at the door). First Busan solo show, about 100 works. 20 Gurak-ro 123beon-gil, Suyeong-gu. Tel 051-756-1963.",
-        "zh-Hant": "2026.8.28～12.31 · F1963 石泉廳・月光庭園 · 10:00～18:00（最後入場 17:30）・週一休館。成人 10,000 韓元、青少年 8,000 韓元、兒童 6,000 韓元（可現場購票）。釜山首場個展，約 100 件作品。水營區九樂路 123 街 20。洽詢 051-756-1963。"
+        "ko": "2026.8.28~12.31 · F1963 석천홀·달빛가든 · 10:00~18:00(입장 마감 17:30) · 월요일 휴관. 성인 10,000원·청소년 8,000원·어린이 6,000원(현장 구매 가능). 부산 첫 개인전, 약 100여 점. 수영구 구락로 123번길 20. 문의 051-756-1963. ※ 12/31 종료 — 1/1(금)부터는 이 전시를 내립니다.",
+        "en": "28 Aug – 31 Dec 2026 · F1963 Seokcheon Hall & Moonlight Garden · 10:00–18:00 (last entry 17:30) · closed Mondays. Adults ₩10,000, teens ₩8,000, children ₩6,000 (tickets at the door). First Busan solo show, about 100 works. 20 Gurak-ro 123beon-gil, Suyeong-gu. Tel 051-756-1963. Ends 31 Dec — remove from 1 Jan.",
+        "zh-Hant": "2026.8.28～12.31 · F1963 石泉廳・月光庭園 · 10:00～18:00（最後入場 17:30）・週一休館。成人 10,000 韓元、青少年 8,000 韓元、兒童 6,000 韓元（可現場購票）。釜山首場個展，約 100 件作品。水營區九樂路 123 街 20。洽詢 051-756-1963。※ 12/31 結束，1/1（五）起撤下。"
       },
       "official_url": "https://www.f1963.org/ko/?c=art&gbn=viewok&gp=1&ix=496&s=1&syear=2026",
       "weekday": null,
@@ -282,7 +292,8 @@
       "planb_ids": [],
       "change_note": null,
       "start_date": "2026-08-28",
-      "end_date": "2026-12-31"
+      "end_date": "2026-12-31",
+      "source_tier": "primary"
     },
     {
       "type": "event",
@@ -322,7 +333,8 @@
       "planb_ids": [],
       "change_note": null,
       "start_date": "2026-11-27",
-      "end_date": "2027-04-08"
+      "end_date": "2027-04-08",
+      "source_tier": "primary"
     },
     {
       "type": "event",
@@ -364,7 +376,8 @@
       ],
       "change_note": null,
       "start_date": "2026-12-04",
-      "end_date": "2027-01-31"
+      "end_date": "2027-01-31",
+      "source_tier": "primary"
     }
   ],
   "places": [
@@ -413,7 +426,8 @@
         "ko": "상시 개방 · 무료",
         "en": "Open at all times · free",
         "zh-Hant": "全天開放・免費"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -460,7 +474,8 @@
         "ko": "상시 개방 · 무료 · 금주구역",
         "en": "Open at all times · free · no alcohol",
         "zh-Hant": "全天開放・免費・禁酒區"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -468,7 +483,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
@@ -507,7 +522,8 @@
         "ko": "상시 개방 · 무료 (해안 계단·경사 주의)",
         "en": "Open at all times · free (mind the coastal steps)",
         "zh-Hant": "全天開放・免費（注意海岸階梯與坡度）"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -554,7 +570,8 @@
         "ko": "상시 개방 · 무료",
         "en": "Open at all times · free",
         "zh-Hant": "全天開放・免費"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -601,7 +618,8 @@
         "ko": "화~일 10:00~18:00 (입장 마감 17:00) · 월·1/1 휴관 · 한시 무료",
         "en": "Tue–Sun 10:00–18:00 (last entry 17:00) · closed Mon & 1 Jan · free for now",
         "zh-Hant": "週二～日 10:00～18:00（最後入場 17:00）・週一與 1/1 休館・限時免費"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -648,7 +666,8 @@
         "ko": "화~일 10:00~18:00 (입장 마감 17:30) · 월·1/1 휴관 · 무료",
         "en": "Tue–Sun 10:00–18:00 (last entry 17:30) · closed Mon & 1 Jan · free",
         "zh-Hant": "週二～日 10:00～18:00（最後入場 17:30）・週一與 1/1 休館・免費"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -695,7 +714,8 @@
         "ko": "10:00~18:00 (입장 마감 17:30) · 월요일 휴관",
         "en": "10:00–18:00 (last entry 17:30) · closed Mondays",
         "zh-Hant": "10:00～18:00（最後入場 17:30）・週一休館"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -742,7 +762,8 @@
         "ko": "09:00~22:00 (입장 마감 21:00) · 연중무휴",
         "en": "09:00–22:00 (last entry 21:00) · open daily",
         "zh-Hant": "09:00～22:00（最後入場 21:00）・全年無休"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -750,7 +771,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -789,7 +810,8 @@
         "ko": "평일 10:00~19:00 · 주말·공휴일 10:00~20:00 (입장 마감 1시간 전)",
         "en": "Weekdays 10:00–19:00 · weekends/holidays 10:00–20:00 (last entry 1 h before close)",
         "zh-Hant": "平日 10:00～19:00・週末與例假日 10:00～20:00（打烊前 1 小時停止入場）"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -797,7 +819,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -836,7 +858,8 @@
         "ko": "평일 10:00~19:00 · 주말 10:00~20:00 (입장 마감 1시간 전)",
         "en": "Weekdays 10:00–19:00 · weekends 10:00–20:00 (last entry 1 h before close)",
         "zh-Hant": "平日 10:00～19:00・週末 10:00～20:00（打烊前 1 小時停止入場）"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -844,7 +867,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -883,7 +906,8 @@
         "ko": "안내소·상점 09:00~17:00(11~2월) · 골목 상시 개방 · 무료",
         "en": "Info centre & shops 09:00–17:00 (Nov–Feb) · lanes open at all times · free",
         "zh-Hant": "服務中心與商店 09:00～17:00（11～2 月）・巷弄全天開放・免費"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -891,7 +915,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -930,7 +954,8 @@
         "ko": "상시 개방 · 무료",
         "en": "Open at all times · free",
         "zh-Hant": "全天開放・免費"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -977,7 +1002,8 @@
         "ko": "매일 04:30~19:20 (입장 마감 18:50) · 무료",
         "en": "Daily 04:30–19:20 (last entry 18:50) · free",
         "zh-Hant": "每日 04:30～19:20（最後入場 18:50）・免費"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -1024,7 +1050,8 @@
         "ko": "상시 개방 · 축제 점등 17:30~22:30",
         "en": "Open at all times · festival lights 17:30–22:30",
         "zh-Hant": "全天開放・慶典點燈 17:30～22:30"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -1032,7 +1059,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -1071,7 +1098,8 @@
         "ko": "점포별 상이 (예: 08:30~익일 02:00 / 10:00~23:00)",
         "en": "Varies by shop (e.g. 08:30–02:00 next day / 10:00–23:00)",
         "zh-Hant": "各店不同（例：08:30～翌日 02:00／10:00～23:00）"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -1118,7 +1146,8 @@
         "ko": "05:00~22:00 · 1·3·5째 화요일 휴무 (점포별 상이)",
         "en": "05:00–22:00 · closed 1st, 3rd, 5th Tuesdays (shops vary)",
         "zh-Hant": "05:00～22:00・每月第 1、3、5 個週二公休（各店不同）"
-      }
+      },
+      "source_tier": "primary"
     }
   ],
   "planb": [
@@ -1147,9 +1176,9 @@
         "zh-Hant": "雨天改去 Centum 室內行程"
       },
       "body": {
-        "ko": "비를 피해 실내 전시·온천으로 이동하세요. 부산시립미술관(월 휴관)·뮤지엄원·스파랜드 센텀시티(연중무휴).",
-        "en": "Move indoors to an exhibition or a spa: Busan Museum of Art (closed Mon), Museum One, Spa Land Centum City (daily).",
-        "zh-Hant": "改往室內展覽或溫泉：釜山市立美術館（週一休）、Museum One、Spa Land Centum City（全年無休）。"
+        "ko": "비를 피해 실내 전시·온천으로 이동하세요. 부산시립미술관(월 휴관)·뮤지엄원·스파랜드 센텀시티(연중무휴). ※ 월요일(12/28 등)은 부산시립미술관·F1963이 휴관이니 연중무휴인 뮤지엄원·스파랜드 센텀시티를 이용하세요.",
+        "en": "Move indoors to an exhibition or a spa: Busan Museum of Art (closed Mon), Museum One, Spa Land Centum City (daily). On Mondays (e.g. 28 Dec) the museum and F1963 are closed — use Museum One or Spa Land, open daily.",
+        "zh-Hant": "改往室內展覽或溫泉：釜山市立美術館（週一休）、Museum One、Spa Land Centum City（全年無休）。※ 週一（如 12/28）釜山市立美術館、F1963 休館，請改去全年無休的 Museum One 或 Spa Land。"
       },
       "trigger": "rain",
       "option_place_ids": [
@@ -1162,7 +1191,8 @@
         "ko": "비를 피해 실내 전시·온천으로 이동하세요.",
         "en": "Move indoors to an exhibition or a spa.",
         "zh-Hant": "改往室內展覽或溫泉。"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "planb",
@@ -1190,9 +1220,9 @@
         "zh-Hant": "強風・寒流時改往室內"
       },
       "body": {
-        "ko": "야외 행사·해변이 미끄럽고 바람이 강할 때는 스파랜드·뮤지엄원·아쿠아리움 같은 실내 시설이 안전해요.",
-        "en": "When winds are strong or the beach is icy, indoor venues such as Spa Land, Museum One and the aquarium are safer.",
-        "zh-Hant": "戶外活動與海灘濕滑、風大時，Spa Land、Museum One、水族館等室內設施較安全。"
+        "ko": "야외 행사·해변이 미끄럽고 바람이 강할 때는 스파랜드·뮤지엄원·아쿠아리움 같은 실내 시설이 안전해요. ※ 월요일엔 부산시립미술관이 휴관이니 연중무휴인 스파랜드·뮤지엄원·아쿠아리움을 이용하세요.",
+        "en": "When winds are strong or the beach is icy, indoor venues such as Spa Land, Museum One and the aquarium are safer. On Mondays Busan Museum of Art is closed — use Spa Land, Museum One or the aquarium (open daily).",
+        "zh-Hant": "戶外活動與海灘濕滑、風大時，Spa Land、Museum One、水族館等室內設施較安全。※ 週一釜山市立美術館休館，請去全年無休的 Spa Land、Museum One、水族館。"
       },
       "trigger": "wind",
       "option_place_ids": [
@@ -1205,7 +1235,8 @@
         "ko": "강풍·한파에는 실내 시설로 이동하세요.",
         "en": "In strong wind or cold, move to an indoor venue.",
         "zh-Hant": "強風・寒流時請改往室內設施。"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "planb",
@@ -1232,9 +1263,9 @@
         "zh-Hant": "活動取消時改看室內展覽"
       },
       "body": {
-        "ko": "행사가 취소되면 동네 미술관·전시관을 찾아보세요. 부산시립미술관·F1963·뮤지엄원·부산현대미술관.",
-        "en": "If the event is off, try a local museum or gallery: Busan Museum of Art, F1963, Museum One or MoCA Busan.",
-        "zh-Hant": "活動取消時可到附近美術館或展覽館：釜山市立美術館、F1963、Museum One、釜山現代美術館。"
+        "ko": "행사가 취소되면 동네 미술관·전시관을 찾아보세요. 부산시립미술관·F1963·뮤지엄원·부산현대미술관. ※ 월요일엔 F1963·부산시립미술관·부산현대미술관이 휴관이라 뮤지엄원·스파랜드 센텀시티가 대안이에요.",
+        "en": "If the event is off, try a local museum or gallery: Busan Museum of Art, F1963, Museum One or MoCA Busan. On Mondays F1963, the museum of art and MoCA Busan are closed — Museum One or Spa Land are the alternatives.",
+        "zh-Hant": "活動取消時可到附近美術館或展覽館：釜山市立美術館、F1963、Museum One、釜山現代美術館。※ 週一 F1963、釜山市立美術館、釜山現代美術館休館，改去 Museum One 或 Spa Land。"
       },
       "trigger": "cancel",
       "option_place_ids": [
@@ -1247,7 +1278,8 @@
         "ko": "행사가 취소되면 동네 미술관·전시관을 찾아보세요.",
         "en": "If the event is off, try a local museum or gallery.",
         "zh-Hant": "活動取消時可到附近美術館或展覽館。"
-      }
+      },
+      "source_tier": "primary"
     }
   ],
   "courses": [
@@ -1276,9 +1308,9 @@
         "zh-Hant": "雨天 Centum 室內路線"
       },
       "body": {
-        "ko": "부산시립미술관 → 뮤지엄원 → 스파랜드 센텀시티. 지하철 2호선 벡스코역~센텀시티역 사이 실내 위주.",
-        "en": "Busan Museum of Art → Museum One → Spa Land Centum City. Mostly indoors between BEXCO and Centum City stations on Line 2.",
-        "zh-Hant": "釜山市立美術館 → Museum One → Spa Land Centum City。以 2 號線 BEXCO 站至 Centum City 站之間的室內空間為主。"
+        "ko": "부산시립미술관 → 뮤지엄원 → 스파랜드 센텀시티. 지하철 2호선 벡스코역~센텀시티역 사이 실내 위주. ※ 12/28(월)은 부산시립미술관이 휴관이니 뮤지엄원 → 스파랜드 센텀시티만(둘 다 연중무휴)으로 가세요.",
+        "en": "Busan Museum of Art → Museum One → Spa Land Centum City. Mostly indoors between BEXCO and Centum City stations on Line 2. On Mon 28 Dec the museum of art is closed — do Museum One → Spa Land only (both open daily).",
+        "zh-Hant": "釜山市立美術館 → Museum One → Spa Land Centum City。以 2 號線 BEXCO 站至 Centum City 站之間的室內空間為主。※ 12/28（一）釜山市立美術館休館，只走 Museum One → Spa Land（皆全年無休）。"
       },
       "mode": "rain",
       "image": "rainy-cafe",
@@ -1300,7 +1332,8 @@
       "planb_ids": [
         "pb-rain",
         "pb-wind"
-      ]
+      ],
+      "source_tier": "primary"
     },
     {
       "type": "course",
@@ -1351,7 +1384,8 @@
       "planb_ids": [
         "pb-rain",
         "pb-wind"
-      ]
+      ],
+      "source_tier": "primary"
     },
     {
       "type": "course",
@@ -1378,9 +1412,9 @@
         "zh-Hant": "沿著燈光的夜晚散步"
       },
       "body": {
-        "ko": "광안리해수욕장 → 민락수변공원. 광안대교 야경과 토요일 드론쇼(19:00·21:00, 기상에 따라 변경)를 함께 봐요.",
-        "en": "Gwangalli Beach → Millak Waterfront Park. Gwangan Bridge lights plus the Saturday drone show (19:00 & 21:00, weather permitting).",
-        "zh-Hant": "廣安里海水浴場 → 民樂水邊公園。欣賞廣安大橋夜景與週六無人機秀（19:00、21:00，依天候可能變動）。"
+        "ko": "광안리해수욕장 → 민락수변공원. 광안대교 야경과 토요일 드론쇼(19:00·21:00, 기상에 따라 변경)를 함께 봐요. ※ 12/31(목)에는 23:50 카운트다운 특별공연(드론 3,000대·레이저)이 열려요.",
+        "en": "Gwangalli Beach → Millak Waterfront Park. Gwangan Bridge lights plus the Saturday drone show (19:00 & 21:00, weather permitting). On Thu 31 Dec there is a 23:50 countdown special show (3,000 drones and lasers).",
+        "zh-Hant": "廣安里海水浴場 → 民樂水邊公園。欣賞廣安大橋夜景與週六無人機秀（19:00、21:00，依天候可能變動）。※ 12/31（四）23:50 另有跨年特別演出（3,000 架無人機＋雷射）。"
       },
       "mode": "night",
       "image": "drone-night",
@@ -1398,7 +1432,8 @@
       "planb_ids": [
         "pb-rain",
         "pb-wind"
-      ]
+      ],
+      "source_tier": "primary"
     }
   ],
   "food": [
@@ -1459,7 +1494,8 @@
         "en": "One pork soup, please. Chili paste and salted shrimp on the side.",
         "zh-Hant": "請給我一碗豬肉湯飯，辣椒醬和蝦醬另外放。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -1518,7 +1554,8 @@
         "en": "One clear gomtang, please.",
         "zh-Hant": "請給我一碗清湯牛骨湯。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -1577,7 +1614,8 @@
         "en": "Two portions of galbisal tteokgalbi, please.",
         "zh-Hant": "請給我兩份牛小排牛肉餅。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -1585,7 +1623,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -1636,7 +1674,8 @@
         "en": "One cold noodle soup with the spicy sauce on the side, please.",
         "zh-Hant": "請給我一碗湯冷麵，辣醬另外放。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -1644,7 +1683,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -1695,7 +1734,8 @@
         "en": "One meat gukbap, please — without the spicy seasoning.",
         "zh-Hant": "請給我一碗豬肉湯飯，不要加辣醬。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -1703,7 +1743,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -1754,7 +1794,8 @@
         "en": "Cheongchun clam table for two, please — no cheese.",
         "zh-Hant": "請給我兩人份青春貝套餐，不要加起司。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -1762,7 +1803,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -1813,7 +1854,8 @@
         "en": "One chicken kebab, please. Is it halal?",
         "zh-Hant": "請給我一份雞肉烤肉串。這是清真的嗎？"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -1821,7 +1863,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -1872,7 +1914,8 @@
         "en": "One Busano cremesso, vegan please.",
         "zh-Hant": "請給我一杯 Busano Cremesso，改純素。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -1931,7 +1974,8 @@
         "en": "One of today's vegan dishes, your recommendation please.",
         "zh-Hant": "請給我一份今天推薦的純素料理。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -1990,7 +2034,8 @@
         "en": "One perilla-oil buckwheat noodle, please.",
         "zh-Hant": "請給我一碗紫蘇油蕎麥麵。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -2049,7 +2094,8 @@
         "en": "One Nagahama ramen, please — regular noodle firmness.",
         "zh-Hant": "請給我一碗長濱拉麵，麵條普通硬度。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -2108,7 +2154,8 @@
         "en": "One hitsumabushi set, please.",
         "zh-Hant": "請給我一份鰻魚三吃套餐。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -2167,7 +2214,8 @@
         "en": "One pure buckwheat naengmyeon and a tasting plate of beef, please.",
         "zh-Hant": "請給我一碗純蕎麥冷麵和一份嚐鮮白切肉。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "primary"
     },
     {
       "type": "place",
@@ -2175,7 +2223,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -2226,7 +2274,8 @@
         "en": "One pork gukbap, please.",
         "zh-Hant": "請給我一碗豬肉湯飯。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "secondary"
     },
     {
       "type": "place",
@@ -2234,7 +2283,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -2285,7 +2334,8 @@
         "en": "One portion of chilled jokbal, please.",
         "zh-Hant": "請給我一份涼拌豬腳。"
       },
-      "wallet_pay": null
+      "wallet_pay": null,
+      "source_tier": "secondary"
     }
   ],
   "convenience": [
@@ -2295,7 +2345,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -2331,7 +2381,8 @@
         "ko": "역 운영시간 05:00~24:00 (야간 출입 제한 시 짐을 꺼낼 수 없어요)",
         "en": "Station hours 05:00–24:00 (cannot retrieve bags when the station is closed)",
         "zh-Hant": "車站營業時間 05:00～24:00（夜間閉站時無法取件）"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "convenience",
@@ -2339,7 +2390,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -2375,7 +2426,8 @@
         "ko": "매일 09:00~22:00 (22:00 전에 찾아야 해요)",
         "en": "Daily 09:00–22:00 (collect before 22:00)",
         "zh-Hant": "每日 09:00～22:00（須於 22:00 前取件）"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "convenience",
@@ -2419,7 +2471,8 @@
         "ko": "역 운영시간 내 이용 (막차 후 출입 제한 — 현장 안내 확인)",
         "en": "Station hours only (closed after last train — check on site)",
         "zh-Hant": "僅於車站營業時間內使用（末班車後禁止出入—請看現場公告）"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "convenience",
@@ -2463,7 +2516,8 @@
         "ko": "역 운영시간 내 이용 (막차 후 출입 제한 — 현장 안내 확인)",
         "en": "Station hours only (closed after last train — check on site)",
         "zh-Hant": "僅於車站營業時間內使用（末班車後禁止出入—請看現場公告）"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "convenience",
@@ -2507,7 +2561,8 @@
         "ko": "매일 06:00~21:00 (토·일·공휴일 동일)",
         "en": "Daily 06:00–21:00 (same on weekends and holidays)",
         "zh-Hant": "每日 06:00～21:00（週末與例假日相同）"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "convenience",
@@ -2551,7 +2606,8 @@
         "ko": "매일 06:00~21:00 (연중무휴)",
         "en": "Daily 06:00–21:00 (every day)",
         "zh-Hant": "每日 06:00～21:00（全年無休）"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "convenience",
@@ -2595,7 +2651,8 @@
         "ko": "매일 09:00~19:30",
         "en": "Daily 09:00–19:30",
         "zh-Hant": "每日 09:00～19:30"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "convenience",
@@ -2639,7 +2696,8 @@
         "ko": "유인 06:30~21:00",
         "en": "Staffed 06:30–21:00",
         "zh-Hant": "人工 06:30～21:00"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "convenience",
@@ -2647,7 +2705,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -2683,7 +2741,8 @@
         "ko": "24시간",
         "en": "24 hours",
         "zh-Hant": "24 小時"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "convenience",
@@ -2691,7 +2750,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -2727,7 +2786,8 @@
         "ko": "24시간 무인 키오스크 있음 · 유인 창구 06:30~21:00",
         "en": "24 h kiosk · staffed desk 06:30–21:00",
         "zh-Hant": "設有 24 小時自助機・人工櫃檯 06:30～21:00"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "convenience",
@@ -2735,7 +2795,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -2771,7 +2831,8 @@
         "ko": "공항 출발 국제선 07:10~21:40 · 국내선 07:15~21:45",
         "en": "From airport: international 07:10–21:40 · domestic 07:15–21:45",
         "zh-Hant": "機場出發：國際線 07:10～21:40・國內線 07:15～21:45"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "convenience",
@@ -2779,7 +2840,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -2815,7 +2876,8 @@
         "ko": "공항 출발 국제선 07:20~21:30 · 국내선 07:25~21:35",
         "en": "From airport: international 07:20–21:30 · domestic 07:25–21:35",
         "zh-Hant": "機場出發：國際線 07:20～21:30・國內線 07:25～21:35"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "convenience",
@@ -2823,7 +2885,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -2859,7 +2921,8 @@
         "ko": "장산 방면 광안 00:20 · 해운대 00:32 / 양산 방면 광안 23:26 · 해운대 23:14",
         "en": "To Jangsan: Gwangalli 00:20 · Haeundae 00:32 / to Yangsan: Gwangalli 23:26 · Haeundae 23:14",
         "zh-Hant": "往萇山：廣安 00:20・海雲臺 00:32／往梁山：廣安 23:26・海雲臺 23:14"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "convenience",
@@ -2903,7 +2966,8 @@
         "ko": "공항역 사상 방면 00:10 · 가야대 방면 23:48",
         "en": "Airport Station: to Sasang 00:10 · to Gayadae 23:48",
         "zh-Hant": "機場站：往沙上 00:10・往加耶大 23:48"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "convenience",
@@ -2911,7 +2975,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -2947,7 +3011,8 @@
         "ko": "연중무휴 10:00~19:00 (7~8월 10:00~22:00)",
         "en": "Daily 10:00–19:00 (Jul–Aug 10:00–22:00)",
         "zh-Hant": "全年無休 10:00～19:00（7～8 月 10:00～22:00）"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "convenience",
@@ -2991,7 +3056,8 @@
         "ko": "연중무휴 09:00~18:00 (자료에 따라 08:30~19:00 표기)",
         "en": "Daily 09:00–18:00 (some sources 08:30–19:00)",
         "zh-Hant": "全年無休 09:00～18:00（部分資料標示 08:30～19:00）"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "convenience",
@@ -3035,7 +3101,8 @@
         "ko": "09:00~18:00 (설·추석 당일 휴무)",
         "en": "09:00–18:00 (closed Lunar New Year's Day and Chuseok)",
         "zh-Hant": "09:00～18:00（農曆新年與中秋當天休息）"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "convenience",
@@ -3079,7 +3146,8 @@
         "ko": "09:00~18:00 (설·추석 당일 휴무)",
         "en": "09:00–18:00 (closed Lunar New Year's Day and Chuseok)",
         "zh-Hant": "09:00～18:00（農曆新年與中秋當天休息）"
-      }
+      },
+      "source_tier": "primary"
     },
     {
       "type": "convenience",
@@ -3087,7 +3155,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -3123,7 +3191,8 @@
         "ko": "공공심야 22:00~익일 01:00 (월 21:00부터)",
         "en": "Late-night 22:00–01:00 (Mon from 21:00)",
         "zh-Hant": "公營深夜 22:00～翌日 01:00（週一 21:00 起）"
-      }
+      },
+      "source_tier": "secondary"
     },
     {
       "type": "convenience",
@@ -3131,7 +3200,7 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
       "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
@@ -3167,7 +3236,8 @@
         "ko": "공공심야 22:00~익일 01:00 (월~토 09:00부터)",
         "en": "Late-night 22:00–01:00 (Mon–Sat from 09:00)",
         "zh-Hant": "公營深夜 22:00～翌日 01:00（週一～六 09:00 起）"
-      }
+      },
+      "source_tier": "secondary"
     }
   ],
   "stays": [
@@ -3368,7 +3438,8 @@
         "en": "24 hours",
         "zh-Hant": "24 小時"
       },
-      "source_name": "VISITKOREA"
+      "source_name": "VISITKOREA",
+      "source_tier": "primary"
     },
     {
       "type": "emergency",
@@ -3407,7 +3478,8 @@
         "en": "24 hours",
         "zh-Hant": "24 小時"
       },
-      "source_name": "VISITKOREA"
+      "source_name": "VISITKOREA",
+      "source_tier": "primary"
     },
     {
       "type": "emergency",
@@ -3448,7 +3520,8 @@
       },
       "source_name": "VISITKOREA",
       "source_hours_24_url": "https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_3_1.jsp",
-      "source_hours_17_url": "https://www.kdca.go.kr/kdca/2777/subview.do"
+      "source_hours_17_url": "https://www.kdca.go.kr/kdca/2777/subview.do",
+      "source_tier": "primary"
     },
     {
       "type": "emergency",
@@ -3488,7 +3561,8 @@
         "en": "Mon–Fri 08:30–18:30 · English and Chinese 09:00–18:00 · closed public holidays",
         "zh-Hant": "週一～五 08:30～18:30・英語及中文 09:00～18:00・國定假日除外"
       },
-      "source_name": "Busan Metropolitan City"
+      "source_name": "Busan Metropolitan City",
+      "source_tier": "primary"
     },
     {
       "type": "emergency",
@@ -3521,6 +3595,7 @@
         "zh-Hant": "仁濟大學海雲臺白醫院地下 1 樓國際健康增進中心。提供外語（英・中・日）門診諮詢。依官方英文頁面：週一～五 08:30～17:00，週末與例假日休診。Visit Busan 資料卻寫週六 09:00～12:00，前往前請先電話確認。初診請攜帶護照或身分證件。"
       },
       "official_url": "https://paik.ac.kr/haeundae_eng/user/contents/view.do?menuNo=600011",
+      "hidden": true,
       "category": "clinic",
       "phone": "+82-51-797-0566",
       "hours_text": {
@@ -3529,7 +3604,8 @@
         "zh-Hant": "週一～五 08:30～17:00（門診 09:00～12:00・13:30～17:00）・週末與例假日休診・Visit Busan 標示週六 09:00～12:00"
       },
       "address_ko": "부산광역시 해운대구 해운대로 875 (좌동 1435)",
-      "source_name": "Haeundae Paik Hospital"
+      "source_name": "Haeundae Paik Hospital",
+      "source_tier": "primary"
     },
     {
       "type": "emergency",
@@ -3570,7 +3646,8 @@
         "zh-Hant": "365 天 24 小時急診"
       },
       "address_ko": "부산광역시 서구 대신공원로 26",
-      "source_name": "E-Gen · 동아대학교병원"
+      "source_name": "E-Gen · 동아대학교병원",
+      "source_tier": "primary"
     },
     {
       "type": "emergency",
@@ -3578,11 +3655,11 @@
         "nowro"
       ],
       "lang": "ko",
-      "status": "checked",
+      "status": "unconfirmed",
       "checked_at": "2026-12-26T07:50:00+09:00",
-      "checked_by": "쿠키(공식 페이지 확인)",
+      "checked_by": "쿠키(공개 자료 확인)",
       "evidence": {
-        "kind": "official",
+        "kind": "public_guide",
         "url": "https://machim.kr/er/busan/seo",
         "note": "국립중앙의료원 E-Gen 전국 응급의료기관 정보(2026-12-25 기준) 정리"
       },
@@ -3611,7 +3688,8 @@
         "zh-Hant": "急診室 24 小時（E-Gen 2026-12-09 資料）"
       },
       "address_ko": "부산광역시 서구 구덕로 179",
-      "source_name": "E-Gen"
+      "source_name": "E-Gen",
+      "source_tier": "secondary"
     },
     {
       "type": "emergency",
@@ -3651,7 +3729,8 @@
         "en": "Varies by pharmacy · check on the day via pharm114 or E-Gen",
         "zh-Hant": "各藥局不同・請於當日透過 pharm114 或 E-Gen 確認"
       },
-      "source_name": "대한약사회"
+      "source_name": "대한약사회",
+      "source_tier": "primary"
     },
     {
       "type": "emergency",
@@ -3690,7 +3769,8 @@
         "en": "Available 24 hours",
         "zh-Hant": "24 小時可查詢"
       },
-      "source_name": "E-Gen"
+      "source_name": "E-Gen",
+      "source_tier": "primary"
     }
   ]
 }
