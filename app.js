@@ -62,6 +62,7 @@ reset|초기화|Reset|重設
 map.naver|네이버 지도|Naver Map|Naver 地圖
 map.kakao|카카오맵|Kakao Map|Kakao 地圖
 board|오늘의 행사|What’s on|今日活動
+board.stale|오늘 확인한 항목은 없어요 · 지난 확인 {d}|Nothing confirmed today · Last checked {d}|今天沒有已確認的項目 · 上次確認 {d}
 weekly|정기 행사|Weekly schedule|每週活動
 winter|동절기 토요일 예정|Winter Saturdays · scheduled|冬季週六預定場次
 scheduled|예정 시간은 당일 진행을 보장하지 않습니다.|Scheduled times can change. Check the notice before leaving.|預定時間可能變動，出發前請查看公告。
@@ -443,15 +444,18 @@ function planPanel(plan,d) {
 const eventPlan = (i,s) => (i.demo===true && s==='cancelled' && db.planb.find(p=>p.trigger==='cancel')) ||
  db.planb.find(p=>i.planb_ids?.includes(p.id) && (s!=='cancelled'||p.trigger==='cancel')) ||
  db.planb.find(p=>i.planb_ids?.includes(p.id));
+const bodyLines = v => String(typeof v==='string'?v:(v?.[lang]||v?.[langs.find(l=>v?.[l])]||'')).split(' · ').map(s=>s.trim()).filter(Boolean).map(s=>`<span class="b-line">${esc(s)}</span>`).join('');
 function eventRow(i,d=new Date(),preview=false) {
   const s=statusOf(i,d), plan=eventPlan(i,s), key=(preview?'host-':'ev-')+i.id;
   const active = expanded.get(key+'-'+s) ?? (s==='cancelled');
   const name=content(i.title), reason=['changed','cancelled'].includes(s);
   const source = i.evidence?.url, label=i.title[lang]||i.title.ko;
   const detail=edits.get(i.id)?.reason;
+  const place = i.place_id ? placeFor(i.place_id) : null;
+  const area = place && place.id!=='pl-gwangalli' ? `<p class="event-place">${content(place.title)}</p>` : '';
   return `<article class="event" data-event="${esc(i.id)}">
     <div class="status-col">${chip(i,d)}${stamp(i,d)}</div>
-    <div class="event-copy"><h3>${name}</h3>${i.demo===false&&i.id==='ev-light'&&s==='checked'?`<p>${t('tour.checked')}</p>`:''}<p>${content(i.body)}</p>
+    <div class="event-copy">${area}<h3>${name}</h3>${i.demo===false&&i.id==='ev-light'&&s==='checked'?`<p>${t('tour.checked')}</p>`:''}<p class="event-body">${bodyLines(i.body)}</p>
     ${reason?`<p class="reason ${s}">${detail?'<span data-user-reason></span>':content(i.change_note)||t('status.'+s)}</p>`:''}
     ${s==='unconfirmed'?`<small>${t('status.before')} · ${info(i.info_date)}</small>`:''}
     ${source||i.official_url?`<div class="actions">${external(source,t('source'),label)}
@@ -479,6 +483,8 @@ function coursePanel() {
 function today() {
   const items=visibleEvents(), stay=activeStay();
   const all=items.length && items.every(i=>i.demo===false&&statusOf(i)==='checked');
+  const todayChecked=items.filter(i=>i.demo===false&&statusOf(i)==='checked').length;
+  const lastChecked=items.filter(i=>i.demo===false&&i.checked_at).map(i=>i.checked_at).sort().pop();
   const effects=firstHero?'intro':'';
   firstHero=false;
   const weekly=items.filter(i=>i.weekday!=null);
@@ -492,6 +498,7 @@ function today() {
     <div class="wrap">
       <section class="board"><div class="between board-title"><h2>${t('board')}</h2>
         <button id="rain" aria-pressed="${rain}" aria-controls="rain-plan" aria-expanded="${rain}">${icon('rain')}${t('planb.rain_button')}<i class="switch"></i></button></div>
+        ${items.length&&todayChecked===0&&lastChecked?`<p class="board-note">${icon('clock')}<span>${t('board.stale').replace('{d}',mmdd(new Date(lastChecked)))}</span></p>`:''}
         <div id="rain-plan" class="alt" ${rain?'':'hidden'}>${rain?rainContent(items):''}</div>
         ${items.length?`<div id="events" class="${rain?'muted':''}">
           ${items.filter(i=>i.demo===false).map(i=>eventRow(i)).join('')}
@@ -527,9 +534,12 @@ const yn = value => t(value==null?'status.unconfirmed':value==='vegan'?'food.veg
 const halal = value => t(value===false?'food.halalNo':value==='self'?'food.halalSelf':
   value==='friendly'?'food.halalFriendly':'status.unconfirmed');
 const won = value => [1,2,3].includes(value)?'₩'.repeat(value):t('status.unconfirmed');
+const priceBand = value => [1,2,3].includes(value)
+  ? `<span class="price-band">${t('food.price')} ${won(value)}</span>`
+  : `<span class="price-band is-unknown">${won(value)}</span>`;
 function foodList(list) {
   return list.length?list.map(i=>`<article class="listing">
-    <div class="between">${chip(i,new Date(),true)}<b>${won(i.price_band)}</b></div>
+    <div class="between">${chip(i,new Date(),true)}${priceBand(i.price_band)}</div>
     <h3>${content(i.title)}</h3><p>${content(i.body)}</p>
     <dl class="attributes">${values.map(k=>prop(t(rule(k)),yn(i[k]))).join('')}
       ${prop(t('food.halal'),halal(i.halal))}

@@ -66,6 +66,13 @@ main {min-height:64svh}
 .status[data-state=unconfirmed] {border-color:#8E9AA0}
 .status-col {display:flex; flex-direction:column; align-items:flex-start; gap:8px}
 .status-col small {font-size:14px; max-width:100%}
+.board-note {display:flex; align-items:center; gap:6px; margin:-6px 0 16px; font-size:14px; font-weight:400; line-height:1.5; color:var(--muted)}
+.board-note .icon {width:16px; height:16px}
+.price-band {display:inline-flex; align-items:center; color:var(--muted); font-size:14px; font-weight:600; line-height:1.35; letter-spacing:0; white-space:nowrap}
+.price-band.is-unknown {color:var(--muted)}
+.event-copy .event-place {font-size:13px; font-weight:600; line-height:1.4; letter-spacing:0; color:var(--muted); margin:0 0 2px}
+.event-body .b-line {display:block}
+.event-body .b-line + .b-line {margin-top:4px}
 #top,#nav {position:fixed; top:0; height:var(--head); background:var(--bg); z-index:10}
 #top {left:0; right:0; border-bottom:1px solid var(--rule)}
 .mast {height:100%; display:flex; align-items:center; justify-content:space-between; gap:8px}
@@ -265,10 +272,10 @@ summary {display:list-item; padding:12px 0}
   .hero h1,.hero h1:not(:lang(en)) {font-size:clamp(44px,13vw,68px); margin:6px 0; line-height:1.15}
   .where,.date {font-size:15px}
   .scene {margin:0 auto; width:min(100%,470px); padding-bottom:8px}
-  .hero-photo img {aspect-ratio:4/5}
-  .hero-photo {max-height:46svh}
-  .photo.hero-photo {margin:16px 0 8px}
-  .hero-photo img {max-height:46svh; width:auto; max-width:100%; margin-inline:auto}
+  .hero-photo img {aspect-ratio:16/10}
+  .hero-photo {max-height:34svh}
+  .photo.hero-photo {margin:14px 0 6px}
+  .hero-photo img {max-height:34svh; width:auto; max-width:100%; margin-inline:auto}
   .board-title {padding:26px 0 16px; gap:10px}
   .board-title h2 {font-size:clamp(24px,6.9vw,30px)}
   #rain {font-size:14px; gap:7px; padding:9px 10px; min-width:44px}
@@ -285,8 +292,12 @@ summary {display:list-item; padding:12px 0}
   .options .photo {width:100%}
   .tabs button {padding:12px 4px; font-size:16px; flex:1}
   .tabs {margin-block:22px}
-  .filters {gap:18px}
-  .filters button,.categories button,[data-filter=unknown] {font-size:15px; padding:10px 12px}
+  .filters {gap:12px 24px; margin:14px 0 10px}
+  .filters legend {font-size:15px; margin-bottom:6px}
+  .filters button,.categories button,[data-filter=unknown] {font-size:15px; padding:8px 12px}
+  .filters ~ small {margin-top:8px}
+  .caution {padding:12px 14px; margin:14px 0; font-size:15px}
+  #count {font-size:22px; margin:20px 0 8px}
   .tools .btn {width:100%}
   .actions .external {font-size:14px}
   .tools {margin-bottom:38px}
