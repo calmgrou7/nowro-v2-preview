@@ -3,19 +3,19 @@
     "schema": "3.0",
     "demo_notice": true,
     "timezone": "Asia/Seoul",
-    "info_date": "2026-12-26",
+    "info_date": "2026-12-29",
     "languages": [
       "ko",
       "en",
       "zh-Hant"
     ],
     "images_ready": true,
-    "checked_at": "2026-12-26T07:50:00+09:00",
+    "checked_at": "2026-12-29T18:40:00+09:00",
     "feature_flags": {
       "show_stayb": false,
       "show_ihc": false
     },
-    "data_sources_note": "2026-12-26 KST 공개 공식 페이지·공공데이터로 확인. 자세한 출처는 downloads/nowro-v3-tourist-service/07-cookie-real-data-verified.md",
+    "data_sources_note": "2026-12-29 18:40 KST 공식 1차 출처(문화체육관광부·수영구·부산시·각 기관)로 행사 8건·문화시설 3곳·기상특보 재확인. 나머지 고정 정보는 2026-12-26 확인값 유지.",
     "counts": {
       "events": 8,
       "places": 16,
@@ -40,15 +40,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
-        "url": "https://www.haeundae.go.kr/index.do?menuCd=DOM_000000309006001000",
-        "note": "해운대구청 문화관광 빛축제 소개(최종수정 2026-11-09)"
+        "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=13&pSeq=12038",
+        "note": "문화체육관광부 지역축제(2026.11.28~2027.1.10, 18:00~23:00, 무료, 해운대스퀘어·해운대해수욕장) · 해운대구청 페이지는 2026-12-29 접속 시간초과(504)"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -84,15 +84,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
         "url": "https://www.gwangallimdrone.co.kr/notice",
-        "note": "12월 공연 프로그램 안내(2026-11-26) · 최신 공지 2026-12-22, 07:40 기준 취소 공지 없음"
+        "note": "공지 목록 2026-12-29 18:40 기준 최신 공지 2026-12-22(도시철도 연장) · 취소 공지 없음 · 동절기(10~2월) 19:00·21:00(동절기 공연시간 변경안내) · 12월 프로그램(2026-11-26) · 1월 프로그램 미공지"
       },
-      "expires_at": "2026-12-26T12:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -103,9 +103,9 @@
         "zh-Hant": "廣安里 M 無人機燈光秀"
       },
       "body": {
-        "ko": "동절기 매주 토요일 19:00·21:00 (오늘 12/26 주제 '산타와 친구들, 미션 클리어!'). 기상청 강풍주의보 04:00 발효(해제 예고 15~18시). 07:40 기준 공식 누리집에 취소 공지 없음 — 당일 지연·취소될 수 있어요. 12/31(목) 23:50 카운트다운 특별공연(드론 3,000대·레이저, 30분). 문의 수영구청 관광스포츠과 051-610-6518.",
-        "en": "Winter Saturdays at 19:00 and 21:00 (26 Dec theme: 'Santa and Friends, Mission Clear!'). A strong-wind advisory took effect at 04:00 and is due to lift 15:00–18:00. No cancellation notice on the official site as of 07:40 — the show may be delayed or cancelled today. 31 Dec 23:50 countdown special show (3,000 drones + laser, 30 min). Tel 051-610-6518.",
-        "zh-Hant": "冬季每週六 19:00、21:00（12/26 主題「聖誕老人與朋友們，任務完成！」）。強風注意報於 04:00 生效（預計 15~18 時解除）。截至 07:40 官方網站尚無取消公告——當天可能延遲或取消。12/31（四）23:50 跨年特演（3,000 架無人機＋雷射，30 分鐘）。洽詢 051-610-6518。"
+        "ko": "동절기 매주 토요일 19:00·21:00 (10월~2월). 12월 공연(12/26 '산타와 친구들, 미션 클리어!')은 끝났고 1월 프로그램은 아직 공지 전이에요. 다음 공연은 12/31(목) 23:50 카운트다운 특별공연(드론 3,000대·레이저, 1회). 12/29 18:40 기준 누리집 최신 공지 12/22 · 취소 공지 없음. 우천·강풍 등 기상 상황에 따라 하루 전 또는 당일 취소·지연될 수 있어요. 문의 수영구청 관광스포츠과 051-610-6518.",
+        "en": "Winter Saturdays at 19:00 and 21:00 (Oct–Feb). The December programme ended on 26 Dec ('Santa and Friends, Mission Clear!'); the January programme is not posted yet. Next show: 31 Dec (Thu) 23:50 countdown special (3,000 drones and lasers, one show only). As of 18:40 on 29 Dec the latest notice is 22 Dec and there is no cancellation notice. Rain, strong wind or other weather may cancel or delay the show a day before or on the day. Tel 051-610-6518.",
+        "zh-Hant": "冬季每週六 19:00、21:00（10 月～2 月）。12 月節目（12/26「聖誕老人與朋友們，任務完成！」）已結束，1 月節目尚未公告。下一場為 12/31（四）23:50 跨年特演（3,000 架無人機＋雷射，僅 1 場）。截至 12/29 18:40 官網最新公告為 12/22，無取消公告。雨天、強風等天氣狀況可能於前一天或當天取消、延遲。洽詢 051-610-6518。"
       },
       "official_url": "https://www.gwangallimdrone.co.kr/notice",
       "weekday": 6,
@@ -124,7 +124,7 @@
         "pb-rain"
       ],
       "change_note": null,
-      "next_date": "2026-12-26",
+      "next_date": "2026-12-31",
       "image": "drone-night",
       "source_tier": "primary"
     },
@@ -135,15 +135,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
         "url": "https://www.gwangallimdrone.co.kr/notice/gwanganri-m-deuronxreijeosyo-12weol-31il-mog-saehae-kaunteudaun-teugbyeol-gongyeon-annae",
-        "note": "「광안리 M 드론×레이저쇼」 12월 31일(목) 새해 카운트다운 특별 공연 안내(2026-12-17) · 도시철도 연장 안내(2026-12-22) · 수영구 보도자료(2026-12-21)"
+        "note": "새해 카운트다운 특별 공연 안내(2026-12-17, 12/31 23:50 1회) · 도시철도 연장 안내(2026-12-22) · 차량통제·Wi-Fi 시각은 부산시보(2026-12-23)·수영구 보도자료 기준(공지 본문 시간 칸은 양식 문구로 비어 있음)"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -154,9 +154,9 @@
         "zh-Hant": "2027 廣安里跨年倒數"
       },
       "body": {
-        "ko": "12.31(목) 23:50 광안리 해변 · 드론 3,000대·레이저·광안대교 경관조명 30분. 23:00~01:00 광안해변로 일부 차량 통제(광안리 SUP존 앞 삼거리~민락회타운). 21:00~01:00 해변 공공·무료 Wi-Fi 중단. 부산 도시철도 전 구간 1시간 30분 연장 — 2호선 광안역 기준 양산중앙행 01:10·장산행 01:47:30. 안내방송 6개 외국어.",
-        "en": "31 Dec 23:50 at Gwangalli Beach · 3,000 drones, lasers and Gwangan Bridge lights for 30 min. Road closures 23:00–01:00 on Gwanganhaebyeon-ro (SUP zone junction to Millak Raw Fish Town). Public and free Wi-Fi off 21:00–01:00 around the beach. All metro lines run 90 min longer — from Gwangalli Station: to Yangsan Jungang 01:10, to Jangsan 01:47:30. Announcements in 6 foreign languages.",
-        "zh-Hant": "12/31（四）23:50 廣安里海灘 · 3,000 架無人機、雷射與廣安大橋景觀照明共 30 分鐘。23:00～01:00 廣安海邊路部分路段交通管制（廣安里 SUP 區前三角路口～民樂生魚片城）。21:00～01:00 海灘周邊公共與免費 Wi-Fi 暫停。釜山地鐵全線延長 90 分鐘——2 號線廣安站往梁山中央 01:10、往萇山 01:47:30。提供 6 種外語廣播。"
+        "ko": "12.31(목) 23:50 광안리 해변 · 드론 3,000대·레이저·광안대교 경관조명 30분. 23:00~01:00 광안해변로 일부 차량 통제(광안리 SUP존 앞 삼거리~민락회타운). 21:00~01:00 해변 공공·무료 Wi-Fi 중단. 부산 도시철도 전 구간 1시간 30분 연장 — 2호선 광안역 기준 양산중앙행 01:10·장산행 01:47:30. 안내방송 6개 외국어. 우천·강풍 등 기상 상황에 따라 하루 전 또는 당일 취소·지연될 수 있어요.",
+        "en": "31 Dec 23:50 at Gwangalli Beach · 3,000 drones, lasers and Gwangan Bridge lights for 30 min. Road closures 23:00–01:00 on Gwanganhaebyeon-ro (SUP zone junction to Millak Raw Fish Town). Public and free Wi-Fi off 21:00–01:00 around the beach. All metro lines run 90 min longer — from Gwangalli Station: to Yangsan Jungang 01:10, to Jangsan 01:47:30. Announcements in 6 foreign languages. Rain, strong wind or other weather may cancel or delay the show a day before or on the day.",
+        "zh-Hant": "12/31（四）23:50 廣安里海灘 · 3,000 架無人機、雷射與廣安大橋景觀照明共 30 分鐘。23:00～01:00 廣安海邊路部分路段交通管制（廣安里 SUP 區前三角路口～民樂生魚片城）。21:00～01:00 海灘周邊公共與免費 Wi-Fi 暫停。釜山地鐵全線延長 90 分鐘——2 號線廣安站往梁山中央 01:10、往萇山 01:47:30。提供 6 種外語廣播。雨天、強風等天氣狀況可能於前一天或當天取消、延遲。"
       },
       "official_url": "https://www.gwangallimdrone.co.kr/notice/gwanganri-m-deuronxreijeosyo-12weol-31il-mog-saehae-kaunteudaun-teugbyeol-gongyeon-annae",
       "weekday": null,
@@ -179,15 +179,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
         "url": "http://art.busan.go.kr/tblTsite07Display/viewFutureClient.nm?id=20261218094441632",
-        "note": "부산시립미술관 예정전시 안내(재개관 프로젝트 — 유토피안 스테이션)"
+        "note": "부산시립미술관 예정전시(2026.12.20~2028.1.1) · 관람안내(화~일 10:00~18:00, 월·1/1 휴관, 한시 무료)"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -220,15 +220,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
         "url": "https://busandabom.net/play/view.nm?lang=ko&menuCd=8&res_no=2026120001&url=play",
-        "note": "부산문화포털 다봄 전시 안내"
+        "note": "부산문화포털 다봄 전시 안내(2026.12.11~2027.3.28, 화~일 10:00~18:00, 무료) · 부산현대미술관 공식 전시 페이지 확인"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -243,7 +243,7 @@
         "en": "'The Labor of Reading the World' 11 Dec 2026 – 28 Mar 2027 (61 artists/teams, about 250 works) · 'Busan MoCA Platform: Symbiotic Weaving' 11 Dec 2026 – 7 Mar 2027. Tue–Sun 10:00–18:00 (last entry 17:30) · closed Mondays and 1 Jan (if Monday is a holiday, closed the next day) · free. 1191 Nakdongnam-ro, Saha-gu. Tel 051-220-7341.",
         "zh-Hant": "《世界如何被閱讀》2026.12.11～2027.3.28（61 組藝術家、約 250 件作品）・《2026 釜山現代美術館平台：共生織造》2026.12.11～2027.3.7。週二～日 10:00～18:00（最後入場 17:30）・週一與 1/1 休館（週一遇例假日則次日休館）・免費。沙下區洛東南路 1191。洽詢 051-220-7341。"
       },
-      "official_url": "https://busandabom.net/play/view.nm?lang=ko&menuCd=8&res_no=2026120001&url=play",
+      "official_url": "https://www.busan.go.kr/moca/exhibition01/1762023",
       "weekday": null,
       "sessions": [],
       "sessions_override": {},
@@ -261,15 +261,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
         "url": "https://www.f1963.org/ko/?c=art&gbn=viewok&gp=1&ix=496&s=1&syear=2026",
-        "note": "F1963 공식 전시 안내"
+        "note": "F1963 공식 전시 안내(2026.8.28~12.31, 10:00~18:00 입장마감 17:30, 월 휴관)"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -302,15 +302,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
         "url": "https://dureraum.org/bcc/ccontents/view.do?contentsCode=20261111002&rbsIdx=39",
-        "note": "영화의전당 공연·전시 일정"
+        "note": "영화의전당 공식 공연일정(2026.11.27~2027.4.8, 10:00~19:00, 휴관 2027.2.7)"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -343,15 +343,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
         "url": "https://visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204012000000",
-        "note": "Visit Busan 축제·행사 안내"
+        "note": "Visit Busan 축제·행사(2026.12.04~2027.01.31, 17:30~22:30, 중구 광복로·광복중앙로 일원)"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -362,9 +362,9 @@
         "zh-Hant": "2026 光復路冬季光之樹慶典"
       },
       "body": {
-        "ko": "2026.12.4~2027.1.31 · 17:30~22:30 · 광복로·광복중앙로 일원(부산 중구 광복로 72-1) · 무료. 대형 미디어 트리·빛 조형물·버스킹. 문의 중구청 051-600-4085.",
-        "en": "4 Dec 2026 – 31 Jan 2027 · 17:30–22:30 · Gwangbok-ro and Gwangbok Jungang-ro (72-1 Gwangbok-ro, Jung-gu) · free. Giant media tree, light installations and busking. Tel Jung-gu Office 051-600-4085.",
-        "zh-Hant": "2026.12.4～2027.1.31 · 17:30～22:30 · 光復路與光復中央路一帶（中區光復路 72-1）· 免費。大型媒體樹、燈光造景與街頭表演。洽詢中區廳 051-600-4085。"
+        "ko": "2026.12.4~2027.1.31 · 17:30~22:30 · 광복로·광복중앙로 일원 · 무료. 대형 미디어 트리·빛 조형물·버스킹. 문의 중구청 051-600-4085.",
+        "en": "4 Dec 2026 – 31 Jan 2027 · 17:30–22:30 · Gwangbok-ro and Gwangbok Jungang-ro · free. Giant media tree, light installations and busking. Tel Jung-gu Office 051-600-4085.",
+        "zh-Hant": "2026.12.4～2027.1.31 · 17:30～22:30 · 光復路與光復中央路一帶 · 免費。大型媒體樹、燈光造景與街頭表演。洽詢中區廳 051-600-4085。"
       },
       "official_url": "https://litt.ly/gwangbok_treefestival",
       "weekday": null,
@@ -580,14 +580,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
-        "url": "http://art.busan.go.kr/tblTsite07Display/viewFutureClient.nm?id=20261218094441632"
+        "url": "https://art.busan.go.kr/index.nm?menuCd=1",
+        "note": "부산시립미술관 공식 관람안내(화~일 10:00~18:00, 월·1/1 휴관, 한시 무료)"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -628,14 +629,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
-        "url": "https://busandabom.net/play/view.nm?lang=ko&menuCd=8&res_no=2026120001&url=play"
+        "url": "https://www.busan.go.kr/moca/show01",
+        "note": "부산현대미술관 공식 관람안내(화~일 10:00~18:00, 월·1/1 휴관, 무료)"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -650,7 +652,7 @@
         "en": "1191 Nakdongnam-ro, Saha-gu. Tue–Sun 10:00–18:00 (last entry 17:30), closed Mon & 1 Jan, free. On Eulsukdo island; from Hadan Station take a bus.",
         "zh-Hant": "沙下區洛東南路 1191。週二～日 10:00～18:00（最後入場 17:30），週一與 1/1 休館，免費。位於乙淑島，大眾運輸請於下端站轉乘公車。"
       },
-      "official_url": "https://busandabom.net/play/view.nm?lang=ko&menuCd=8&res_no=2026120001&url=play",
+      "official_url": "https://www.busan.go.kr/moca/exhibition01/1762023",
       "category": "art",
       "address_ko": "부산광역시 사하구 낙동남로 1191",
       "map_query": "부산현대미술관",
@@ -676,14 +678,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
-        "url": "https://www.f1963.org/ko/"
+        "url": "https://www.f1963.org/ko/?c=art&gbn=viewok&gp=1&ix=496&s=1&syear=2026",
+        "note": "F1963 공식 전시 안내(10:00~18:00 입장마감 17:30, 월 휴관)"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -1176,9 +1179,9 @@
         "zh-Hant": "雨天改去 Centum 室內行程"
       },
       "body": {
-        "ko": "비를 피해 실내 전시·온천으로 이동하세요. 부산시립미술관(월 휴관)·뮤지엄원·스파랜드 센텀시티(연중무휴). ※ 월요일(12/28 등)은 부산시립미술관·F1963이 휴관이니 연중무휴인 뮤지엄원·스파랜드 센텀시티를 이용하세요.",
-        "en": "Move indoors to an exhibition or a spa: Busan Museum of Art (closed Mon), Museum One, Spa Land Centum City (daily). On Mondays (e.g. 28 Dec) the museum and F1963 are closed — use Museum One or Spa Land, open daily.",
-        "zh-Hant": "改往室內展覽或溫泉：釜山市立美術館（週一休）、Museum One、Spa Land Centum City（全年無休）。※ 週一（如 12/28）釜山市立美術館、F1963 休館，請改去全年無休的 Museum One 或 Spa Land。"
+        "ko": "비를 피해 실내 전시·온천으로 이동하세요. 부산시립미술관(월 휴관)·뮤지엄원·스파랜드 센텀시티(연중무휴). ※ 월요일과 1/1(금) 신정엔 부산시립미술관이 휴관이니 연중무휴인 뮤지엄원·스파랜드 센텀시티를 이용하세요.",
+        "en": "Move indoors to an exhibition or a spa: Busan Museum of Art (closed Mon), Museum One, Spa Land Centum City (daily). On Mondays and New Year's Day (Fri 1 Jan) the museum is closed — use Museum One or Spa Land, open daily.",
+        "zh-Hant": "改往室內展覽或溫泉：釜山市立美術館（週一休）、Museum One、Spa Land Centum City（全年無休）。※ 週一與 1/1（五）元旦釜山市立美術館休館，請改去全年無休的 Museum One 或 Spa Land。"
       },
       "trigger": "rain",
       "option_place_ids": [
@@ -1201,15 +1204,15 @@
       ],
       "lang": "ko",
       "status": "checked",
-      "checked_at": "2026-12-26T07:50:00+09:00",
+      "checked_at": "2026-12-29T18:40:00+09:00",
       "checked_by": "쿠키(공식 페이지 확인)",
       "evidence": {
         "kind": "official",
         "url": "https://www.weather.go.kr/w/wnuri-fct/weather/warning.do",
-        "note": "기상청 기상특보 2026-12-26 04:00 부산 강풍주의보"
+        "note": "기상청 기상특보 2026-12-29 11:00 발효 기준 부산광역시 특보 없음"
       },
-      "expires_at": "2026-12-27T09:00:00+09:00",
-      "info_date": "2026-12-26",
+      "expires_at": "2026-12-30T09:00:00+09:00",
+      "info_date": "2026-12-29",
       "demo": false,
       "ad": false,
       "medical": false,
@@ -1220,9 +1223,9 @@
         "zh-Hant": "強風・寒流時改往室內"
       },
       "body": {
-        "ko": "야외 행사·해변이 미끄럽고 바람이 강할 때는 스파랜드·뮤지엄원·아쿠아리움 같은 실내 시설이 안전해요. ※ 월요일엔 부산시립미술관이 휴관이니 연중무휴인 스파랜드·뮤지엄원·아쿠아리움을 이용하세요.",
-        "en": "When winds are strong or the beach is icy, indoor venues such as Spa Land, Museum One and the aquarium are safer. On Mondays Busan Museum of Art is closed — use Spa Land, Museum One or the aquarium (open daily).",
-        "zh-Hant": "戶外活動與海灘濕滑、風大時，Spa Land、Museum One、水族館等室內設施較安全。※ 週一釜山市立美術館休館，請去全年無休的 Spa Land、Museum One、水族館。"
+        "ko": "야외 행사·해변이 미끄럽고 바람이 강할 때는 스파랜드·뮤지엄원·아쿠아리움 같은 실내 시설이 안전해요. ※ 월요일과 1/1(금)엔 부산시립미술관이 휴관이니 연중무휴인 스파랜드·뮤지엄원·아쿠아리움을 이용하세요.",
+        "en": "When winds are strong or the beach is icy, indoor venues such as Spa Land, Museum One and the aquarium are safer. On Mondays and New Year's Day (Fri 1 Jan) Busan Museum of Art is closed — use Spa Land, Museum One or the aquarium (open daily).",
+        "zh-Hant": "戶外活動與海灘濕滑、風大時，Spa Land、Museum One、水族館等室內設施較安全。※ 週一與 1/1（五）釜山市立美術館休館，請去全年無休的 Spa Land、Museum One、水族館。"
       },
       "trigger": "wind",
       "option_place_ids": [
@@ -1263,9 +1266,9 @@
         "zh-Hant": "活動取消時改看室內展覽"
       },
       "body": {
-        "ko": "행사가 취소되면 동네 미술관·전시관을 찾아보세요. 부산시립미술관·F1963·뮤지엄원·부산현대미술관. ※ 월요일엔 F1963·부산시립미술관·부산현대미술관이 휴관이라 뮤지엄원·스파랜드 센텀시티가 대안이에요.",
-        "en": "If the event is off, try a local museum or gallery: Busan Museum of Art, F1963, Museum One or MoCA Busan. On Mondays F1963, the museum of art and MoCA Busan are closed — Museum One or Spa Land are the alternatives.",
-        "zh-Hant": "活動取消時可到附近美術館或展覽館：釜山市立美術館、F1963、Museum One、釜山現代美術館。※ 週一 F1963、釜山市立美術館、釜山現代美術館休館，改去 Museum One 或 Spa Land。"
+        "ko": "행사가 취소되면 동네 미술관·전시관을 찾아보세요. 부산시립미술관·F1963(12/31까지)·뮤지엄원·부산현대미술관. ※ 월요일과 1/1(금)엔 부산시립미술관·부산현대미술관이 휴관이고 F1963 전시도 12/31로 끝나니 뮤지엄원·스파랜드 센텀시티가 대안이에요.",
+        "en": "If the event is off, try a local museum or gallery: Busan Museum of Art, F1963 (until 31 Dec), Museum One or MoCA Busan. On Mondays and New Year's Day (Fri 1 Jan) the museum of art and MoCA Busan are closed, and F1963's show ends 31 Dec — Museum One or Spa Land are the alternatives.",
+        "zh-Hant": "活動取消時可到附近美術館或展覽館：釜山市立美術館、F1963（至 12/31）、Museum One、釜山現代美術館。※ 週一與 1/1（五）釜山市立美術館、釜山現代美術館休館，F1963 展覽也於 12/31 結束，改去 Museum One 或 Spa Land。"
       },
       "trigger": "cancel",
       "option_place_ids": [
@@ -1308,9 +1311,9 @@
         "zh-Hant": "雨天 Centum 室內路線"
       },
       "body": {
-        "ko": "부산시립미술관 → 뮤지엄원 → 스파랜드 센텀시티. 지하철 2호선 벡스코역~센텀시티역 사이 실내 위주. ※ 12/28(월)은 부산시립미술관이 휴관이니 뮤지엄원 → 스파랜드 센텀시티만(둘 다 연중무휴)으로 가세요.",
-        "en": "Busan Museum of Art → Museum One → Spa Land Centum City. Mostly indoors between BEXCO and Centum City stations on Line 2. On Mon 28 Dec the museum of art is closed — do Museum One → Spa Land only (both open daily).",
-        "zh-Hant": "釜山市立美術館 → Museum One → Spa Land Centum City。以 2 號線 BEXCO 站至 Centum City 站之間的室內空間為主。※ 12/28（一）釜山市立美術館休館，只走 Museum One → Spa Land（皆全年無休）。"
+        "ko": "부산시립미술관 → 뮤지엄원 → 스파랜드 센텀시티. 지하철 2호선 벡스코역~센텀시티역 사이 실내 위주. ※ 월요일과 1/1(금) 신정엔 부산시립미술관이 휴관이니 뮤지엄원 → 스파랜드 센텀시티만(둘 다 연중무휴)으로 가세요.",
+        "en": "Busan Museum of Art → Museum One → Spa Land Centum City. Mostly indoors between BEXCO and Centum City stations on Line 2. On Mondays and New Year's Day (Fri 1 Jan) the museum of art is closed — do Museum One → Spa Land only (both open daily).",
+        "zh-Hant": "釜山市立美術館 → Museum One → Spa Land Centum City。以 2 號線 BEXCO 站至 Centum City 站之間的室內空間為主。※ 週一與 1/1（五）元旦釜山市立美術館休館，只走 Museum One → Spa Land（皆全年無休）。"
       },
       "mode": "rain",
       "image": "rainy-cafe",
