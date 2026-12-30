@@ -1,0 +1,242 @@
+name: Refresh NOWRO data (daily)
+
+# 배치 위치(권장): 저장소의 `.github/workflows/refresh-nowro-data.yml`
+# 함께 넣을 파일: `scripts/refresh_data.py` (templates/refresh_data.py 복사)
+#
+# 사전 준비(README/설계서 4장):
+#   GitHub repo Settings > Secrets and variables > Actions 에
+#     KMA_SERVICE_KEY : 공공데이터포털 '일반 인증키(Decoding)' (기상청_기상특보 조회서비스)
+#     TOUR_API_KEY    : 공공데이터포털 '일반 인증키(Decoding)' (한국관광공사_국문 관광정보 서비스_GW)
+#   를 저장한다. 두 키가 같아도 된다.
+#
+# 이 워크플로는 공개 저장소(calmgrou7/nowro-v2-preview, PUBLIC)의 표준 GitHub-hosted 러너에서
+# 무료로 돈다. Private로 바꾸면 GitHub Free 포함 크레딧($12/월)에서 차감된다.
+
+on:
+  # [비활성 2026-12-30] 자동 schedule은 API 키(Secrets: KMA_SERVICE_KEY, TOUR_API_KEY) 세팅 전까지
+  # 자동 실행을 막기 위해 주석 처리했다. 키 세팅 후 아래 주석을 풀면 매일 KST 08:30에 돈다.
+  # schedule:
+  #   # KST 08:30 = UTC 23:30 (전날) — 매일 1회.
+  #   # GitHub cron은 UTC 기준이며, 정각(00분)은 혼잡으로 지연될 수 있어 30분을 뺐다.
+  #   - cron: '30 23 * * *'
+  #   # [선택] 앱의 실질 만료는 KST 00:00(checked_at 당일 조건)이라, 자정 직후에도
+  #   # '오늘 확인'을 유지하고 싶으면 아래 한 줄을 함께 켠다(하루 2회, 공개 repo라 비용 0).
+  #   # - cron: '10 15 * * *'   # KST 00:10
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '점검만 실행(커밋·푸시·이슈 생성 안 함)'
+        type: boolean
+        default: true
+
+# 동시에 두 번 돌지 않게 한다(수동 실행이 스케줄과 겹쳐도 순서대로).
+concurrency:
+  group: nowro-data-refresh
+  cancel-in-progress: false
+
+# 최소 권한만 부여. GITHUB_TOKEN은 이 워크플로 안에서만 쓰인다.
+permissions:
+  contents: write   # data.json / sw.js / index.html 커밋·푸시
+  pages: write      # legacy branch Pages 재빌드 요청(POST /pages/builds)
+  issues: write     # 실패·수동 확인 필요 알림 이슈
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Refresh data — 12 targets + validation gates
+        id: refresh
+        env:
+          KMA_SERVICE_KEY: ${{ secrets.KMA_SERVICE_KEY }}
+          TOUR_API_KEY: ${{ secrets.TOUR_API_KEY }}
+          TZ: Asia/Seoul
+        run: |
+          set -euo pipefail
+          ARGS="--repo . --report refresh-report.json"
+          if [ "${{ inputs.dry_run }}" != "true" ]; then
+            ARGS="$ARGS --apply"
+          fi
+          # refresh_data.py는 게이트를 모두 통과한 뒤에만 원자적으로 파일을 쓴다.
+          # 종료 코드 0=정상/부분, 2=확인 0건(무변경), 3=게이트 실패(무변경), 4=입출력 오류.
+          python3 scripts/refresh_data.py $ARGS 2>&1 | tee refresh.log
+
+      - name: Sanity-check JSON output
+        if: steps.refresh.outcome == 'success'
+        run: |
+          set -euo pipefail
+          python3 -m json.tool data.json > /dev/null
+          git diff --stat -- data.json sw.js index.html || true
+
+      - name: Upload refresh report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: nowro-refresh-report-${{ github.run_id }}
+          path: |
+            refresh-report.json
+            refresh.log
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Commit and push (only when files changed)
+        id: commit
+        if: steps.refresh.outcome == 'success'
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data.json sw.js index.html; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes to commit (dry-run or nothing refreshed)."
+            exit 0
+          fi
+          git config user.name "nowro-refresh-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json sw.js index.html
+          DT="$(TZ=Asia/Seoul date +%F)"
+          git commit -m "chore(data): auto refresh ${DT} (validation gates passed)"
+          # 그 사이 main에 다른 커밋이 생겼으면 rebase 후 푸시(충돌 시 실패 → 이슈 알림).
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Request GitHub Pages build (legacy branch publishing)
+        id: pages
+        if: steps.refresh.outcome == 'success' && steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          # 이 저장소의 Pages는 build_type=legacy(main 브랜치 루트 배포)다.
+          # GITHUB_TOKEN으로 한 push는 문서상 Pages 빌드를 자동으로 깨우지 않으므로
+          # 빌드 API를 명시적으로 호출한다(Pages: write 권한 필요).
+          curl -fsS -L -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2026-03-10" \
+            "https://api.github.com/repos/${REPO}/pages/builds" > /dev/null
+
+      - name: Decide whether an alert issue is needed
+        id: gate
+        if: always()
+        env:
+          REFRESH_OUTCOME: ${{ steps.refresh.outcome }}
+          COMMIT_OUTCOME: ${{ steps.commit.outcome }}
+          PAGES_OUTCOME: ${{ steps.pages.outcome }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib
+
+          def emit(key, value):
+              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+                  fh.write(f"{key}={value}\n")
+
+          if os.environ.get("DRY_RUN") == "true":
+              emit("needs_attention", "false")
+              raise SystemExit(0)
+
+          outcome = os.environ.get("REFRESH_OUTCOME", "")
+          commit_outcome = os.environ.get("COMMIT_OUTCOME", "")
+          pages_outcome = os.environ.get("PAGES_OUTCOME", "")
+          run_url = os.environ.get("RUN_URL", "")
+          log_path = pathlib.Path("refresh.log")
+          log_tail = "\n".join(log_path.read_text(encoding="utf-8", errors="replace").splitlines()[-80:]) if log_path.exists() else "(refresh.log 없음)"
+          report = None
+          report_path = pathlib.Path("refresh-report.json")
+          if report_path.exists():
+              try:
+                  report = json.loads(report_path.read_text(encoding="utf-8"))
+              except Exception:
+                  report = None
+
+          needs = False
+          lines = []
+          title = "[NOWRO 자동갱신] 확인 필요"
+          if report:
+              title = f"[NOWRO 자동갱신] {report.get('kst_date', '')} {report.get('status', '')} — 확인 필요"
+          elif outcome != "success":
+              title = "[NOWRO 자동갱신] 실행 실패 — 기존 data.json 보존"
+
+          if outcome != "success":
+              needs = True
+              lines += [
+                  "## 자동 갱신이 중단되었습니다 — 기존 data.json 보존",
+                  "",
+                  "`scripts/refresh_data.py`가 비정상 종료(또는 검증 게이트 실패)해서 **이번 실행에서는 어떤 파일도 커밋·푸시하지 않았습니다.** "
+                  "라이브 사이트는 직전 정상 데이터를 그대로 보여 줍니다.",
+                  "",
+                  f"- 실행 로그: {run_url}",
+                  f"- refresh 단계 결과: `{outcome}`",
+                  f"- report status: `{(report or {}).get('status', '없음')}`",
+                  "",
+                  "### 실행 로그 마지막 80줄",
+                  "```",
+                  log_tail,
+                  "```",
+              ]
+          else:
+              verified = (report or {}).get("verified", [])
+              review = (report or {}).get("needs_review", [])
+              failed = (report or {}).get("failed", [])
+              if review or failed or (report or {}).get("status") != "ok" or commit_outcome == "failure" or pages_outcome == "failure":
+                  needs = True
+              lines += [
+                  f"## 자동 갱신 결과: `{(report or {}).get('status', '?')}` — 재확인 {len(verified)}/{ (report or {}).get('targets', 12) }건",
+                  "",
+                  f"- 실행 로그/리포트: {run_url}",
+                  f"- 커밋 단계: `{commit_outcome or 'skipped'}`, Pages 빌드 요청: `{pages_outcome or 'skipped'}`",
+                  "",
+              ]
+              if review:
+                  lines += ["### 수동 확인 필요(needs_review — 기존 값 유지)", ""]
+                  for r in review:
+                      lines.append(f"- `{r.get('id')}` — {r.get('note') or r.get('detail')}")
+                  lines.append("")
+              if failed:
+                  lines += ["### 점검 실패(failed — 기존 값 유지)", ""]
+                  for r in failed:
+                      lines.append(f"- `{r.get('id')}` — {r.get('note') or r.get('detail')}")
+                  lines.append("")
+              if commit_outcome == "failure":
+                  lines += ["### 커밋/푸시 실패", "", "`git commit`/`git pull --rebase`/`git push` 중 오류가 났습니다. 로그를 확인하세요.", ""]
+              if pages_outcome == "failure":
+                  lines += ["### Pages 빌드 요청 실패", "", "푸시는 됐지만 `POST /pages/builds`가 실패했습니다. GitHub Pages 설정(legacy/main)을 확인하세요.", ""]
+              lines += ["### 점검별 결과", "```", log_tail, "```"]
+
+          pathlib.Path("issue-body.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+          pathlib.Path("issue-title.txt").write_text(title + "\n", encoding="utf-8")
+          emit("needs_attention", "true" if needs else "false")
+          print(f"needs_attention={needs} title={title}")
+          PY
+
+      - name: Open or update alert issue
+        if: always() && steps.gate.outputs.needs_attention == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          TITLE="$(cat issue-title.txt)"
+          # 같은 제목의 열린 이슈가 있으면 새로 만들지 않고 코멘트로 붙인다(재실행 중복 방지).
+          EXISTING="$(gh issue list --repo "$REPO" --state open --search "\"${TITLE}\" in:title" --json number --jq '.[0].number // empty')"
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --repo "$REPO" --body-file issue-body.md
+            echo "Commented on existing issue #${EXISTING}"
+          else
+            gh issue create --repo "$REPO" --title "$TITLE" --body-file issue-body.md
+            echo "Opened a new alert issue"
+          fi
